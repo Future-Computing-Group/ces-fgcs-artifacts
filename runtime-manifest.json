@@ -1,0 +1,259 @@
+{
+  "schema": "ces-recovered-runtimes/v1",
+  "created": "2026-10-13",
+  "availability": "Private author staging only; no public URL or DOI",
+  "files": {
+    "rc25-native-runtime.tar.gz": {
+      "bytes": 489672370,
+      "sha256": "d119aef9f129f3d93cecf26e025d9d196f9930300c4253bdd575509b9971356b",
+      "scope": "RQ2 native",
+      "platform": "Platform-independent Java classpath; Java runtime supplied separately"
+    },
+    "rc25.sif": {
+      "bytes": 559407104,
+      "sha256": "85249349acacf9c7ba1d2d986d9919521ed5b66cf83f331e79f8ed138fe0918c",
+      "scope": "RQ2 Slurm, RQ1 and RQ3",
+      "platform": "Linux amd64; Apptainer host required"
+    },
+    "rc25-linux-amd64.docker.tar.gz": {
+      "bytes": 577175296,
+      "sha256": "a8b9d331255ad6fac08b8c0b9050e6109d8cd7b4ebf6cf00e5ee44a3a3872d3a",
+      "scope": "RQ2 Docker and Kubernetes",
+      "platform": "Linux amd64; Docker archive of original image"
+    },
+    "rq3-scalability.jar": {
+      "bytes": 414722,
+      "sha256": "4c08c99287775203d12770cf183c05b2896bbf5b28541e63e5e6ea3730e8afda",
+      "scope": "RQ3 native scalability",
+      "platform": "Historical c19de4c4 implementation"
+    },
+    "communication.tar.gz": {
+      "bytes": 335275,
+      "sha256": "19b45f748ceabe68c3b4c0e5e56165516b49f06f340518cf434110e673bc5b1f",
+      "scope": "All selected RQ1 Java configurations: original snapshot of 156 JVM classes and 156 AppleDouble metadata sidecars",
+      "platform": "312 original calibrated classes; not the early V17 source build"
+    },
+    "comparison.tar.gz": {
+      "bytes": 582926,
+      "sha256": "983406544be97562add12718ce2c0160b6ac950d5dbea7a46aca9d00d5dde0a7",
+      "scope": "RQ3 cross-simulator comparison",
+      "platform": "349 original classes and run_pilot.py"
+    },
+    "pouta-dependencies.tar.gz": {
+      "bytes": 409246163,
+      "sha256": "f77863c6fe777f2d22d4cfd0dfb1658012c1dbb6d83ead2df427556d17f591bd",
+      "scope": "RQ1 Pouta historical classpath",
+      "platform": "122 dependency JARs"
+    },
+    "pouta-java17.tar.gz": {
+      "bytes": 67150471,
+      "sha256": "007a6820a53b438874480df4d7d171e8761607c8b78f9e61cdf297258be9f30f",
+      "scope": "RQ1 physical host environment",
+      "platform": "Original Ubuntu 24.04 amd64 Java 17 runtime"
+    },
+    "pouta-python312.tar.gz": {
+      "bytes": 15538686,
+      "sha256": "a1c25e300c055fa0deeb18012f3046b5ec96472efb0e9778b2ca69d942618554",
+      "scope": "RQ1 physical agent environment",
+      "platform": "Original Ubuntu 24.04 amd64 Python 3.12 stdlib and native libraries"
+    },
+    "rq1-replay-inputs.tar.gz": {
+      "bytes": 9611309,
+      "sha256": "00b7e2bf275c7a4d0868c28c92527df8f02da9036136ddf64507e20c6a9e2947",
+      "scope": "Selected configurations and unchanged scientific replay scripts",
+      "platform": "Python source and JSON inputs; contains private historical provenance"
+    },
+    "replay-inputs.tar.gz": {
+      "bytes": 1698208,
+      "sha256": "d1ca36bcb843d57375c7089eeaac64fcf51807a33a5c0186e1f39f1c660c831c",
+      "scope": "Selected configurations and unchanged scientific replay scripts",
+      "platform": "Python source and JSON inputs; contains private historical provenance"
+    },
+    "native-corretto21-macos-arm64.tar.gz": {
+      "bytes": 209305680,
+      "sha256": "7ca88f6b98eb3faedc52c181c07fb03ff01cc167b4ae0d134c4ead4e6fd779da",
+      "scope": "Captured native Java runtime",
+      "platform": "macOS arm64 Java21"
+    },
+    "analysis-wheels-macos-arm64/contourpy-1.4.0-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 283729,
+      "sha256": "072a702e2e178f4fcf96f04775d0c059e4c917925abf0d3208ebb6865df3c23d",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/cycler-0.12.1-py3-none-any.whl": {
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/fonttools-4.66.1-cp314-cp314-macosx_10_15_universal2.whl": {
+      "bytes": 3099264,
+      "sha256": "b18803cbdef248e7ee1be59cb277fbbe1da1faaa6f726fa5d3557904e6a3d967",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/kiwisolver-1.5.1-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 64720,
+      "sha256": "c2306e8bb53601979fcb3fa09cc65e031876d9ae01eff2fcbcd7a84ef94d5bc1",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/matplotlib-3.10.9-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 8218218,
+      "sha256": "97e35e8d39ccc85859095e01a53847432ba9a53ddf7986f7a54a11b73d0e143f",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/numpy-2.4.3-cp314-cp314-macosx_14_0_arm64.whl": {
+      "bytes": 5208738,
+      "sha256": "a111698b4a3f8dcbe54c64a7708f049355abd603e619013c346553c1fd4ca90b",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/packaging-26.3-py3-none-any.whl": {
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/pillow-12.3.0-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 4780131,
+      "sha256": "e158cb00350dc278f3b91551101aa7d12415a66ebf2c91d8d5ac14e56ddd3ad0",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/pyparsing-3.3.3-py3-none-any.whl": {
+      "bytes": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "bytes": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/six-1.17.0-py2.py3-none-any.whl": {
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-linux-amd64-py312/contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 383243,
+      "sha256": "875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/cycler-0.12.1-py3-none-any.whl": {
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 5397326,
+      "sha256": "7b8ff9e0edbcee2fbf7dff0c41b9041c1901c26acf64e23adb67495012df11de",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 1477929,
+      "sha256": "34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/matplotlib-3.10.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 8789336,
+      "sha256": "ae20801130378b82d647ff5047c07316295b68dc054ca6b3c13519d0ea624285",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/numpy-2.4.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 16621358,
+      "sha256": "e7dd01a46700b1967487141a66ac1a3cf0dd8ebf1f08db37d46389401512ca97",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/packaging-26.3-py3-none-any.whl": {
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 6940830,
+      "sha256": "78cb2c6865a35ab8ff8b75fd122f6033b92a62c82801110e48ddd6c936a45d91",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/pyparsing-3.3.3-py3-none-any.whl": {
+      "bytes": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "bytes": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/six-1.17.0-py2.py3-none-any.whl": {
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "bootstrap-wheels/pip-25.3-py3-none-any.whl": {
+      "bytes": 1778622,
+      "sha256": "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+      "scope": "Locked offline analysis installation",
+      "platform": "Python pip bootstrap"
+    },
+    "rq1-calibrated-java-source.tar.gz": {
+      "bytes": 313953,
+      "sha256": "1a13608357c17df4a12b3512d48394c15ac778fa23bb76ed644acbc1cce682da",
+      "scope": "Original calibrated Java source and Maven descriptor verified against campaign manifest; independent rebuild passed eight representative ledger probes",
+      "platform": "Java source; source rebuild not substituted for original binary replay"
+    },
+    "tectonic-macos-arm64.tar.gz": {
+      "bytes": 41258919,
+      "sha256": "9144bfbe1f074b53340d1927e5a8dd52f8285891686a1d11d63fa47604465277",
+      "scope": "Optional frozen manuscript compilation: relocated original Tectonic, libraries and TeX cache, independently restored and tested offline",
+      "platform": "macOS arm64; system macOS frameworks required"
+    },
+    "rc25-java-source.tar.gz": {
+      "bytes": 199355,
+      "sha256": "26d2e7b6a2260087173a227018ba94daeb02692ae591f2eed804c4c2360d3e4f",
+      "scope": "Exact committed RC25 Java source, Maven descriptor and license",
+      "platform": "Historical source or rebuilt Java bytecode; validated original binaries remain separate"
+    },
+    "rq3-scalability-java-source.tar.gz": {
+      "bytes": 204207,
+      "sha256": "98e4376dcbc84913841c0d9ba32dfae4972b423b6514c0cd6b664b275b62dcc9",
+      "scope": "Exact committed native RQ3 Java source, Maven descriptor and license",
+      "platform": "Historical source or rebuilt Java bytecode; validated original binaries remain separate"
+    },
+    "rq1-calibrated-source-rebuild.tar.gz": {
+      "bytes": 328766,
+      "sha256": "0295b5c42a0108d0ba2586c5f3a60cc60bd3e46fd57049a2203df572e3ee8114",
+      "scope": "Independent calibrated-source rebuild: 156 JVM classes; all 9,120 selected task-ledger hashes matched",
+      "platform": "Historical source or rebuilt Java bytecode; validated original binaries remain separate"
+    },
+    "rq1-original-classes-clean.tar.gz": {
+      "bytes": 333063,
+      "sha256": "41ca50845f834d2922302fd51e10a3ff3f29075f8dbd475f9d387f2af4307837",
+      "scope": "Clean archive excludes only AppleDouble sidecars; every executable class is byte-identical to the fully validated original snapshot",
+      "platform": "Java17+ bytecode; original snapshot retained privately"
+    }
+  },
+  "limits": [
+    "Scientific replay receipts are separate from binary identity verification.",
+    "Timing and memory measurements are host dependent.",
+    "Physical measurements have not been reacquired.",
+    "Historical implementation identities must not be replaced with the maintained software build."
+  ]
+}

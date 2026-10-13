@@ -6,6 +6,10 @@ Run commands from the repository root with the analysis environment's Python. `r
 |---|---|
 | `status` | Shows release identity and availability; no evidence is needed. |
 | `commands` | Displays this command guide. |
+| `runtime-verify --runtime-dir DIR` | Verifies the privately recovered runtime and input archives. |
+| `runtime-stage --runtime-dir DIR --work-dir DIR` | Reconstructs all historical replay inputs in a fresh external directory; submits no jobs. |
+| `replay-rq1 --work-dir DIR` | On Linux/Apptainer, verifies staged identities and checks all 9,120 original task-ledger hashes. |
+| `private-package-verify --package-dir DIR` | Checks the complete privately assembled package against its separate pinned inventory. File identity and scientific replay receipts remain separate checks. |
 | `prepare --archive ZIP` | Checks and safely extracts the pinned ZIP into the external cache. |
 | `verify` | Verifies the complete publication package. |
 | `verify --work-dir DIR` | Also extracts and verifies the original evidence. |
@@ -22,3 +26,5 @@ To reuse already extracted evidence, add `--evidence-dir /path/ces-fgcs-evidence
 Successful result regeneration creates `analysis/verification.json`, `tables/claims.json`, and `results-verification.json`. Figure generation creates `figures/` and `figures-verification.json`. Native replay writes its own receipt. A partial output directory is not a successful run; retain diagnostics and choose a new directory before retrying.
 
 For acquisition scripts and their original arguments, inspect `COMMANDS.md`, `CLI_REFERENCE.md`, and the evidence's `EXECUTION_RECORDS.md` inside the verified package. Those launchers retain original site and allocation context. They are not a portable one-command replication workflow, and the repository launcher does not submit jobs, change physical protocols, or contact measurement hosts.
+
+Additional simulation commands and runtime requirements are in [RUNTIME_REPLAY.md](RUNTIME_REPLAY.md).

@@ -2,7 +2,7 @@
 
 This repository is the entry point for reproducing the CES paper prepared for submission to Future Generation Computer Systems. It selects a frozen artifact package and checks its identity before running any bundled tool. The package contains measurements, experiment configurations, historical source, analysis scripts, figure generators, a manuscript snapshot, and the retained native RQ2 runtime.
 
-**Status: submission preparation.** Candidate 0.1.3 is verified locally but has no public download or DOI yet. The repository supports stored-data reanalysis and six native RQ2 replays. It does not yet reproduce every simulation target or acquire new physical measurements. See [coverage](docs/COVERAGE.md).
+**Status: submission preparation.** Candidate 0.1.3 is verified locally but has no public download or DOI yet. The repository supports stored-data reanalysis and six native RQ2 replays. Historical runtimes are recovered and privately validated: all 9,120 selected RQ1 configurations with original and rebuilt classes, all four RQ2 targets, all 60 native RQ3 cases, and all 75 comparison cases. See [coverage](docs/COVERAGE.md) and [runtime commands](docs/RUNTIME_REPLAY.md). New physical measurements have not been acquired.
 
 ## Reproduce results and figures
 
@@ -28,6 +28,8 @@ The default package cache is `../ces-artifact-cache/ces-fgcs-publication-candida
 
 Native replay requires Java. The retained runtime was originally verified with Corretto 21.0.4 on macOS ARM64; other environments need their own verification. It runs six cases and compares four scientific CSV hashes per case. Add `--replay-rq2` to `all` to include this stage. Add `--paper` to compile the frozen manuscript with Tectonic. Compilation does not resolve its remaining author corrections and declarations.
 
+Verify and stage the privately recovered runtimes with `runtime-verify` and `runtime-stage`; see [historical runtime commands](docs/RUNTIME_REPLAY.md). These supplementary payloads remain outside Git and do not change candidate 0.1.3.
+
 See [all commands](docs/COMMANDS.md), [package contents and identities](docs/CONTENTS.md), and [release requirements](docs/RELEASE.md). `python3 -B reproduce.py status` shows the pinned release without downloading or executing anything.
 
 ## Software and citation
@@ -44,4 +46,15 @@ Launcher source is covered by [GPL-3.0](LICENSE). Historical software and eviden
 
 ## Executed verification
 
-On 2026-10-13, this entry point extracted the actual candidate ZIP and verified all 169,105 evidence files using an existing evidence cache. All eleven numerical checks, ten scientific PDFs, draft manuscript compilation, and six native runs with 24/24 CSV hash comparisons passed. The 37 launcher/integrity tests passed on Python 3.12 and 3.14. See the [verification receipt](validation/entry-point-2026-10-13.json). The existing evidence cache was reused to save disk space; no evidence checks were skipped.
+On 2026-10-13, this entry point extracted the actual candidate ZIP and verified all 169,105 evidence files using an existing evidence cache. All eleven numerical checks, ten scientific PDFs, draft manuscript compilation, and six native runs with 24/24 CSV hash comparisons passed. The initial 37 launcher/integrity tests passed on Python 3.12 and 3.14. See the [verification receipt](validation/entry-point-2026-10-13.json). The existing evidence cache was reused to save disk space; no evidence checks were skipped.
+
+## Repository workflow and submission freeze
+
+`ces-platform` is the source of truth for maintained software; this repository
+owns the paper reproduction workflow and evidence mapping. The private research
+workspace maintains the manuscript and assembles candidates. Follow the
+[FGCS freeze and release checklist](docs/RELEASE.md) before calling a package
+submission-ready. Later platform releases do not change this paper's pinned
+campaign versions.
+
+Private runtime recovery is complete. The expanded 63 launcher/integrity tests pass on Python 3.12 and 3.14; five separate private sealing tests pass. Original RQ3 raw outputs are recovered and verified for all 135 accepted cases (1,535 files). See the [runtime recovery receipt](validation/runtime-recovery-2026-10-13.json). The recovered supplements remain outside Git. Private correctness-run timing and memory are not replacements for the paper benchmark measurements.

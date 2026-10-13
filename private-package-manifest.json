@@ -1,0 +1,1528 @@
+{
+  "schema": "ces-private-publication-package/v1",
+  "status": "PRIVATE_VERIFIED",
+  "created": "2026-10-13",
+  "availability": "Private author staging; no public deposit or DOI",
+  "files": {
+    "rc25-native-runtime.tar.gz": {
+      "bytes": 489672370,
+      "sha256": "d119aef9f129f3d93cecf26e025d9d196f9930300c4253bdd575509b9971356b"
+    },
+    "rc25.sif": {
+      "bytes": 559407104,
+      "sha256": "85249349acacf9c7ba1d2d986d9919521ed5b66cf83f331e79f8ed138fe0918c",
+      "scope": "RQ2 Slurm, RQ1 and RQ3",
+      "platform": "Linux amd64; Apptainer host required"
+    },
+    "rc25-linux-amd64.docker.tar.gz": {
+      "bytes": 577175296,
+      "sha256": "a8b9d331255ad6fac08b8c0b9050e6109d8cd7b4ebf6cf00e5ee44a3a3872d3a"
+    },
+    "rq3-scalability.jar": {
+      "bytes": 414722,
+      "sha256": "4c08c99287775203d12770cf183c05b2896bbf5b28541e63e5e6ea3730e8afda",
+      "scope": "RQ3 native scalability",
+      "platform": "Historical c19de4c4 implementation"
+    },
+    "communication.tar.gz": {
+      "bytes": 335275,
+      "sha256": "19b45f748ceabe68c3b4c0e5e56165516b49f06f340518cf434110e673bc5b1f"
+    },
+    "comparison.tar.gz": {
+      "bytes": 582926,
+      "sha256": "983406544be97562add12718ce2c0160b6ac950d5dbea7a46aca9d00d5dde0a7"
+    },
+    "pouta-dependencies.tar.gz": {
+      "bytes": 409246163,
+      "sha256": "f77863c6fe777f2d22d4cfd0dfb1658012c1dbb6d83ead2df427556d17f591bd"
+    },
+    "pouta-java17.tar.gz": {
+      "bytes": 67150471,
+      "sha256": "007a6820a53b438874480df4d7d171e8761607c8b78f9e61cdf297258be9f30f"
+    },
+    "pouta-python312.tar.gz": {
+      "bytes": 15538686,
+      "sha256": "a1c25e300c055fa0deeb18012f3046b5ec96472efb0e9778b2ca69d942618554"
+    },
+    "rq1-replay-inputs.tar.gz": {
+      "bytes": 9611309,
+      "sha256": "00b7e2bf275c7a4d0868c28c92527df8f02da9036136ddf64507e20c6a9e2947"
+    },
+    "replay-inputs.tar.gz": {
+      "bytes": 1698208,
+      "sha256": "d1ca36bcb843d57375c7089eeaac64fcf51807a33a5c0186e1f39f1c660c831c"
+    },
+    "native-corretto21-macos-arm64.tar.gz": {
+      "bytes": 209305680,
+      "sha256": "7ca88f6b98eb3faedc52c181c07fb03ff01cc167b4ae0d134c4ead4e6fd779da"
+    },
+    "analysis-wheels-macos-arm64/contourpy-1.4.0-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 283729,
+      "sha256": "072a702e2e178f4fcf96f04775d0c059e4c917925abf0d3208ebb6865df3c23d",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/cycler-0.12.1-py3-none-any.whl": {
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/fonttools-4.66.1-cp314-cp314-macosx_10_15_universal2.whl": {
+      "bytes": 3099264,
+      "sha256": "b18803cbdef248e7ee1be59cb277fbbe1da1faaa6f726fa5d3557904e6a3d967",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/kiwisolver-1.5.1-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 64720,
+      "sha256": "c2306e8bb53601979fcb3fa09cc65e031876d9ae01eff2fcbcd7a84ef94d5bc1",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/matplotlib-3.10.9-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 8218218,
+      "sha256": "97e35e8d39ccc85859095e01a53847432ba9a53ddf7986f7a54a11b73d0e143f",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/numpy-2.4.3-cp314-cp314-macosx_14_0_arm64.whl": {
+      "bytes": 5208738,
+      "sha256": "a111698b4a3f8dcbe54c64a7708f049355abd603e619013c346553c1fd4ca90b",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/packaging-26.3-py3-none-any.whl": {
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/pillow-12.3.0-cp314-cp314-macosx_11_0_arm64.whl": {
+      "bytes": 4780131,
+      "sha256": "e158cb00350dc278f3b91551101aa7d12415a66ebf2c91d8d5ac14e56ddd3ad0",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/pyparsing-3.3.3-py3-none-any.whl": {
+      "bytes": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "bytes": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-macos-arm64/six-1.17.0-py2.py3-none-any.whl": {
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "scope": "Locked offline analysis installation",
+      "platform": "macOS arm64 Python3.14"
+    },
+    "analysis-wheels-linux-amd64-py312/contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 383243,
+      "sha256": "875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/cycler-0.12.1-py3-none-any.whl": {
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 5397326,
+      "sha256": "7b8ff9e0edbcee2fbf7dff0c41b9041c1901c26acf64e23adb67495012df11de",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 1477929,
+      "sha256": "34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/matplotlib-3.10.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 8789336,
+      "sha256": "ae20801130378b82d647ff5047c07316295b68dc054ca6b3c13519d0ea624285",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/numpy-2.4.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 16621358,
+      "sha256": "e7dd01a46700b1967487141a66ac1a3cf0dd8ebf1f08db37d46389401512ca97",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/packaging-26.3-py3-none-any.whl": {
+      "bytes": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 6940830,
+      "sha256": "78cb2c6865a35ab8ff8b75fd122f6033b92a62c82801110e48ddd6c936a45d91",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/pyparsing-3.3.3-py3-none-any.whl": {
+      "bytes": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "bytes": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "analysis-wheels-linux-amd64-py312/six-1.17.0-py2.py3-none-any.whl": {
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "scope": "Locked offline analysis installation",
+      "platform": "Linux amd64 Python3.12"
+    },
+    "bootstrap-wheels/pip-25.3-py3-none-any.whl": {
+      "bytes": 1778622,
+      "sha256": "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+      "scope": "Locked offline analysis installation",
+      "platform": "Python pip bootstrap"
+    },
+    "rq1-calibrated-java-source.tar.gz": {
+      "bytes": 313953,
+      "sha256": "1a13608357c17df4a12b3512d48394c15ac778fa23bb76ed644acbc1cce682da"
+    },
+    "tectonic-macos-arm64.tar.gz": {
+      "bytes": 41258919,
+      "sha256": "9144bfbe1f074b53340d1927e5a8dd52f8285891686a1d11d63fa47604465277"
+    },
+    "rc25-java-source.tar.gz": {
+      "bytes": 199355,
+      "sha256": "26d2e7b6a2260087173a227018ba94daeb02692ae591f2eed804c4c2360d3e4f"
+    },
+    "rq3-scalability-java-source.tar.gz": {
+      "bytes": 204207,
+      "sha256": "98e4376dcbc84913841c0d9ba32dfae4972b423b6514c0cd6b664b275b62dcc9"
+    },
+    "rq1-calibrated-source-rebuild.tar.gz": {
+      "bytes": 328766,
+      "sha256": "0295b5c42a0108d0ba2586c5f3a60cc60bd3e46fd57049a2203df572e3ee8114"
+    },
+    "rq1-original-classes-clean.tar.gz": {
+      "bytes": 333063,
+      "sha256": "41ca50845f834d2922302fd51e10a3ff3f29075f8dbd475f9d387f2af4307837"
+    },
+    "README.md": {
+      "bytes": 2568,
+      "sha256": "678261e836578f2964c7cddb47a8b7ce6e4f748cc1b865a1594b0c5ce8be72ef"
+    },
+    "seal_private_package.py": {
+      "bytes": 5491,
+      "sha256": "6afca01566f5e5c22fb254a2672edc0a442d200a38066ee1644df2c3a1a4feb5"
+    },
+    "test_seal_private_package.py": {
+      "bytes": 5058,
+      "sha256": "f8127c86fdefc53a8461e00ffd2a24c3f2cf153e3ce8813afcdc15ceb5847396"
+    },
+    "ces-fgcs-publication-candidate-0.1.3.zip": {
+      "bytes": 1342641644,
+      "sha256": "391631086fbbd1469562a3d9fff8d4e579a4453d4872363262d9f66e0360dcf5"
+    },
+    "rq3-original-accepted-raw.tar.gz": {
+      "bytes": 5092769287,
+      "sha256": "95064af19825236a7e2b03da4fc86257d6539988736a158b5a1f3ff397909687"
+    },
+    "rq3-storage-failed-attempts.tar.gz": {
+      "bytes": 1675999606,
+      "sha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725"
+    },
+    "analysis-linux-offline.tar.gz": {
+      "bytes": 41354438,
+      "sha256": "41df9e7bf856c795038f396a5a458354ef3fcdc6abbfc7dc26e5a189659f6e55"
+    },
+    "rq1-v17-java-source.tar.gz": {
+      "bytes": 202128,
+      "sha256": "573d59d5ff13665acb93868296bd1164519c20eaf3543c10f6f13a8a35c3d7c3"
+    },
+    "rq2-kubernetes-results.tar.gz": {
+      "bytes": 3179869,
+      "sha256": "890e2922db89cbd9134d04c8bf478e3d5cfa6595f1e41b993b7dee267a486e07"
+    },
+    "rq2-slurm-results.tar.gz": {
+      "bytes": 3021307,
+      "sha256": "a70d689ff30712b96affcba51ae435aa020133eef3767c0b4bc12992010e55ee"
+    },
+    "rq3-comparison-progress-receipts.tar.gz": {
+      "bytes": 9387,
+      "sha256": "fa6c9576fb23bf4152d616b5591c1eb9bbcc36ea4359a7820a1838bd20638832"
+    },
+    "rq3-comparison-validation-receipts.tar.gz": {
+      "bytes": 34186,
+      "sha256": "fc8518a8ba068c418310e2bd8db413618bff02f080020ae88895ebf2ddcc9208"
+    },
+    "rq3-native-receipts.tar.gz": {
+      "bytes": 51408,
+      "sha256": "d43653bf62fa21597443b78e962b6507aa192a8edcc9865850e9953f045af8bb"
+    },
+    "storage-replay-tools.tar.gz": {
+      "bytes": 502988,
+      "sha256": "5f669f3f6e76a0620c10e0244bb19d7e3c16423d636450a240b9d50a9846413d"
+    },
+    "analysis-linux-offline-verification.json": {
+      "bytes": 570,
+      "sha256": "af49155dc9d562c3811579bb4e66dbabe0d25146b0f5f85cb1b530777d0fc71b"
+    },
+    "analysis-macos-offline-verification.json": {
+      "bytes": 588,
+      "sha256": "261a0d889e94bb6c003115f748feddc53d19fce1f5ff5a8a9724fbb5160bc73f"
+    },
+    "clean-stage-probe-verification.json": {
+      "bytes": 1778,
+      "sha256": "d5d695228e03c6c492b35c839b46a187ecbb68a745db4cb9cc021e12c6610213"
+    },
+    "clean-staging-verification.json": {
+      "bytes": 2989,
+      "sha256": "e1a31ad62460f493340f40cda7aaef3ce7fd766857fd5da237fdcc92120590d1"
+    },
+    "comparison-continuation-job.json": {
+      "bytes": 912,
+      "sha256": "51004a3c10e0796c01d31555cb7958784ba024576fae482a1d6fae648cbb9c8e"
+    },
+    "comparison-expected-runtime-groups.json": {
+      "bytes": 55548,
+      "sha256": "ae71496b1415033ae524160a9e177e8880ea2674eaa85cf7c4d3ebdfe4a05586"
+    },
+    "comparison-independent-jobs.json": {
+      "bytes": 2669,
+      "sha256": "2d40f5713d8efd155ed8c6866932ab578c2cf5eafdc0f5f5187923fe0243f372"
+    },
+    "comparison-medium-continuation-complete.json": {
+      "bytes": 392,
+      "sha256": "e248ed0f9fdf8e2a8b50ea78546b04390c3bce50df42929bb41d59643b4975b6"
+    },
+    "comparison-phase-boundary.json": {
+      "bytes": 454,
+      "sha256": "44cab4806d86136fcdcff5a4bc07c9581f6d1970e17fc0fb28dbe557b140c604"
+    },
+    "comparison-receipt-archive-verification.json": {
+      "bytes": 13488,
+      "sha256": "57813e3217856eb989cc38c681b83c27c6b1fd64855b57d87821e5f62c8619cd"
+    },
+    "comparison-receipts-transfer-verification.json": {
+      "bytes": 330,
+      "sha256": "65d5c2d0edea436797c405fbf38868380c796e633e63ef804f329d44ad8a58ed"
+    },
+    "docker-archive-restore-verification.json": {
+      "bytes": 347,
+      "sha256": "63839c94c396284140c3058b27c40ee6428109cf93838f1e40ee126269ad5daf"
+    },
+    "docker-export-receipt.json": {
+      "bytes": 337,
+      "sha256": "39270d8a5c89a770bba10ec93fc2e0e55cf3b3769e939e99cde6cbba8badb5a0"
+    },
+    "docker-original-images.json": {
+      "bytes": 1786,
+      "sha256": "5ceb4effe573bd91dfb72dfa2bc8c5b3722f5de436c7e77772502344dc1bcb45"
+    },
+    "docker-remote-copy-verification.json": {
+      "bytes": 118,
+      "sha256": "d49688cad11e69c1c75f9dd2c6393f85535ef1c39c57159910aface40b2b038b"
+    },
+    "expected-comparison-receipts.json": {
+      "bytes": 87119,
+      "sha256": "8a4736d53db8bcd30d07d577aa1637105cc4d1af54a0feeec0ada7dfcca28b2f"
+    },
+    "expected-comparison-task-ledgers.json": {
+      "bytes": 2353,
+      "sha256": "5a3df22a592d75a507dfc9cdf3f44d27ce839ac77a9bd4908332f86ed8a87171"
+    },
+    "historical-committed-sources.json": {
+      "bytes": 40684,
+      "sha256": "6baefa31eaa0d869718863c2bae3dcc2f0256e33c612c2759b859db79e2529ce"
+    },
+    "initial-transfer-failures.json": {
+      "bytes": 345,
+      "sha256": "e2acbc1d7aacd98945aadb5e557d16e72b149d2d081ef992c89e0402757a0874"
+    },
+    "native-corretto21.json": {
+      "bytes": 48405,
+      "sha256": "9c1801aea65295251ebcd1a489c9be930e674ba6960d9cf313f58eda92385851"
+    },
+    "native-java-package-verification.json": {
+      "bytes": 428,
+      "sha256": "2d96455bbd2c9f54cd5c2db3a432be1acafbbe535a79ae89cf076d0c1c2e3541"
+    },
+    "pouta-java17.json": {
+      "bytes": 19674,
+      "sha256": "2893d65abd6affedb9e83d00c8d26984f005e3da4c682b74741cff2f2be372ae"
+    },
+    "pouta-python312.json": {
+      "bytes": 72721,
+      "sha256": "999f1e356fae8a4c02ab0c7ea080cc5a78aa682590431b5d017257857598b493"
+    },
+    "pouta-recovered-package-verification.json": {
+      "bytes": 760,
+      "sha256": "6bedc8f529dd0cd06bf500c15295a1c08d868c918996e3067e9ef0ded0546bc2"
+    },
+    "replay-inputs-files.json": {
+      "bytes": 91738,
+      "sha256": "451a7265dab6c52689c8fb63ef050005b820d6be0961b9800c73eae0d24d7995"
+    },
+    "roihu-payload-recovery.json": {
+      "bytes": 97725,
+      "sha256": "0998833557d4643567fed38d040f13bcce56a7aca63af97b60fbc870d4df62ce"
+    },
+    "rq1-all-retained-verification.json": {
+      "bytes": 4958207,
+      "sha256": "0f017586ec737bd012d3f0a67c12daabf4b165f63df3518fb8f8a95b80c112d7"
+    },
+    "rq1-calibrated-rebuild-verification.json": {
+      "bytes": 2746,
+      "sha256": "65303e2532659573f55b67afbab5b65c36928ea8d2434cd280b0ca5f0528090e"
+    },
+    "rq1-calibrated-source-verification.json": {
+      "bytes": 281,
+      "sha256": "c440de82ec9087bf0bc6b083685971fbb51fdeb36ca05e45a62bba33f3ca4403"
+    },
+    "rq1-clean-class-archive-verification.json": {
+      "bytes": 417,
+      "sha256": "4cfe3bbcc6d71f58ef4d7927b7757d1f3ada341e4ce1df7fc8271b3df93f6b54"
+    },
+    "rq1-config-path-portability.json": {
+      "bytes": 251,
+      "sha256": "3cac76fbc5a4910959a27d6ca81e81eae83569cd1a97abae700b39b70dbf0f20"
+    },
+    "rq1-full-replay-summary.json": {
+      "bytes": 955,
+      "sha256": "12be0eddce7b661d040e97e2be9c09d3959eb62e36b41498a1ee141bb5cfdf06"
+    },
+    "rq1-rebuilt-all-retained-verification.json": {
+      "bytes": 4958230,
+      "sha256": "3000c951200ae3c62dbefd3fecb1b550aa3bf2a0d92dd6bb1881301185b8e2c1"
+    },
+    "rq1-rebuilt-full-replay-summary.json": {
+      "bytes": 401,
+      "sha256": "db887216f8a73c5c38e45a889373b6b71e0acc1b39116759bb7ace40911dddce"
+    },
+    "rq1-rebuilt-replay-job.json": {
+      "bytes": 786,
+      "sha256": "b632b62498a67465883e8c8f3473ba8e7690a5a1c730a4a124cb5a88edf79c62"
+    },
+    "rq1-replay-cases.json": {
+      "bytes": 3717363,
+      "sha256": "94704b1f8d3d06195630bffe324cc7fa8757e093fdc301752f2ff99961e4e837"
+    },
+    "rq1-replay-job.json": {
+      "bytes": 308,
+      "sha256": "dec4eda85414549eeb88636ddfbabafec0271531f20f6707528058c6fe74d9c2"
+    },
+    "rq1-runtime-probes.json": {
+      "bytes": 2417,
+      "sha256": "b539afdc6a858322e7ee4378a119985beff40b69d7af7e2861351db89de6f927"
+    },
+    "rq1-runtime-records.json": {
+      "bytes": 2416,
+      "sha256": "d032d1c849459a3e154684b8ba5bb1d3c55b7cdcbdb19bfbebb137b5cc4041d0"
+    },
+    "rq1-v17-java-source.json": {
+      "bytes": 17496,
+      "sha256": "710d4706bb8e08c5c7676086d8a410f08155dd8cc945a37e539f254056d07850"
+    },
+    "rq1-v17-rebuild.json": {
+      "bytes": 18853,
+      "sha256": "ae032198be85b4c3209424f4e0b4aa4943c30ae3127109c64406b39550ef302c"
+    },
+    "rq2-docker-command.json": {
+      "bytes": 1155,
+      "sha256": "809cae2d5a928a1b1e2d4541a107b2e46310bbd3284f94ae5cbfeacab0384a58"
+    },
+    "rq2-kubernetes-pod.json": {
+      "bytes": 979,
+      "sha256": "bbc98fb8cf8901d4031b2389074164fafdad0f45475f1abfe66c35a7b40bc546"
+    },
+    "rq2-other-targets-verification.json": {
+      "bytes": 499,
+      "sha256": "eefa33087b7ef8e12bb53277f925569be302c6e7140be103e76dfe2d9ec4ec5a"
+    },
+    "rq3-comparison-final-verification.json": {
+      "bytes": 27064,
+      "sha256": "dabf8b180e5d46b2905664790921ee857c4e433015b925610baee4a2e8535070"
+    },
+    "rq3-native-original-task-verification.json": {
+      "bytes": 14952,
+      "sha256": "df9d575487148b24cf6d6f0cc3fc6e7f2ddc5b25aa8f7d85d7c3a4d5b8a4c940"
+    },
+    "rq3-original-raw-files.json": {
+      "bytes": 337688,
+      "sha256": "e80e9250bf05f98b0693da4786b96ff23d24016f23506bcbbe78c440b8821f49"
+    },
+    "rq3-original-raw-verification.json": {
+      "bytes": 471,
+      "sha256": "1017f4c7f4dc79c6bf18f05d0a1517e9351f0fbae669b5a57ced26259036c2cb"
+    },
+    "rq3-original-selection.json": {
+      "bytes": 150553,
+      "sha256": "d833c36c1039277cb71864fae652f9718ed4f98b05c351173cd6aee85579651b"
+    },
+    "rq3-reclaimed-scratch.json": {
+      "bytes": 186,
+      "sha256": "82c1c818fc73f1d9de04e26bb906942ceadbb74715b3aa4aaaf93fa8a7d60013"
+    },
+    "rq3-storage-archive-files.json": {
+      "bytes": 2321190,
+      "sha256": "58652e9a01c6ab77ebf09c636ab52bb6fc3b1a9619c898c60f9954d98afde3cd"
+    },
+    "rq3-storage-archive-verification.json": {
+      "bytes": 301,
+      "sha256": "2c09c796a014dffacc5b9981bdaab62fdf377be5821bd2916a64f57f9dee9a44"
+    },
+    "rq3-storage-replays-v2.json": {
+      "bytes": 725,
+      "sha256": "6a80e816b1a9f0066cbe61b25e249d01b9e7dfa2ca92ca59cd1c82b6eb9c711c"
+    },
+    "runtime-file-classification.json": {
+      "bytes": 446,
+      "sha256": "926d0507a87a3a9e821374bf36a54cba35bf61e0f804d98959f7c31e59a3b26a"
+    },
+    "runtime-manifest.json": {
+      "bytes": 12929,
+      "sha256": "f45ca6c0f172b18b8bf20f3e57e1594fe7dc9dc229629c306cf58b7476698e88"
+    },
+    "runtime-payload-verification.json": {
+      "bytes": 2812,
+      "sha256": "8cd80e854ba1ece683d007935c427772b49f9158b78974c805b0e5f74214a004"
+    },
+    "sealer-preflight-verification.json": {
+      "bytes": 196,
+      "sha256": "1e227cc5d11bef6df81fb6b1e8c479cb9988706697ef3716a7e5e3be82b8b82f"
+    },
+    "slurm-private-replays.json": {
+      "bytes": 2839,
+      "sha256": "ed5aa8972807b4dd394420e44015a0dfbe7c6004792a9a93db5fb308a76a7c3e"
+    },
+    "tectonic-package-verification.json": {
+      "bytes": 187501,
+      "sha256": "a9b1605ec1199efde9db5db6a5f1e89883bb1f258d9cf01d9ef4109f32d0692e"
+    },
+    "tectonic-restored-verification.json": {
+      "bytes": 271,
+      "sha256": "9e0d98c38db825d05aab75613396b0768d0564499a5d5cab0db989af13e57779"
+    },
+    "executed-drivers/ces_aggregate_comparison.py": {
+      "bytes": 3776,
+      "sha256": "181971d0569fc0866c8d5259c4ba2b9f430c8023d2ca6f66e0cd789561a7695c"
+    },
+    "executed-drivers/ces_package_comparison_receipts.py": {
+      "bytes": 1883,
+      "sha256": "cd15c72270edf4f6169617f8dfe31a9c5f709d3ef8619a78e3d4faa87d4e3355"
+    },
+    "executed-drivers/ces_package_tectonic.py": {
+      "bytes": 4164,
+      "sha256": "cb80e023cb341de78d41f7a068fbfc112b969e5f5f5067566ee9560d2096f20e"
+    },
+    "executed-drivers/ces_parallel_comparison_cell.py": {
+      "bytes": 3802,
+      "sha256": "6f723acdb040e6acb84cd215e609d43387628a9766ee24c0759a9c0c25cb0b51"
+    },
+    "executed-drivers/ces_recover_calibrated_source.py": {
+      "bytes": 2274,
+      "sha256": "d0bcca944b2dd31a8bed26d550cf74cd7bdcb59340c71cee3cd043610afea2af"
+    },
+    "executed-drivers/ces_recover_original_rq3.py": {
+      "bytes": 5052,
+      "sha256": "fb188f625ad5b84f23f48007b73109876269d53b5a0f83a94ad5f30fcd840418"
+    },
+    "executed-drivers/ces_resume_comparison.py": {
+      "bytes": 5177,
+      "sha256": "01be5086967d90fa37017f586d91aefd7405ccb20fbdbd983cc366374439c534"
+    },
+    "executed-drivers/ces_rq1_all_replay.py": {
+      "bytes": 2138,
+      "sha256": "3326a9c06d3ac219d6660a2429cce16d26d0ea515ab9a917ce23f230f91ad47f"
+    },
+    "executed-drivers/ces_rq2_private_targets.py": {
+      "bytes": 1430,
+      "sha256": "56fcd64f74657d59a34234ba0bade07c089b7c984d72a2f81c540aae46bc1f15"
+    },
+    "executed-drivers/ces_rq3_storage_replay.py": {
+      "bytes": 5459,
+      "sha256": "14fe97f11293bab7dfef3108c99a6c61bb3b6ad5a12db1313aabb4dd0adef435"
+    },
+    "executed-drivers/ces_stop_at_medium_boundary.py": {
+      "bytes": 1386,
+      "sha256": "10a94246307949acd9bb5b459225f69cf9f73ceae2e1194cda183bbc515284b2"
+    },
+    "executed-drivers/ces_submit_rebuilt_rq1.py": {
+      "bytes": 3356,
+      "sha256": "5109d43ef1f1372b4e0a59a1125d3c5ef2395f60f54c7afa42f65e2101fd9d62"
+    },
+    "executed-drivers/ces_test_calibrated_rebuild.py": {
+      "bytes": 2396,
+      "sha256": "cddb3a52708fb48ed20bf4a7c4742cea8991f2b811bc55474bddad4e69aaac2e"
+    },
+    "executed-drivers/ces_test_linux_analysis.py": {
+      "bytes": 4676,
+      "sha256": "770a3e4ab7105ed6a2ac6de9984642a7891ca0177fc2f4ebce210356ca4d99f8"
+    },
+    "executed-drivers/ces_test_native_java_package.py": {
+      "bytes": 1591,
+      "sha256": "d9c65901552a076102eb8ea918345918f46e13c59d1ba86a94191dc0095777fb"
+    },
+    "executed-drivers/ces_verify_comparison_tasks.py": {
+      "bytes": 1628,
+      "sha256": "811855d652420b84a0df95c0cd34afd2a6f6448f7226b757670ce25f7bea8199"
+    },
+    "executed-drivers/ces_verify_pouta_packages.py": {
+      "bytes": 1732,
+      "sha256": "a7b3ce5f2084b4cf9aa696636ed523e56cdd490e6fc6afc490a7be101a52a5a7"
+    },
+    "executed-drivers/ces_wait_final_comparison.py": {
+      "bytes": 1526,
+      "sha256": "36ebeee54f98c28469674f6f239b06cd5c9ce7d3b6d518be30c94ed87e8f59f1"
+    },
+    "executed-drivers/manifest.json": {
+      "bytes": 2967,
+      "sha256": "acd97f7ab4a861fc36832ac39051ae09297a0b9e3d12bab92d5883484bbf77a1"
+    },
+    "executed-drivers/rq1-rebuilt-all-replay.py": {
+      "bytes": 2465,
+      "sha256": "1712c7ec823a6b7fc378b7687cc9caec5e6c7ec039aa1a5d23ecef25dc32322a"
+    },
+    "entry-point/.github/workflows/ci.yml": {
+      "bytes": 504,
+      "sha256": "c72a3e9d14c22c1448394a562ae63cbdacc5408749b22c4ddef1d6ffd04c727d"
+    },
+    "entry-point/.gitignore": {
+      "bytes": 144,
+      "sha256": "7f387612e7ab8acdabf3ff21fa2536ec76b825e6b88b7b519eb071ab1d618cd3"
+    },
+    "entry-point/CITATION.cff": {
+      "bytes": 355,
+      "sha256": "7a282348b2f048f46a3daa0b734be4ef3c4d1aa418c43bc6020cf3b37913b504"
+    },
+    "entry-point/LICENSE": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "entry-point/NOTICE.md": {
+      "bytes": 663,
+      "sha256": "3711dc12e19fb9dc4f8f584bf35c5150408ef6fb0a38358a1cd782515625e36f"
+    },
+    "entry-point/README.md": {
+      "bytes": 6243,
+      "sha256": "93c5f2813a26449d9245753ebe610ea1df4c22f0ab9a8de6892945ec42dce0ef"
+    },
+    "entry-point/artifact-release.json": {
+      "bytes": 884,
+      "sha256": "c09c04e354059fe37583a1561d6efe677e31c09fd31362b5339a1fea5c43fd39"
+    },
+    "entry-point/artifact_tools/__init__.py": {
+      "bytes": 65,
+      "sha256": "9b619c86dd75052a51b9c7de32bbe1d5ccc91b9ceb053c3c1d94903841863f37"
+    },
+    "entry-point/artifact_tools/candidate.py": {
+      "bytes": 17061,
+      "sha256": "cf8d4d2efddba70800ffe784cd9941d363f9ca1c5ce992b355add3aca7b8bf29"
+    },
+    "entry-point/artifact_tools/replay_rq1.py": {
+      "bytes": 4459,
+      "sha256": "05867ac30a09f1987fe364e3b896d6facef7fd0ed5a6cdf4fdf0e0cb712be927"
+    },
+    "entry-point/artifact_tools/runtime_archive.py": {
+      "bytes": 3749,
+      "sha256": "0e87e3961900df63dc74752e7c979219b45fbeba7408666459e3af5719c99b60"
+    },
+    "entry-point/artifact_tools/runtime_inventory.py": {
+      "bytes": 2400,
+      "sha256": "b89d8c89153e73b375165f9f8d431570b863f54a12dc62aabe6ba7a3b690da86"
+    },
+    "entry-point/artifact_tools/runtime_replay.py": {
+      "bytes": 2365,
+      "sha256": "47e4f40416bba7f60ed8d0287204218e5ddf2cb9571b27cba13f1f01ea3978d1"
+    },
+    "entry-point/artifact_tools/runtime_stage.py": {
+      "bytes": 4060,
+      "sha256": "ce62e6faa68281ed8120cacbf4ebd201296a777c716defac5a2108dbc124a034"
+    },
+    "entry-point/docs/COMMANDS.md": {
+      "bytes": 3176,
+      "sha256": "2a32bdf0e4ef271566473fd8ddea95945a364f2cf9c51a2bb1d782f90be5ba59"
+    },
+    "entry-point/docs/CONTENTS.md": {
+      "bytes": 2095,
+      "sha256": "722cdfcdc35654fd5fda2ac5c6c6e0b48033d367626e2ab1cc3b63ee35b6f35d"
+    },
+    "entry-point/docs/COVERAGE.md": {
+      "bytes": 2674,
+      "sha256": "45d7f31b92ddc87acaad940452170db726c0caeda529754e3765c8d07693dcfd"
+    },
+    "entry-point/docs/RELEASE.md": {
+      "bytes": 7924,
+      "sha256": "9c5e84f40de4010d7b8b2e8040460ae56ac87fddfe0dbda2bf44fba953fd0a6b"
+    },
+    "entry-point/docs/RUNTIME_REPLAY.md": {
+      "bytes": 9780,
+      "sha256": "ebbba6ed178ade6f0d9f80f9c991a8dcdb957c925ddf8d46ae8d33250ce7288f"
+    },
+    "entry-point/expected/claims.json": {
+      "bytes": 34233,
+      "sha256": "a8d1de6abedf5d35b159b6c1af3f659116e8fc5d975374b1ba3507bf5818912b"
+    },
+    "entry-point/expected/provenance.json": {
+      "bytes": 333,
+      "sha256": "8729913cb0882db7a6d32d4e30ecfeb627738bb7dec0e4a83a07f1fd9b2177ae"
+    },
+    "entry-point/pytest.ini": {
+      "bytes": 42,
+      "sha256": "b160d82f7811555051f8966d8e02750a985227c1d022208c784e606946f2eada"
+    },
+    "entry-point/reproduce.py": {
+      "bytes": 10879,
+      "sha256": "780f7ab1f7483322fc27d33578764e45775271f33d092e575e6d7a4471e62118"
+    },
+    "entry-point/requirements-analysis.txt": {
+      "bytes": 189,
+      "sha256": "b10dbe7dd9520c650b8456b1451a3771096dfbf807e646a3ab60bc4943159ee0"
+    },
+    "entry-point/requirements-test.txt": {
+      "bytes": 14,
+      "sha256": "693d97bdd0fb5283060c3efadf25a90d0c3b59be09b25fac59f5f1c68a1f993b"
+    },
+    "entry-point/runtime-manifest.json": {
+      "bytes": 12929,
+      "sha256": "f45ca6c0f172b18b8bf20f3e57e1594fe7dc9dc229629c306cf58b7476698e88"
+    },
+    "entry-point/tests/test_candidate.py": {
+      "bytes": 5466,
+      "sha256": "fa384f81720f596435b42276add1f617f82d30df9be087077e4357a088572436"
+    },
+    "entry-point/tests/test_launcher.py": {
+      "bytes": 9358,
+      "sha256": "c051354a63cd218a1381cc324eab2b47e57c182a1b04bf87c385a49ab58ceff9"
+    },
+    "entry-point/tests/test_replay_rq1.py": {
+      "bytes": 366,
+      "sha256": "0eab2d434ca72b6fa642a753c0ac6f99df0f3a77c1d8278cac9e7026ca91d600"
+    },
+    "entry-point/tests/test_runtime_archive.py": {
+      "bytes": 1784,
+      "sha256": "4362383683966570fb22736585598b44dc24497d38026aa4c337ee59fa09a739"
+    },
+    "entry-point/tests/test_runtime_inventory.py": {
+      "bytes": 3121,
+      "sha256": "77a551e97cadf95b19becb66d098623e9b792201e0134d35cd4a559134f0735e"
+    },
+    "entry-point/tests/test_runtime_replay.py": {
+      "bytes": 2689,
+      "sha256": "08b9fa5724269b22d2eda6f7d9a87115de09de297b8d891a0679b79655c37bf4"
+    },
+    "entry-point/tests/test_runtime_stage.py": {
+      "bytes": 1899,
+      "sha256": "fbd740206ace58c2319d5643ce642fbf23bdaa8c92657471dfd639081254380e"
+    },
+    "entry-point/validation/analysis-verification.json": {
+      "bytes": 4775,
+      "sha256": "a7738e41b52e1dfe37316ca95a12683de4424442b9373c27d5566d1a471500e9"
+    },
+    "entry-point/validation/candidate-0.1.3.json": {
+      "bytes": 896,
+      "sha256": "1fdd2954df747b55a2956f3c57a89512b63bce5121b2b4c236f4f53773815b71"
+    },
+    "entry-point/validation/entry-point-2026-10-13.json": {
+      "bytes": 1043,
+      "sha256": "773a2fa0f9d1c2352c6048ff9a0101a90832c04a47f482df0583698980141591"
+    },
+    "entry-point/validation/figures-verification.json": {
+      "bytes": 4753,
+      "sha256": "089352c5d528e157db94592a074f02576d1de693bedce5f571f779dd2ec20446"
+    },
+    "entry-point/validation/paper-verification.json": {
+      "bytes": 205,
+      "sha256": "2053372bb00da4b25c533172a3994ec8a6b8423d98d7d7230284f6ab53a2d609"
+    },
+    "entry-point/validation/results-verification.json": {
+      "bytes": 488,
+      "sha256": "a4ec9020e7a0e84d964f2b5ef6911b33d9b3d22a939ee2fdd957385f58af46fc"
+    },
+    "entry-point/validation/rq2-replay-verification.json": {
+      "bytes": 1072,
+      "sha256": "35438d296f2cff3737d1173b773e5b3c1738fd3758435ace7c795e65c82ad66c"
+    },
+    "entry-point/validation/runtime-recovery-2026-10-13.json": {
+      "bytes": 1689,
+      "sha256": "a583f68bab7d571278fbe05ecf2a0ea2511595a2d2230122526233d4c64b07b7"
+    }
+  },
+  "scientificVerification": {
+    "rq1Original": {
+      "status": "PASS",
+      "cases": 9120,
+      "exactTaskLedgerMatches": 9120,
+      "familyDomainCounts": [
+        {
+          "family": "communication",
+          "domain": "pouta",
+          "cases": 360
+        },
+        {
+          "family": "communication",
+          "domain": "roihu",
+          "cases": 360
+        },
+        {
+          "family": "compute-queueing",
+          "domain": "pouta",
+          "cases": 1800
+        },
+        {
+          "family": "compute-queueing",
+          "domain": "roihu",
+          "cases": 1800
+        },
+        {
+          "family": "object-retrieval-compute",
+          "domain": "pouta",
+          "cases": 600
+        },
+        {
+          "family": "object-retrieval-compute",
+          "domain": "roihu",
+          "cases": 600
+        },
+        {
+          "family": "throughput-cpu",
+          "domain": "pouta",
+          "cases": 1800
+        },
+        {
+          "family": "throughput-cpu",
+          "domain": "roihu",
+          "cases": 1800
+        }
+      ],
+      "scope": "Java replay of every retained selected configuration; no new physical measurements"
+    },
+    "rq1Rebuilt": {
+      "status": "PASS",
+      "cases": 9120,
+      "exactTaskLedgerMatches": 9120,
+      "sourceArchiveSha256": "1a13608357c17df4a12b3512d48394c15ac778fa23bb76ed644acbc1cce682da",
+      "rebuiltFunctionalClassTreeSha256": "6aa0d36f8750f8c79b848b7df27d52c7706319b5de71c3d1d70945904b6cf13b",
+      "scope": "Independent source rebuild replay of every selected configuration; original binary validation retained separately"
+    },
+    "rq3Native": {
+      "status": "PASS",
+      "cases": 60,
+      "exactOriginalTaskLedgerMatches": 60,
+      "scope": "Task bytes matched after matching filenames independently of wall-clock output-directory names; host performance profiles are not compared for equality"
+    },
+    "rq3Comparison": {
+      "status": "PASS",
+      "cases": 75,
+      "originalScientificCountMatches": 75,
+      "exactOriginalCesTaskLedgerMatches": 25,
+      "pureEdgeSimRouteCacheGates": 25,
+      "scope": "All original cells verified across private runtime correctness runs; independent allocations and timings are not replacement benchmark measurements",
+      "receipts": [
+        {
+          "case": "d01000-s20261002-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 60205,
+          "receiptSha256": "21156dac69b6c912123f143366992a568b0db3f13229157b070da69ac1c4795a",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261002-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60104,
+          "receiptSha256": "7e370552254d6e142e90e159516537974a4ffe286e84b1e177b707ee9fcf9e43",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261002-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60104,
+          "receiptSha256": "06f32dd4fb30378af235afa53b120cd5f84083e54845c184a8c647468b421f37",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261003-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 59410,
+          "receiptSha256": "ddfcdc71c2ad3de71f36430a89a9181eb39252d2f22bc1bea50c079b0a222e3a",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261003-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60054,
+          "receiptSha256": "7900b10f15724db5fa066bf96a726f4e14260047ffac6243fd1efb6b8b3bfadb",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261003-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60054,
+          "receiptSha256": "369aed85dd21a853887778cd91a0c888056977422c87dc930d3d686cbe0a3805",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261004-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 60334,
+          "receiptSha256": "46b489a0b81100134e38965c6f28f3b92266ef8922062043cc4403aea55b1895",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261004-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60022,
+          "receiptSha256": "1f40887ea95da0182a995620ba3c9987ebf32ab7bbd8a76c9d62ad762e7f968c",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261004-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60022,
+          "receiptSha256": "0d3b0d81a824d53b85765d612700ae85f4c9b4fa19103d750d1a01cffe93a0fe",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261005-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 60290,
+          "receiptSha256": "de353be4d1bbd8e46d14303b5ac7b0030db9083aabb317191bd532866efe3b46",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261005-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60967,
+          "receiptSha256": "5f3e3ac5431a0158e03c5f77097b402a26aefd2f9475b1bb2997a5e583a21a44",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261005-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60967,
+          "receiptSha256": "2eea6e100f794128f04fb1de8ae213a10f0cd170e562067a35c1a085e6a281bc",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261006-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 59933,
+          "receiptSha256": "95703488cef92068ae129ba47a3295c92c461d26eea18f59a51bc5a9cb2165fa",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261006-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60132,
+          "receiptSha256": "65a7c187299fad36a67e10ee13446bf2f9033d84f54eb7e4ec30a5f8c3286fe7",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d01000-s20261006-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 60132,
+          "receiptSha256": "a65b65e4b1b754bb729e7ee7aaec4ed1c7a3da10baf9f497685d63ec4826f52e",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261002-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 300743,
+          "receiptSha256": "6c0a54af2efdba03a0d4c9f35adaf7aea71e265ba9595b21af852de5dd1cdcd4",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261002-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 300897,
+          "receiptSha256": "3a5cad74b6af9dd836f4aebd9c2816863035a902a3fbf54f4217752d5024071c",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261002-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 300897,
+          "receiptSha256": "89ae583f459d5e9ea57130bcc6a45a50dafee26eaeeb4a9a0b0543081b9c1083",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261003-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 299484,
+          "receiptSha256": "02479d0a2877c70bc022285cc872cd96afcdbaccb5544b9e8217572c8ea816ef",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261003-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 300224,
+          "receiptSha256": "a036241a43ff573de9d9db7bcb87bc0e387393de79f2481663b66224e3edde6d",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261003-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 300224,
+          "receiptSha256": "5ffc5e94636ed7d884ffb28518ba55c4254eb6e9b7c76435e364a7c12d651a4b",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261004-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 299609,
+          "receiptSha256": "e48d047b706609dbafd8cca2a9f64859a35295c16618a423079b2c42b2fde380",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261004-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 299867,
+          "receiptSha256": "3c9fcb72f93f66acc8b2a92c3145960308cbb963c2d7d6ac8e140039529f1827",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261004-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 299867,
+          "receiptSha256": "1799de1583e782941740fcedc63e604838d44c27fbac5ef4992e1bf69a7e5505",
+          "verifiedOutputArchiveSha256": "a53da2c4eb338931e472fa4c12f0c84e395eeebc122e434721d52f7d136a7725",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261005-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 301198,
+          "receiptSha256": "7f2c3b7994c139d1fc02e5deaaf381b782ef1d986e6ed6bd5aa38c828c6240f9",
+          "verifiedOutputArchiveSha256": "fc641ad6bc50ba80b268b931368d23ab8bd8585a4505e0f13677b16402236b13",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261005-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 301051,
+          "receiptSha256": "f68f96fedca4e15a3a410520f37bb073af907ed34a334b37370dc831bcb89962",
+          "verifiedOutputArchiveSha256": "9905935f2020215db84c195e3ab77694c979af82088609ed261f6d3703348cbe",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261005-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 301051,
+          "receiptSha256": "a8222a17d0247dff7238863bf125ee11a34e087c4ebf40468d91050dd65ad084",
+          "verifiedOutputArchiveSha256": "9044e1128f64f0dd94cf0b96c37ed8f9fbfe0263acf31abf6a78037d0edcc172",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261006-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 299467,
+          "receiptSha256": "02660a387f555365125a6188cb05819f81a0b7d18d1012b6fa8ba7622b5fdb62",
+          "verifiedOutputArchiveSha256": "7722b65851bd5edf62aec8f8759f6eef442f79e89a4d4b4cefb103370f04b957",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261006-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 299823,
+          "receiptSha256": "2a03d7d409631e0842601dc891affd1909aa6cb527d74af926080f9aa75b334f",
+          "verifiedOutputArchiveSha256": "079e62ebfea06a959300f072883a10a48f36724555c6633a3734e68e198953d6",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d05000-s20261006-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 299823,
+          "receiptSha256": "d2c1739ff946d7c50344a70bbde1985fd605fb8000fc949d93761944cceddc97",
+          "verifiedOutputArchiveSha256": "10b14fefde95ede64ad41aa45b3da6103509520fca94d02ae833d06d5d980bb4",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261002-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 601112,
+          "receiptSha256": "5d8b10bf5e216f4b7ae30bd1741b5ce514f7f4078bf73055d3a07c267e700f64",
+          "verifiedOutputArchiveSha256": "7072c5c3581f7747104d35d143f9325858485d861ed0ca53731cd7897dc933d3",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261002-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 601046,
+          "receiptSha256": "3779bf5744170ae2a418ca43c9cf9ce766d8a0f742e491316111b02738987fdf",
+          "verifiedOutputArchiveSha256": "135f4d7935eaedba7582b2488ab52ba85a6236b34eec6fee0f0ec3f880022f4b",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261002-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 601046,
+          "receiptSha256": "f7e634ec27d734ae6672d1438efbeecc3508a32118662b947e274989bec1db82",
+          "verifiedOutputArchiveSha256": "76d1525a671b1106dc4b6c0e313bd9fb58e55c0b1f7cb592096cfc5f11a9b490",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261003-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 598986,
+          "receiptSha256": "6ad3dd4a83e22011a6042e427074022f6b8614b36a0e023e69d3232cb5425418",
+          "verifiedOutputArchiveSha256": "df63f9afe749e9fcbd17af7ed188d06ff3356d476927d5940ace4a143aeec0ad",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261003-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 600270,
+          "receiptSha256": "fd2c1c699d24dc1476b16fde639ca485124ab9f9f90ddc4dc4291dfddf23319e",
+          "verifiedOutputArchiveSha256": "5a663fbfa9dfbe381d2863a3b1c1dd2e8ff84bd3db734050b892bb4d94d11a58",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261003-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 600270,
+          "receiptSha256": "7ae64168cf6a839385d3a96eb0d7432b494c6f3de4dba35be9a336f04324229b",
+          "verifiedOutputArchiveSha256": "6d4ae880629d57ffa572c5d06590f6500cb6aeec142ed5b8a685f78fd3585563",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261004-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 599567,
+          "receiptSha256": "4ecb269362f1ad5a77b80b3911ef6f5b95d8ffa708b4d25500e7c07c6681ea47",
+          "verifiedOutputArchiveSha256": "3490cbe67bbeeef2a75a9b5b929ac0a1212cd9d14553fa85bd3b4898a774ae56",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261004-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 599249,
+          "receiptSha256": "18e7450de5ac955c53a1046f52f82a4e12eae33da490a516eb9d434e82f33635",
+          "verifiedOutputArchiveSha256": "caba280a8473bbd2fa66e996edba5319ac56e87cade1d3a83fdde008d5ed6ea9",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261004-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 599249,
+          "receiptSha256": "195b3362dceac5541593242132cc1b31eca685e65c239da7cb485cf99520af05",
+          "verifiedOutputArchiveSha256": "f63454be371d9230407e2dd93be0d3b7b06d160a0e92335257e037658ef0306e",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261005-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 600546,
+          "receiptSha256": "e515766d4b83cc8ab1bf8a39c0fe065865cab8b762c0d78406b3846010f3af79",
+          "verifiedOutputArchiveSha256": "c04a5c7dce242135eda4df2426034d2821940d24ed4e0df134cc746e2112a936",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261005-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 601006,
+          "receiptSha256": "dc2b2b96d38fd3db8d94d92f4e865058443880f8da884f54732ec04f6127624b",
+          "verifiedOutputArchiveSha256": "3e5d2c1c07116dc7fd1b73e4834da74e9d6e32f6306095ac39d8c3034df5e8a5",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261005-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 601006,
+          "receiptSha256": "8485ed2490f6c0f3a2587c53192d10d02310457e97bfb88c09002a452eac4ad0",
+          "verifiedOutputArchiveSha256": "6c15e73b274e7ae159232289faa0b23cac91649812bc6996fccf0a33c8c767f5",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261006-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 599630,
+          "receiptSha256": "d2e8d9739468c9dbe5984c1a80bedb6a01fc26dd28b892a22dec786c1df01f6e",
+          "verifiedOutputArchiveSha256": "403a18ad7050c553692dfc799fb0c09ef0f2d1f1528dcbbc0aef6424b926d53e",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261006-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 600404,
+          "receiptSha256": "33ad4e2b6e3412a021d9ae010fe999428e61240579c72f83f70e596d6b5c6979",
+          "verifiedOutputArchiveSha256": "a6f48887e2c36c8761426fcdc4b54be4bedb90b8523efca79ebdfc57450a13b4",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d10000-s20261006-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 600404,
+          "receiptSha256": "5ac1835d2c890104961ab84512ce1e9bbd161f74190ab2215e890cf3a27fdc82",
+          "verifiedOutputArchiveSha256": "0c1a0e63a428acb7803a0bfe559e2e4c780345cc03d38f12d57074a555abbf7b",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261002-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1201413,
+          "receiptSha256": "db730c1eb089ec508833b1a32272a82e55672017f570c34da9c95d3a1455b58a",
+          "verifiedOutputArchiveSha256": "fdc542987d91347dc7c66a456db2bce2e77f55a2a1e9631837b045a719667bbc",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261002-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1201209,
+          "receiptSha256": "90d2506e57493bdc67072ee9953f3882499da73e1aa6707ace9706e2ffdb8e09",
+          "verifiedOutputArchiveSha256": "c64b2484ecbe7daa3e6a10a931afb92bc14cf2ad5324d184f473d5ff4742d87a",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261002-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1201209,
+          "receiptSha256": "5eb5134eb2ba29393a6762888ce65b5c9475abeaaa6944dc3a01d5506bda6ff8",
+          "verifiedOutputArchiveSha256": "dde75f5a6637b253650225140fdb9e4e2a61a94079a9333266258e7a3d810597",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261003-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1197466,
+          "receiptSha256": "c77e506dcb9dfbd8e8d8a8673c7fcf90ceb1469d7ed208bd98749a6ca91eecaa",
+          "verifiedOutputArchiveSha256": "a0d7c6ce66ad12e830de34b49cd90e8bf8c84327753d5251dcef97ae25d9a0d2",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261003-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1199627,
+          "receiptSha256": "cbce25dd99831f7e6296b1715db12e3bdfa4ff6ddfc0e5845bb27785506ebc17",
+          "verifiedOutputArchiveSha256": "e2b16ae811f3919c9bdff8ac5fbfb7763ea981c74609a16069aee74064ace485",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261003-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1199627,
+          "receiptSha256": "fdc0b5d6a5016e14c7c591704d57374e36e50fd0188694093eed4a64af26a267",
+          "verifiedOutputArchiveSha256": "7a9c28e105a45385ff7500bcbb64d7d71e182b0f8758e060f1c052e56b4a7235",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261004-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1198785,
+          "receiptSha256": "73d81886b9db0eb79208c486734642d55549e6bf348afc277d5ed3469912de1e",
+          "verifiedOutputArchiveSha256": "04e7235a23e4cc387dd60913b2afe2b3b5bae2cd2a4660cea9e97d8f848724f6",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261004-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1198814,
+          "receiptSha256": "b403fd6eb4356455886f13435a0dff759826ae93d8afeccbd2cd03249346f516",
+          "verifiedOutputArchiveSha256": "add5a573283ad580106b5d240f0970ecd9f2cbaadd96bf5751557fa3b940ece1",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261004-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1198814,
+          "receiptSha256": "6b2ce34a6054d6326813aafa073769cb638145d7de92a066d70cd3f653eb0579",
+          "verifiedOutputArchiveSha256": "daeb49309d8d39e2b33a6d67fbc1ff0f746f891199ecd501d82563c2660a5507",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261005-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1200445,
+          "receiptSha256": "b2dcf71e8d9e6bd899f2162f3407603e9204c9bdbcf0b3ad90adcb52229bae45",
+          "verifiedOutputArchiveSha256": "986822dcb531b278d8d571d4556b0237ec145eddfdc0c026e7a2ae37cdeae96e",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261005-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1199987,
+          "receiptSha256": "4fc4c56f7ffa99c4c6b47a6872ccd129cadcbcaebb4915a8b34406b73b2c0a6a",
+          "verifiedOutputArchiveSha256": "7b1d854cf41ed8fe35531691aab2e11f524c2e73411ce05a997c1c665dfc500f",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261005-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1199987,
+          "receiptSha256": "2e5360ac0423dd382b5e7c9f09724089cde66f93a72bc91683cc9c6bb53ce4ff",
+          "verifiedOutputArchiveSha256": "5a56b7ca1e865a99090d336be869383349e2c46cc878a5766047b14dbb6335a6",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261006-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1199879,
+          "receiptSha256": "8719d5048aa0926766cbd83f38ac0e0cd24885bcf9ae77451809411d9967dfbf",
+          "verifiedOutputArchiveSha256": "4f75ed784455882f840bd62e79567bc11eb515caf44f121e56d3bd5e1b9f7a1f",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261006-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1201601,
+          "receiptSha256": "74465792454db4127b8b162d7ed44be2af6820cfaa767a10e65acaa2e77a6b0c",
+          "verifiedOutputArchiveSha256": "85c5bbbc034250689b8e74a4a59ca30173aee51b8a16095fea2f7e37d0b565c0",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d20000-s20261006-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1201601,
+          "receiptSha256": "0d731bd260f2dbfb462a8ba7ac6370363684c4c466c561bd52949124e4a213ff",
+          "verifiedOutputArchiveSha256": "d74a5bf83cdbb2515b72a38d961e3908cc717580000a02675fbdb51918cdb42e",
+          "host": null,
+          "jobId": null
+        },
+        {
+          "case": "d30000-s20261002-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1800156,
+          "receiptSha256": "916408c0fce4559474ed5122c29d8338de5c0265a4b28acbb56b49d5580db71f",
+          "verifiedOutputArchiveSha256": "45bef0827c6b8f4112b656ed796e750e61eba61ae8692766727694cd65baa5ff",
+          "host": "rc4141",
+          "jobId": "2278835"
+        },
+        {
+          "case": "d30000-s20261002-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1801959,
+          "receiptSha256": "975abffd7509667f4da1f03b1228dd7ab4026e294af478aa4447be1a7e365e18",
+          "verifiedOutputArchiveSha256": "bf05563ee6410d54581f19bb9fd504e46523dca751bf60dfe0d300c353e83db7",
+          "host": "rc4141",
+          "jobId": "2278835"
+        },
+        {
+          "case": "d30000-s20261002-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1801959,
+          "receiptSha256": "856d269eb4a0672099baaf0ba56060292793d81d2af39f11e557012b2bec416b",
+          "verifiedOutputArchiveSha256": "d0df8dc60f8771803dbb7065ff67b2033edb2e9d129509b5cdc8ff964986b9df",
+          "host": "rc4141",
+          "jobId": "2278835"
+        },
+        {
+          "case": "d30000-s20261003-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1797115,
+          "receiptSha256": "1cd288d6dfdfcad3efcc52060b1bb8c8446a2bb3409b7e86e3d73961f130eccc",
+          "verifiedOutputArchiveSha256": "56f260b120159c02ee4e6b6994e532e67431a4d5c56103ce55d882bcc4fdc8e2",
+          "host": "rc4141",
+          "jobId": "2278836"
+        },
+        {
+          "case": "d30000-s20261003-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1798575,
+          "receiptSha256": "acf0ddfa90893412de3ac1cda30b69885362809d856c72e44e090e8588d2d1cd",
+          "verifiedOutputArchiveSha256": "c0b1f43211a4ed3ee518203e2e3884378b45138bfdcc0263a5d571784550063b",
+          "host": "rc4141",
+          "jobId": "2278836"
+        },
+        {
+          "case": "d30000-s20261003-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1798575,
+          "receiptSha256": "6c54e67d67baba82125a48721ab84723791e34ec5145ff88ec77f7d37e0536f7",
+          "verifiedOutputArchiveSha256": "de2de2edfded28b6d3c136bcbf16013658c48821cb24c32fe0a4994911764107",
+          "host": "rc4141",
+          "jobId": "2278836"
+        },
+        {
+          "case": "d30000-s20261004-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1798742,
+          "receiptSha256": "fc971a9e067ab277662e5af696013649d4bd1f33b4826226ce12ecb594623965",
+          "verifiedOutputArchiveSha256": "e92b86f9b20336bf5c5af83c82ad320df420d9a0a233e46e63ca5399ed695b5c",
+          "host": "rc4142",
+          "jobId": "2278837"
+        },
+        {
+          "case": "d30000-s20261004-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1799062,
+          "receiptSha256": "3bf5a174bd452ebfe809aab8d2e19ef31d1a1753678de2602a0eedc340ebb875",
+          "verifiedOutputArchiveSha256": "ba95ddb7de5ea70e59c0ead535a4a703f0824d94c4001eecc522328a6d1f616f",
+          "host": "rc4142",
+          "jobId": "2278837"
+        },
+        {
+          "case": "d30000-s20261004-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1799062,
+          "receiptSha256": "abcb454e24d1b5841da45ee937ae79696fce1dded084d7cf31c7503782620d3d",
+          "verifiedOutputArchiveSha256": "eb0d73aeb9fa4d3bdbe069a3db060f295b5fe56053f78a75ad577ddf89364f3a",
+          "host": "rc4142",
+          "jobId": "2278837"
+        },
+        {
+          "case": "d30000-s20261005-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1798794,
+          "receiptSha256": "5d8ef7edc834bfa816ee0ba1464f902ad2eab8a48cb542443b5fc92e80b066af",
+          "verifiedOutputArchiveSha256": "4372b5c2d4e98e1743519d2d3750f51d34d67db6cb43f867701efbf1b0ae699e",
+          "host": "rc5128",
+          "jobId": "2278838"
+        },
+        {
+          "case": "d30000-s20261005-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1799788,
+          "receiptSha256": "a1b2c07eb900578a24091387bf4df4fe6ec6062dc75812dffb0d92748a25c678",
+          "verifiedOutputArchiveSha256": "75d3d23ae8ed37c86027984ffbaffac0934cf4e92b4f5884237341a058d7a319",
+          "host": "rc5128",
+          "jobId": "2278838"
+        },
+        {
+          "case": "d30000-s20261005-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1799788,
+          "receiptSha256": "61ed2cb01b1cca92fa19b5144905beb88bc3bd33829fb310751745586ecf1aa0",
+          "verifiedOutputArchiveSha256": "974ed3f1453d3f7d3cc53954bfeaa77fd37dbe5945f8fdf8ec2dbf8cae948ba2",
+          "host": "rc5128",
+          "jobId": "2278838"
+        },
+        {
+          "case": "d30000-s20261006-ces",
+          "status": "PASS",
+          "originalGeneratedTasks": 1801355,
+          "receiptSha256": "da40c600ca006a4fc54a6284bae8798b804806c318628237fa77082aea51611f",
+          "verifiedOutputArchiveSha256": "68872640a020576689d323a2b36e7224aceb7486599fc035d9f67a61c76af9a0",
+          "host": "rc5128",
+          "jobId": "2278839"
+        },
+        {
+          "case": "d30000-s20261006-eisim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1800970,
+          "receiptSha256": "f077617e3a0a7802ddea1a02a00c5bb6caf52f8791440f5a70165046a7742502",
+          "verifiedOutputArchiveSha256": "e1deb2bfb38e21e8e5a35129a11a13770989b75b5b740fd11bb1288cb44ec417",
+          "host": "rc5128",
+          "jobId": "2278839"
+        },
+        {
+          "case": "d30000-s20261006-pureedgesim",
+          "status": "PASS",
+          "originalGeneratedTasks": 1800970,
+          "receiptSha256": "861390fbe7c7413bae4ab783c2be0f4683d4f130366b511f5cad5b4b740a1db5",
+          "verifiedOutputArchiveSha256": "9276b07afd686d36193724eb1d061c908d94559186369bd1b331532ab61bdae0",
+          "host": "rc5128",
+          "jobId": "2278839"
+        }
+      ]
+    },
+    "originalRawData": {
+      "status": "PASS",
+      "originalNativeCases": 60,
+      "originalComparisonCases": 75,
+      "files": 1535,
+      "uncompressedBytes": 28050030791,
+      "archive": "rq3-original-accepted-raw.tar.gz",
+      "bytes": 5092769287,
+      "sha256": "95064af19825236a7e2b03da4fc86257d6539988736a158b5a1f3ff397909687",
+      "scope": "Original accepted raw outputs, distinct from private replay measurements; native output hashes and all 135 original receipt identities checked against sealed evidence"
+    }
+  },
+  "limits": [
+    "No new physical acquisition",
+    "Validation timings are not replacement paper measurements",
+    "Public redistribution/private-provenance review and manuscript corrections remain",
+    "New replay raw outputs remain in owner-only remote staging; original paper raw data are packaged locally"
+  ]
+}

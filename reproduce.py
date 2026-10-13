@@ -15,6 +15,8 @@ from typing import Any
 import zipfile
 
 from artifact_tools.candidate import read, safe_relative, sha256, verify_bundle
+from artifact_tools.runtime_inventory import verify_runtimes, verify_private_package
+from artifact_tools.runtime_stage import stage_runtimes
 
 ROOT = Path(__file__).resolve().parent
 
@@ -132,7 +134,7 @@ def execute(args: argparse.Namespace, bundle: Path) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("status", "commands", "prepare", "verify", "results",
+    parser.add_argument("command", choices=("status", "commands", "runtime-verify", "runtime-stage", "private-package-verify", "replay-rq1", "prepare", "verify", "results",
                                             "figures", "paper", "all", "replay-rq2"))
     parser.add_argument("--archive", type=Path, help="Local pinned publication ZIP")
     parser.add_argument("--bundle-dir", type=Path, help="Verified extracted bundle; kept outside this repository")
@@ -141,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--paper", action="store_true", help="Compile the bundled manuscript with all")
     parser.add_argument("--replay-rq2", action="store_true", help="Replay six native cases with all")
     parser.add_argument("--java", default="java")
+    parser.add_argument("--runtime-dir", type=Path, help="External directory containing the privately recovered runtime archives")
+    parser.add_argument("--package-dir", type=Path, help="External privately assembled publication package")
     args = parser.parse_args(argv)
     try:
         record = release_record()
@@ -149,6 +153,28 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.command == "commands":
             print((ROOT / "docs/COMMANDS.md").read_text())
+            return 0
+        if args.command == "private-package-verify":
+            if args.package_dir is None:
+                parser.error("--package-dir is required for private-package-verify")
+            print(json.dumps(verify_private_package(args.package_dir, ROOT / "private-package-manifest.json"), indent=2))
+            return 0
+        if args.command == "replay-rq1":
+            if args.work_dir is None or args.work_dir.resolve().is_relative_to(ROOT) or ROOT.is_relative_to(args.work_dir.resolve()):
+                parser.error("replay-rq1 requires --work-dir pointing to external verified staging")
+            subprocess.run([sys.executable, "-B", "-m", "artifact_tools.replay_rq1",
+                            "--root", str(args.work_dir.resolve())], check=True, cwd=ROOT)
+            return 0
+        if args.command in ("runtime-verify", "runtime-stage"):
+            if args.runtime_dir is None:
+                parser.error("--runtime-dir is required for runtime-verify")
+            if args.command == "runtime-stage":
+                if args.work_dir is None or args.work_dir.resolve().is_relative_to(ROOT) or ROOT.is_relative_to(args.work_dir.resolve()):
+                    parser.error("runtime-stage requires a fresh --work-dir outside the repository")
+                receipt = stage_runtimes(args.runtime_dir, ROOT / "runtime-manifest.json", args.work_dir)
+            else:
+                receipt = verify_runtimes(args.runtime_dir, ROOT / "runtime-manifest.json")
+            print(json.dumps(receipt, indent=2))
             return 0
         if (args.paper or args.replay_rq2) and args.command != "all":
             parser.error("--paper and --replay-rq2 apply only to all; use the corresponding standalone command")

@@ -191,3 +191,17 @@ def test_stage_flags_are_not_silently_ignored() -> None:
     with pytest.raises(SystemExit) as error:
         reproduce.main(["verify", "--paper"])
     assert error.value.code == 2
+
+
+@pytest.mark.parametrize("command", ["runtime-stage", "replay-rq1"])
+def test_runtime_commands_require_external_directory(command: str, monkeypatch: pytest.MonkeyPatch) -> None:
+    def forbidden(*args: Any, **kwargs: Any) -> None:
+        raise AssertionError("Dependent work ran before argument validation")
+    monkeypatch.setattr(reproduce, "stage_runtimes", forbidden)
+    monkeypatch.setattr(reproduce.subprocess, "run", forbidden)
+    argv = [command, "--work-dir", str(reproduce.ROOT)]
+    if command == "runtime-stage":
+        argv += ["--runtime-dir", "/unused"]
+    with pytest.raises(SystemExit) as error:
+        reproduce.main(argv)
+    assert error.value.code == 2

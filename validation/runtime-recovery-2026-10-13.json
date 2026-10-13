@@ -1,0 +1,58 @@
+{
+  "schema": "ces-private-runtime-recovery/v1",
+  "status": "PASS",
+  "updated": "2026-10-13T21:23:49+03:00",
+  "privacy": "Private local staging; unpushed repository changes; no public deposit",
+  "rq1": {
+    "originalCases": 9120,
+    "sourceRebuiltCases": 9120,
+    "exactTaskLedgerMatchesPerReplay": 9120
+  },
+  "rq2": {
+    "targets": [
+      "native",
+      "docker",
+      "kubernetes",
+      "slurm"
+    ],
+    "casesPerTarget": 6,
+    "scientificCsvHashesPerTarget": 24
+  },
+  "rq3Native": {
+    "cases": 60,
+    "exactOriginalTaskLedgerMatches": 60
+  },
+  "rq3Comparison": {
+    "cases": 75,
+    "originalScientificCountMatches": 75,
+    "exactOriginalCesTaskLedgerMatches": 25,
+    "pureEdgeSimRouteCacheGates": 25
+  },
+  "originalRq3Raw": {
+    "cases": 135,
+    "files": 1535,
+    "uncompressedBytes": 28050030791,
+    "archiveBytes": 5092769287,
+    "archiveSha256": "95064af19825236a7e2b03da4fc86257d6539988736a158b5a1f3ff397909687"
+  },
+  "runtimePayloadFiles": 41,
+  "tests": {
+    "launcherPerPythonVersion": 63,
+    "pythonVersions": [
+      "3.12",
+      "3.14"
+    ],
+    "privateSealer": 5
+  },
+  "offlineDependencyInstallation": [
+    "macOS ARM64 Python 3.14",
+    "Linux amd64 Python 3.12"
+  ],
+  "draftCompile": "Verified with independently extracted Tectonic and retained cache; downloads disabled",
+  "limits": [
+    "Physical campaigns not reacquired",
+    "Validation timings/memory are not replacement paper performance evidence",
+    "New replay raw outputs remain in owner-only remote staging; original paper raw data packaged locally",
+    "Public redistribution/private-provenance review, immutable deposit/DOI and manuscript corrections remain"
+  ]
+}
