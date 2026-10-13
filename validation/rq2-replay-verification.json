@@ -1,0 +1,39 @@
+{
+  "actualJavaVersion": "openjdk version \"21.0.4\" 2024-07-16 LTS\nOpenJDK Runtime Environment Corretto-21.0.4.7.1 (build 21.0.4+7-LTS)\nOpenJDK 64-Bit Server VM Corretto-21.0.4.7.1 (build 21.0.4+7-LTS, mixed mode, sharing)\n",
+  "exactScientificFileMatches": 24,
+  "runs": [
+    {
+      "matchedFiles": 4,
+      "run": "constant-baseline-r0",
+      "tasks": 5817
+    },
+    {
+      "matchedFiles": 4,
+      "run": "constant-baseline-r1",
+      "tasks": 5817
+    },
+    {
+      "matchedFiles": 4,
+      "run": "temporal-baseline-r0",
+      "tasks": 5817
+    },
+    {
+      "matchedFiles": 4,
+      "run": "temporal-baseline-r1",
+      "tasks": 5817
+    },
+    {
+      "matchedFiles": 4,
+      "run": "temporal-high-load-r0",
+      "tasks": 18282
+    },
+    {
+      "matchedFiles": 4,
+      "run": "temporal-high-load-r1",
+      "tasks": 18282
+    }
+  ],
+  "runtimeArchiveSha256": "d119aef9f129f3d93cecf26e025d9d196f9930300c4253bdd575509b9971356b",
+  "scope": "Six fresh native runs of three original configurations; not a new four-target campaign",
+  "status": "PASS"
+}

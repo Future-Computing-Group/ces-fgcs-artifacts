@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the final archived artifact version and DOI once deposited; this is a preparation repository."
+title: "CES FGCS paper reproduction artifacts"
+type: dataset
+authors:
+  - family-names: Do
+    given-names: Nam
+    affiliation: University of Oulu
+repository-code: https://github.com/Future-Computing-Group/ces-fgcs-artifacts

@@ -1,0 +1,9 @@
+{
+  "analysisVerificationSha256": "a7738e41b52e1dfe37316ca95a12683de4424442b9373c27d5566d1a471500e9",
+  "claimsSha256": "1427e6ee14bc528b9a2508cc8a36c9dbfc4935c3bcafbf940017a2b23a45dedc",
+  "comparison": "Exact scientific values; RQ1 rows keyed by endpoint",
+  "experimentChecks": 11,
+  "publicationManifestSha256": "da399fef9ee6d90bc3433b5a633ce55f2a6a54a956b95f1f473caf51e435ccdf",
+  "scope": "Stored-data reanalysis; no simulation replay or physical acquisition",
+  "status": "PASS"
+}

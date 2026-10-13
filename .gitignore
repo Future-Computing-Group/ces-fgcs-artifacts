@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.cache/
+data/
+results/
+inputs/
+*.zip
+*.tar.gz
+*.jar
+*.sif
+.env
+*.pem
+*.private-key
+.DS_Store

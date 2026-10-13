@@ -1,0 +1,198 @@
+{
+  "experiments": [
+    {
+      "allEndpointsCovered": 176,
+      "analysis": "analysis/rq1/compute-queueing/pouta/analysis.json",
+      "checkedArtifacts": 27006,
+      "experiment": "rq1/compute-queueing/pouta",
+      "status": "PASS",
+      "traces": 180
+    },
+    {
+      "allEndpointsCovered": 175,
+      "analysis": "analysis/rq1/compute-queueing/roihu/analysis.json",
+      "checkedArtifacts": 27011,
+      "experiment": "rq1/compute-queueing/roihu",
+      "status": "PASS",
+      "traces": 180
+    },
+    {
+      "checkedArtifacts": 27950,
+      "coverage": {
+        "completionThroughputTasksPerSecond": {
+          "covered": 177,
+          "rate": 0.9833333333333333,
+          "total": 180
+        },
+        "processCpuUtilizationPercent": {
+          "covered": 174,
+          "rate": 0.9666666666666667,
+          "total": 180
+        }
+      },
+      "experiment": "rq1/throughput-cpu/roihu",
+      "status": "PASS",
+      "traces": 180
+    },
+    {
+      "checkedArtifacts": 35866,
+      "coverage": {
+        "completionThroughputTasksPerSecond": {
+          "covered": 180,
+          "rate": 1.0,
+          "total": 180
+        },
+        "processCpuUtilizationPercent": {
+          "covered": 180,
+          "rate": 1.0,
+          "total": 180
+        }
+      },
+      "experiment": "rq1/throughput-cpu/pouta",
+      "status": "PASS",
+      "traces": 180
+    },
+    {
+      "capacityCoverage": {
+        "completionThroughputTasksPerSecond": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "processCpuUtilizationPercent": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        }
+      },
+      "computeCoverage": {
+        "busyCycleMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "busyCycleP90Seconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "queueMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "queueP90Seconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "serviceMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "serviceP90Seconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        }
+      },
+      "experiment": "rq1/object-retrieval-compute/pouta",
+      "status": "PASS",
+      "traces": 60
+    },
+    {
+      "capacityCoverage": {
+        "completionThroughputTasksPerSecond": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "processCpuUtilizationPercent": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        }
+      },
+      "computeCoverage": {
+        "busyCycleMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "busyCycleP90Seconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "queueMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "queueP90Seconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "serviceMedianSeconds": {
+          "covered": 60,
+          "rate": 1.0,
+          "total": 60
+        },
+        "serviceP90Seconds": {
+          "covered": 57,
+          "rate": 0.95,
+          "total": 60
+        }
+      },
+      "experiment": "rq1/object-retrieval-compute/roihu",
+      "status": "PASS",
+      "traces": 60
+    },
+    {
+      "checkedArtifacts": 11462,
+      "coverage": {
+        "endToEndQ50": 0.9944444444444445,
+        "endToEndQ90": 0.9972222222222222,
+        "networkQ50": 0.9972222222222222,
+        "networkQ90": 1.0,
+        "throughput": 0.9972222222222222
+      },
+      "experiment": "rq1/communication/pouta",
+      "status": "PASS",
+      "traces": 360
+    },
+    {
+      "checkedArtifacts": 11462,
+      "coverage": {
+        "endToEndQ50": 1.0,
+        "endToEndQ90": 1.0,
+        "networkQ50": 1.0,
+        "networkQ90": 1.0,
+        "throughput": 1.0
+      },
+      "experiment": "rq1/communication/roihu",
+      "status": "PASS",
+      "traces": 360
+    },
+    {
+      "exactScientificMatches": 24,
+      "experiment": "rq2/execution-reproducibility",
+      "runs": 24,
+      "status": "PASS"
+    },
+    {
+      "experiment": "rq3/ces-scalability",
+      "runs": 60,
+      "status": "PASS"
+    },
+    {
+      "experiment": "rq3/simulator-comparison",
+      "runs": 75,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Retained primary measurements, ledgers, profiling records and sealed receipts; no new physical acquisition.",
+  "status": "PASS"
+}

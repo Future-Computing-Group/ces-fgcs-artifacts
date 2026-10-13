@@ -1,0 +1,19 @@
+{
+  "schema": "ces-artifact-entry/v1",
+  "status": "candidate; not deposited publicly",
+  "version": "0.1.3",
+  "archive": {
+    "filename": "ces-fgcs-publication-candidate-0.1.3.zip",
+    "bytes": 1342641644,
+    "sha256": "391631086fbbd1469562a3d9fff8d4e579a4453d4872363262d9f66e0360dcf5",
+    "root": "ces-fgcs-publication-candidate-0.1.3",
+    "url": null,
+    "doi": null
+  },
+  "manifestSha256": "da399fef9ee6d90bc3433b5a633ce55f2a6a54a956b95f1f473caf51e435ccdf",
+  "runnerSha256": "cf8d4d2efddba70800ffe784cd9941d363f9ca1c5ce992b355add3aca7b8bf29",
+  "softwareRepository": "https://github.com/Future-Computing-Group/ces-platform",
+  "softwareCommit": "d88e52023f0fd1af7db80c2e9393774af05f008d",
+  "softwareRole": "Maintained cleaned platform; not the historical identity of every campaign",
+  "paperSha256": "a0bf71253617d5a2f9d697a7ff4668b95685f5ad5c97b9ae248f09d0204d6f6b"
+}
