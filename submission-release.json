@@ -1,0 +1,53 @@
+{
+  "schema": "ces-clean-submission-record/v1",
+  "version": "0.3.0",
+  "status": "PRIVATE_VERIFIED_REVIEW_CANDIDATE",
+  "manifestSha256": "0c3c29ce3c536f89745873bb0db2f6202923ff6108f6157954dd927a138020f8",
+  "launcherSha256": "df99f85d748ec88af1f978bf08fdd6f366fd71ca0d2bd65c21627893452c8a52",
+  "files": 135,
+  "totalPayloadBytes": 4567141711,
+  "publicUrl": null,
+  "doi": null,
+  "dataLicense": "CC-BY-4.0; author approved",
+  "dependencyDistribution": "External publisher downloads with recorded hashes; no third-party runtime binaries or container images shipped",
+  "privateArchive": {
+    "filename": "ces-fgcs-submission-0.3.0.zip",
+    "bytes": 4567199085,
+    "sha256": "b8930da774e7244fee1b60cc529d74488c36a0c650f06094dd9d716e0224d279",
+    "files": 137,
+    "status": "PRIVATE_VERIFIED_ARCHIVE",
+    "publicUrl": null,
+    "githubRelease": {
+      "repository": "Future-Computing-Group/ces-fgcs-artifacts",
+      "tag": "submission-0.3.0",
+      "access": "Private repository collaborators only",
+      "parts": [
+        {
+          "filename": "ces-fgcs-submission-0.3.0.zip.part001",
+          "bytes": 1073741824,
+          "sha256": "45a76ce328743a4eb98e75fcdbc5bf829ccda778471c0a702390fe2e295d50e8"
+        },
+        {
+          "filename": "ces-fgcs-submission-0.3.0.zip.part002",
+          "bytes": 1073741824,
+          "sha256": "646fbd59182bb78817cc4891d58be09fb8ecb65b05fdac6dd72f05767fc35c44"
+        },
+        {
+          "filename": "ces-fgcs-submission-0.3.0.zip.part003",
+          "bytes": 1073741824,
+          "sha256": "2640bb19532ac65ef3e442d13f6babb20aea5b143439d3516e18cc8f21ebc8d1"
+        },
+        {
+          "filename": "ces-fgcs-submission-0.3.0.zip.part004",
+          "bytes": 1073741824,
+          "sha256": "3f1c263eb0fc8a2cc086f694746ef1120670c9ba9ca994ce4648a901b3003790"
+        },
+        {
+          "filename": "ces-fgcs-submission-0.3.0.zip.part005",
+          "bytes": 272231789,
+          "sha256": "a7e6176a5f098ae6ba6e7927f95788b97ab95cd38bbc94463c4493f31853327f"
+        }
+      ]
+    }
+  }
+}

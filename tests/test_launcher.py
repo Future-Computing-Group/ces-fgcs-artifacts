@@ -205,3 +205,38 @@ def test_runtime_commands_require_external_directory(command: str, monkeypatch: 
     with pytest.raises(SystemExit) as error:
         reproduce.main(argv)
     assert error.value.code == 2
+
+
+def test_clean_submission_verifies_pinned_launcher_before_package(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    repo = tmp_path / 'repo'
+    repo.mkdir()
+    root = tmp_path / 'clean'
+    root.mkdir()
+    (root / 'reproduce.py').write_text('trusted reader source\n')
+    files = {'reproduce.py': {'bytes': (root / 'reproduce.py').stat().st_size,
+                             'sha256': reproduce.sha256(root / 'reproduce.py')}}
+    (root / 'submission-manifest.json').write_text(json.dumps({'schema': 'ces-fgcs-submission/v1', 'files': files}))
+    checksum = reproduce.sha256(root / 'submission-manifest.json')
+    (root / 'submission-seal.json').write_text(json.dumps({'manifestSha256': checksum}))
+    (repo / 'submission-release.json').write_text(json.dumps({
+        'schema': 'ces-clean-submission-record/v1', 'manifestSha256': checksum,
+        'launcherSha256': reproduce.sha256(root / 'reproduce.py')}))
+    monkeypatch.setattr(reproduce, 'ROOT', repo)
+    from artifact_tools import submission_launcher
+    previous_root = submission_launcher.ROOT
+    monkeypatch.setattr(submission_launcher, 'ROOT', previous_root)
+    assert reproduce.main(['submission-verify', '--package-dir', str(root)]) == 0
+    (root / 'reproduce.py').write_text('changed reader source\n')
+    def forbidden() -> None:
+        raise AssertionError('Dependent package verification ran with untrusted reader identity')
+    monkeypatch.setattr(submission_launcher, 'verify', forbidden)
+    assert reproduce.main(['submission-verify', '--package-dir', str(root)]) == 1
+
+
+def test_clean_selection_tamper_stops_before_execution(tmp_path:Path):
+    root=tmp_path/'clean';root.mkdir();(root/'reproduce.py').write_text('print("trusted")')
+    (root/'submission-manifest.json').write_text('{}')
+    selection={'schema':'ces-clean-submission-record/v1','manifestSha256':sha256(root/'submission-manifest.json'),'launcherSha256':sha256(root/'reproduce.py')}
+    assert reproduce.selected_submission(root,selection)==root
+    (root/'reproduce.py').write_text('print("modified")')
+    with pytest.raises(ValueError,match='identity differs'):reproduce.selected_submission(root,selection)

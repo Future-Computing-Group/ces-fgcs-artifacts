@@ -132,10 +132,22 @@ def execute(args: argparse.Namespace, bundle: Path) -> None:
     subprocess.run(command, check=True, env=environment)
 
 
+def selected_submission(package: Path, selection: dict[str, Any]) -> Path:
+    package = package.resolve(strict=True)
+    if selection.get("schema") != "ces-clean-submission-record/v1":
+        raise ValueError("Invalid clean submission record")
+    for filename, expected in (("submission-manifest.json", selection["manifestSha256"]),
+                               ("reproduce.py", selection["launcherSha256"])):
+        path = package / filename
+        if path.is_symlink() or not path.is_file() or sha256(path) != expected:
+            raise ValueError("Clean submission identity differs: " + filename)
+    return package
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("status", "commands", "runtime-verify", "runtime-stage", "private-package-verify", "replay-rq1", "prepare", "verify", "results",
-                                            "figures", "paper", "all", "replay-rq2"))
+    parser.add_argument("command", choices=("status", "commands", "submission-verify", "runtime-verify", "runtime-stage", "private-package-verify", "replay-rq1", "prepare", "verify", "results",
+                                            "figures", "paper", "all", "replay-rq2", "replay-rq3-native", "replay-rq3-comparison", "build-source"))
     parser.add_argument("--archive", type=Path, help="Local pinned publication ZIP")
     parser.add_argument("--bundle-dir", type=Path, help="Verified extracted bundle; kept outside this repository")
     parser.add_argument("--work-dir", type=Path, help="Fresh output directory outside the repository and bundle")
@@ -143,6 +155,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--paper", action="store_true", help="Compile the bundled manuscript with all")
     parser.add_argument("--replay-rq2", action="store_true", help="Replay six native cases with all")
     parser.add_argument("--java", default="java")
+    parser.add_argument("--target", choices=("native", "docker", "kubernetes", "slurm"), default="native")
+    parser.add_argument("--component", choices=("rq1", "rc25", "rq3", "eisim", "pureedgesim"))
+    parser.add_argument("--javac", default="javac")
+    parser.add_argument("--cell")
     parser.add_argument("--runtime-dir", type=Path, help="External directory containing the privately recovered runtime archives")
     parser.add_argument("--package-dir", type=Path, help="External privately assembled publication package")
     args = parser.parse_args(argv)
@@ -153,6 +169,29 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.command == "commands":
             print((ROOT / "docs/COMMANDS.md").read_text())
+            return 0
+        delegated = {"verify", "all", "results", "figures", "paper", "replay-rq2", "runtime-verify",
+                     "runtime-stage", "replay-rq1", "replay-rq3-native", "replay-rq3-comparison", "build-source"}
+        if args.package_dir is not None and args.command in delegated:
+            package = selected_submission(args.package_dir, read(ROOT / "submission-release.json"))
+            command = [sys.executable, "-B", str(package / "reproduce.py"), args.command,
+                       "--java", args.java, "--target", args.target, "--javac", args.javac]
+            for option, value in (("--work-dir", args.work_dir), ("--evidence-dir", args.evidence_dir),
+                                  ("--component", args.component), ("--cell", args.cell)):
+                if value is not None: command += [option, str(value)]
+            if args.paper: command.append("--paper")
+            if args.replay_rq2: command.append("--replay-rq2")
+            subprocess.run(command, check=True)
+            return 0
+        if args.command in {"replay-rq3-native", "replay-rq3-comparison", "build-source"}:
+            parser.error("This command requires --package-dir for the selected clean submission")
+        if args.command == "submission-verify":
+            if args.package_dir is None:
+                parser.error("--package-dir is required for submission-verify")
+            package = selected_submission(args.package_dir, read(ROOT / "submission-release.json"))
+            from artifact_tools import submission_launcher
+            submission_launcher.ROOT = package
+            print(json.dumps(submission_launcher.verify(), indent=2))
             return 0
         if args.command == "private-package-verify":
             if args.package_dir is None:

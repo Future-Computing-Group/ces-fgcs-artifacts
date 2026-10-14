@@ -47,3 +47,36 @@ def test_identity_failure_does_not_create_stage(tmp_path: Path) -> None:
     with pytest.raises(ValueError):
         stage_runtimes(tmp_path, record, destination)
     assert not destination.exists()
+
+
+def test_stage_checks_before_import(tmp_path: Path) -> None:
+    import json
+    from artifact_tools.runtime_stage import verify_stage
+    from artifact_tools.candidate import sha256
+    source = tmp_path/'controller.py'
+    source.write_text('print("original")')
+    manifest = tmp_path/'stage-inputs.json'
+    manifest.write_text(json.dumps({'controller.py':sha256(source)}))
+    (tmp_path/'staging-verification.json').write_text(json.dumps({'inputManifestSha256':sha256(manifest)}))
+    verify_stage(tmp_path)
+    source.write_text('print("changed")')
+    with pytest.raises(ValueError):verify_stage(tmp_path)
+
+
+def test_minimal_stage_failure_is_atomic(tmp_path: Path) -> None:
+    from artifact_tools.runtime_stage import stage_paper
+    destination=tmp_path/'new-stage'
+    with pytest.raises(FileNotFoundError):stage_paper(tmp_path/'missing-package',destination)
+    assert not destination.exists()
+
+
+def test_stage_rejects_untracked_imports(tmp_path:Path) -> None:
+    import json
+    from artifact_tools.runtime_stage import verify_stage
+    from artifact_tools.candidate import sha256
+    source=tmp_path/'replay-inputs/source/controller.py';source.parent.mkdir(parents=True);source.write_text('trusted')
+    manifest=tmp_path/'stage-inputs.json';manifest.write_text(json.dumps({'replay-inputs/source/controller.py':sha256(source)}))
+    (tmp_path/'staging-verification.json').write_text(json.dumps({'inputManifestSha256':sha256(manifest)}))
+    verify_stage(tmp_path)
+    (source.parent/'untracked.py').write_text('untracked')
+    with pytest.raises(ValueError,match='inventory differs'):verify_stage(tmp_path)

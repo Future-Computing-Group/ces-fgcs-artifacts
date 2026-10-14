@@ -237,7 +237,9 @@ def paper(root: Path, work: Path) -> None:
         "note": "Draft snapshot; compilation does not establish final editorial or visual approval"})
 
 
-def replay_rq2(root: Path, work: Path, evidence: Path, java: str) -> None:
+def replay_rq2(root: Path, work: Path, evidence: Path, java: str, target: str = "native") -> None:
+    if target not in {"native", "docker", "kubernetes", "slurm"}:
+        raise ValueError("Invalid RQ2 target")
     identity_path = root / "NATIVE_RUNTIME.json"
     if not identity_path.is_file():
         raise RuntimeError("This candidate does not contain the original RQ2 native runtime")
@@ -252,18 +254,26 @@ def replay_rq2(root: Path, work: Path, evidence: Path, java: str) -> None:
     if not extracted.exists():
         safe_extract(archive, extracted, identity["root"])
     runtime = extracted / identity["root"]
-    verify_runtime(runtime, identity["files"])
+    if identity.get("externalDependencies"):
+        sys.path.insert(0, str(root.parent))
+        from artifact_tools.dependency_bootstrap import bootstrap
+        lock = root.parent / "dependencies.lock.json"
+        bootstrap(lock, runtime / "lib")
+        expected = {**identity["files"], **{"lib/" + item["name"]: item["sha256"] for item in read(lock)["files"]}}
+        verify_runtime(runtime, expected)
+    else:
+        verify_runtime(runtime, identity["files"])
     java_path = shutil.which(java)
     if java_path is None:
         raise RuntimeError("A Java runtime is required for RQ2 replay")
-    output = work / "rq2-native-replay"
+    output = work / ("rq2-" + target + "-replay")
     if output.exists():
         raise FileExistsError(output)
     runner = evidence / "software/campaign/commands/run_rq2_configuration_breadth_rc25.py"
     control = evidence / "rq2/execution-reproducibility/control"
     classpath = f"{runtime / 'ces.jar'}{os.pathsep}{runtime / 'lib'}/*"
     run([sys.executable, "-B", str(runner), "--control", str(control), "--output", str(output),
-         "--target", "native", "--java", java_path, "--classpath", classpath], cwd=work)
+         "--target", target, "--java", java_path, "--classpath", classpath], cwd=work)
     complete = read(output / "complete.json")
     if complete.get("status") != "completed" or complete.get("runs") != 6:
         raise ValueError("All six native replay runs must complete")
@@ -272,7 +282,7 @@ def replay_rq2(root: Path, work: Path, evidence: Path, java: str) -> None:
         for repetition in range(2):
             name = f"{case['id']}-r{repetition}"
             actual = read(output / name / "receipt.json")
-            original = read(evidence / "rq2/execution-reproducibility/native" / name / "receipt.json")
+            original = read(evidence / "rq2/execution-reproducibility" / target / name / "receipt.json")
             if actual["tasks"] != original["tasks"] or set(actual["scientificFiles"]) != set(original["scientificFiles"]):
                 raise ValueError("Replay task count or scientific output roles differ")
             for role, record in actual["scientificFiles"].items():
@@ -280,11 +290,13 @@ def replay_rq2(root: Path, work: Path, evidence: Path, java: str) -> None:
                 if sha256(path) != record["sha256"] or record["sha256"] != original["scientificFiles"][role]["sha256"]:
                     raise ValueError(f"Replay scientific output differs: {name}/{role}")
             checks.append({"run": name, "tasks": actual["tasks"], "matchedFiles": 4})
-    write_new(work / "rq2-replay-verification.json", {
+    write_new(work / ("rq2-" + target + "-replay-verification.json" if target != "native" else "rq2-replay-verification.json"), {
         "status": "PASS", "runs": checks, "exactScientificFileMatches": 24,
         "runtimeArchiveSha256": identity["archiveSha256"],
         "actualJavaVersion": read(output / "start.json")["javaVersion"],
-        "scope": "Six fresh native runs of three original configurations; not a new four-target campaign"})
+        "target": target,
+        "scope": "Six fresh runs of three original configurations on the stated target; validation only",
+        "runtimeIdentityNote": "Frozen start receipt retains the historical protocol image pin; this is not the identity of a newly built container"})
 
 
 def verify_runtime(runtime: Path, inventory: Mapping[str, str]) -> None:
@@ -305,7 +317,8 @@ def main() -> None:
     parser.add_argument("--bundle", type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument("--work-dir", type=Path)
     parser.add_argument("--paper", action="store_true", help="Also compile the manuscript with all")
-    parser.add_argument("--java", default="java", help="Java executable for native RQ2 replay")
+    parser.add_argument("--java", default="java", help="Java executable or verified transport adapter")
+    parser.add_argument("--target", choices=("native", "docker", "kubernetes", "slurm"), default="native")
     parser.add_argument("--evidence-dir", type=Path,
                         help="Reuse an existing original evidence directory; all identities/files are still verified")
     parser.add_argument("--replay-rq2", action="store_true", dest="include_rq2_replay",
@@ -326,7 +339,7 @@ def main() -> None:
         return
     evidence = evidence_root(root, work, args.evidence_dir)
     if args.command == "replay-rq2":
-        replay_rq2(root, work, evidence, args.java)
+        replay_rq2(root, work, evidence, args.java, args.target)
         return
     if args.command in ("results", "all"):
         results(root, work, evidence)
@@ -335,7 +348,7 @@ def main() -> None:
     if args.command == "all" and args.paper:
         paper(root, work)
     if args.command == "all" and args.include_rq2_replay:
-        replay_rq2(root, work, evidence, args.java)
+        replay_rq2(root, work, evidence, args.java, args.target)
 
 
 if __name__ == "__main__":

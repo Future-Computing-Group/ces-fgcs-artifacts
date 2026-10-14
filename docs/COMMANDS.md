@@ -1,30 +1,21 @@
 # Commands
 
-Run commands from the repository root with the analysis environment's Python. `reproduce.py` is the entry point; underlying frozen scientific scripts stay inside the package.
+Use `reproduce.py COMMAND --package-dir /path/to/package` for the selected clean submission. This first checks the selected launcher/manifest, then delegates to the package's verified entry point.
 
-| Command | What it does |
+| Command | Result |
 |---|---|
-| `status` | Shows release identity and availability; no evidence is needed. |
-| `commands` | Displays this command guide. |
-| `runtime-verify --runtime-dir DIR` | Verifies the privately recovered runtime and input archives. |
-| `runtime-stage --runtime-dir DIR --work-dir DIR` | Reconstructs all historical replay inputs in a fresh external directory; submits no jobs. |
-| `replay-rq1 --work-dir DIR` | On Linux/Apptainer, verifies staged identities and checks all 9,120 original task-ledger hashes. |
-| `private-package-verify --package-dir DIR` | Checks the complete privately assembled package against its separate pinned inventory. File identity and scientific replay receipts remain separate checks. |
-| `prepare --archive ZIP` | Checks and safely extracts the pinned ZIP into the external cache. |
-| `verify` | Verifies the complete publication package. |
-| `verify --work-dir DIR` | Also extracts and verifies the original evidence. |
-| `results --work-dir DIR` | Verifies inputs, runs eight evidence tests and eleven analyses, then compares regenerated numerical claims. |
-| `figures --work-dir DIR` | Uses matching successful analysis receipts to regenerate ten scientific PDFs and accompanying files. |
-| `paper --work-dir DIR` | Compiles the frozen manuscript with Tectonic. |
-| `replay-rq2 --work-dir DIR --java JAVA` | Runs six retained native RQ2 cases and checks 24 scientific CSV hashes. |
-| `all --work-dir DIR` | Runs results and figures in order. Add `--paper` or `--replay-rq2` for those stages. |
+| `submission-verify` | Verify every package file. |
+| `all --work-dir DIR` | Regenerate numerical results and figures. Optional `--replay-rq2` and `--paper`. |
+| `results --work-dir DIR` | Run all eleven numerical analyses against retained evidence. |
+| `figures --work-dir DIR` | Render figures after successful matching analyses. |
+| `paper --work-dir DIR` | Compile the frozen manuscript with installed Tectonic. |
+| `runtime-stage --work-dir DIR` | Atomically stage frozen inputs and five verified Java libraries. |
+| `replay-rq1 --work-dir STAGE --java JAVA` | Check all 9,120 exact task ledgers. |
+| `replay-rq2 --work-dir DIR --java JAVA --target TARGET` | Six cases and 24 exact CSV comparisons; native/Docker/Kubernetes/Slurm. |
+| `replay-rq3-native --work-dir STAGE --java JAVA` | Check all 60 native cases, exact ledgers and scientific counters. |
+| `replay-rq3-comparison --work-dir STAGE --java JAVA` | Check all 75 comparison cases; optional `--cell` for one frozen seed block. |
+| `build-source --component NAME --work-dir DIR --javac JAVAC` | Build `rq1`, `rc25`, `rq3`, `eisim` or `pureedgesim` with fourteen verified APIs. |
 
-Supply `--archive /path/candidate.zip` on the first command that needs a package. The pinned identity is in `artifact-release.json`. Use `--bundle-dir /path/extracted-candidate` for an existing package; it receives the same release and inventory checks. Bundles and output directories must be outside this repository.
+The package README gives host requirements and Docker/Kubernetes adapter settings. Work directories must be outside the package and repository. Optional `--evidence-dir DIR` reuses evidence after full verification. Failure produces no complete receipt; preserve diagnostics and choose a fresh run directory.
 
-To reuse already extracted evidence, add `--evidence-dir /path/ces-fgcs-evidence-1.2.0`. Its manifest and verifier are bound to the selected release before execution, and every evidence file is checked. This saves disk space without skipping evidence verification.
-
-Successful result regeneration creates `analysis/verification.json`, `tables/claims.json`, and `results-verification.json`. Figure generation creates `figures/` and `figures-verification.json`. Native replay writes its own receipt. A partial output directory is not a successful run; retain diagnostics and choose a new directory before retrying.
-
-For acquisition scripts and their original arguments, inspect `COMMANDS.md`, `CLI_REFERENCE.md`, and the evidence's `EXECUTION_RECORDS.md` inside the verified package. Those launchers retain original site and allocation context. They are not a portable one-command replication workflow, and the repository launcher does not submit jobs, change physical protocols, or contact measurement hosts.
-
-Additional simulation commands and runtime requirements are in [RUNTIME_REPLAY.md](RUNTIME_REPLAY.md).
+Legacy commands without `--package-dir` retain the original archive selected by `artifact-release.json`. The historical runtime instructions and earlier receipts remain available for the privately preserved full bundle. `submission-release.json` identifies the clean submission selection; no public DOI/download is assigned yet.

@@ -24,6 +24,8 @@ def extract_regular_files(archive: Path, destination: Path) -> None:
             if not member.isfile() or name in seen:
                 raise ValueError("Unsafe or duplicate runtime input member")
             seen.add(name)
+            if name == "ARCHIVE_FILE_HASHES.json":
+                continue  # Export inventory is independently verified; it is not a runtime input.
             target = destination / relative
             if target.exists():
                 raise FileExistsError(target)
@@ -39,7 +41,9 @@ def extract_regular_files(archive: Path, destination: Path) -> None:
 def stage_runtimes(root: Path, record: Path, destination: Path) -> dict[str, Any]:
     verification = verify_runtimes(root, record)
     inventory = json.loads(record.read_text())["files"]
-    required = (*INPUT_ARCHIVES, "rc25.sif", "rq3-scalability.jar")
+    minimal = json.loads(record.read_text()).get("profile") == "paper-minimal-native"
+    binaries = ("rq3-scalability.jar",) if minimal else ("rc25.sif", "rq3-scalability.jar")
+    required = (*INPUT_ARCHIVES, *(("rq3-control.tar.gz",) if minimal else ()), *binaries)
     if any(name not in inventory for name in required):
         raise ValueError("Runtime inventory lacks required replay inputs")
     destination = destination.absolute()
@@ -51,9 +55,9 @@ def stage_runtimes(root: Path, record: Path, destination: Path) -> dict[str, Any
     with tempfile.TemporaryDirectory(prefix=".ces-runtime-stage-", dir=destination.parent) as temporary:
         stage = Path(temporary) / "runtime"
         stage.mkdir(mode=0o700)
-        for name in INPUT_ARCHIVES:
+        for name in (*INPUT_ARCHIVES, *(("rq3-control.tar.gz",) if minimal else ())):
             extract_regular_files(root / name, stage)
-        for name in ("rc25.sif", "rq3-scalability.jar"):
+        for name in binaries:
             shutil.copyfile(root / name, stage / name)
             if sha256(stage / name) != inventory[name]["sha256"]:
                 raise ValueError("Copied runtime differs: " + name)
@@ -81,3 +85,53 @@ def stage_runtimes(root: Path, record: Path, destination: Path) -> dict[str, Any
             raise FileExistsError(destination)
         stage.rename(destination)
     return receipt
+
+
+def stage_paper(package: Path, destination: Path) -> dict[str, Any]:
+    """Atomically assemble native paper inputs; network dependencies stay external."""
+    from artifact_tools.dependency_bootstrap import bootstrap
+    if destination.exists() or destination.is_symlink():
+        raise FileExistsError(destination)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='.ces-paper-stage-', dir=destination.parent) as directory:
+        work = Path(directory) / 'stage'
+        receipt = stage_runtimes(package / 'runtimes', package / 'runtime-manifest.json', work)
+        native = json.loads((package / 'bundle/NATIVE_RUNTIME.json').read_text())
+        archive = package / 'bundle' / safe_relative(native['archive'])
+        if sha256(archive) != native['archiveSha256']:
+            raise ValueError('Historical CES archive differs')
+        extract_regular_files(archive, work)
+        if sha256(work / 'rc25-native/ces.jar') != native['files']['ces.jar']:
+            raise ValueError('Historical CES JAR differs')
+        for name in ('dependencies.lock.json', 'paper-replay-goldens.json'):
+            shutil.copyfile(package / name, work / name)
+        bootstrap(work / 'dependencies.lock.json', work / 'lib')
+        inputs = {p.relative_to(work).as_posix(): sha256(p) for p in sorted(work.rglob('*'))
+                  if p.is_file() and p.name != 'staging-verification.json'}
+        (work / 'stage-inputs.json').write_text(json.dumps(inputs, indent=2) + '\n')
+        receipt.update(stage=str(destination), profile='paper-minimal-native', libraries=5,
+                       inputManifestSha256=sha256(work / 'stage-inputs.json'))
+        (work / 'staging-verification.json').write_text(json.dumps(receipt, indent=2) + '\n')
+        work.rename(destination)
+    return receipt
+
+
+def verify_stage(root: Path) -> None:
+    """Check every staged source/config/class before importing campaign code."""
+    receipt = json.loads((root / 'staging-verification.json').read_text())
+    if sha256(root / 'stage-inputs.json') != receipt['inputManifestSha256']:
+        raise ValueError('Stage input manifest differs')
+    inputs = json.loads((root / 'stage-inputs.json').read_text())
+    actual: set[str] = set()
+    for prefix in {safe_relative(name).parts[0] for name in inputs}:
+        base = root / prefix
+        paths = [base, *base.rglob('*')] if base.is_dir() else [base]
+        if any(path.is_symlink() for path in paths):
+            raise ValueError('Staged input links are unsupported')
+        actual.update(path.relative_to(root).as_posix() for path in paths if path.is_file())
+    if actual != set(inputs):
+        raise ValueError('Staged input inventory differs')
+    for name, expected in inputs.items():
+        path = root / safe_relative(name)
+        if path.is_symlink() or sha256(path) != expected:
+            raise ValueError('Staged input changed: ' + name)

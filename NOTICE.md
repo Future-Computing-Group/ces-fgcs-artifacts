@@ -1,5 +1,5 @@
 # Notices
 
-This repository's launcher and verification source are distributed under the root GPL-3.0 license. The verification module is the frozen publication-candidate implementation from the CES research workspace, copied without changing its scientific checks. Keep its role distinct from the sealed package's immutable runner.
+Reproduction tools use GPL-3.0. Historical CES, EISim and PureEdgeSim sources retain their original GPL notices and attribution. Author-created measurements and figures in the submission package use author-approved CC BY 4.0. Fonts, manuscript styles and externally downloaded dependencies retain their own terms.
 
-CES software builds on EISim and the PureEdgeSim-derived core; their source notices and attribution remain in the artifact package and software repository. Measurements, artwork, third-party source, and runtime dependencies retain their own terms. The root software license is not a blanket data or binary redistribution license.
+Both repositories and all publication candidates remain private. The minimal export omits third-party runtime binaries and container images; the full historical bundles and their separate licence review remain private backups.

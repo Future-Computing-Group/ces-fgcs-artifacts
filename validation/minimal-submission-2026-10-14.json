@@ -1,0 +1,79 @@
+{
+  "candidate": {
+    "schema": "ces-clean-submission-record/v1",
+    "version": "0.3.0",
+    "status": "PRIVATE_VERIFIED_REVIEW_CANDIDATE",
+    "manifestSha256": "0c3c29ce3c536f89745873bb0db2f6202923ff6108f6157954dd927a138020f8",
+    "launcherSha256": "df99f85d748ec88af1f978bf08fdd6f366fd71ca0d2bd65c21627893452c8a52",
+    "files": 135,
+    "totalPayloadBytes": 4567141711,
+    "publicUrl": null,
+    "doi": null,
+    "dataLicense": "CC-BY-4.0; author approved",
+    "dependencyDistribution": "External publisher downloads with recorded hashes; no third-party runtime binaries or container images shipped",
+    "privateArchive": {
+      "filename": "ces-fgcs-submission-0.3.0.zip",
+      "bytes": 4567199085,
+      "sha256": "b8930da774e7244fee1b60cc529d74488c36a0c650f06094dd9d716e0224d279",
+      "files": 137,
+      "status": "PRIVATE_VERIFIED_ARCHIVE",
+      "publicUrl": null
+    }
+  },
+  "verification": {
+    "schema": "ces-minimal-paper-verification/v1",
+    "updated": "2026-10-14T02:29:08+03:00",
+    "status": "PASS",
+    "version": "0.3.0",
+    "analyses": 11,
+    "scientificPdfFigures": 10,
+    "rq1ExactTaskLedgers": 9120,
+    "rq2Targets": [
+      "native",
+      "docker",
+      "kubernetes",
+      "slurm"
+    ],
+    "rq2FreshCases": 24,
+    "rq2ExactScientificCsvMatches": 96,
+    "rq3NativeCases": 60,
+    "rq3NativeExactTaskLedgers": 60,
+    "rq3NativeExactScientificCounterFields": 960,
+    "rq3ComparisonCases": 75,
+    "rq3ComparisonCesExactTaskLedgers": 25,
+    "sourceComponentsBuilt": [
+      "rq1",
+      "rc25",
+      "rq3",
+      "eisim",
+      "pureedgesim"
+    ],
+    "exactBaselineClassMatches": 194,
+    "calibratedSourceFamilyDomainProbes": 8,
+    "rc25SourceExactScientificCsvMatches": 24,
+    "toolTests": 123,
+    "testedPythonVersions": [
+      "3.12",
+      "3.14"
+    ],
+    "runtimeJavaLibraries": 5,
+    "runtimeJavaLibraryBytes": 1992406,
+    "sourceBuildApiLibraries": 14,
+    "analysisDependencies": 11,
+    "freshNormalizedEvidenceExtraction": true,
+    "dataAndModelChanges": false,
+    "physicalMeasurementsReacquired": false,
+    "originalPerformanceEvidenceRetained": true,
+    "exactRq3Environment": "Linux amd64 / Temurin17.0.15+6",
+    "macosRq3LedgerEquality": "Not verified; Corretto21 probe differed; exact hashes retained",
+    "dockerValidation": "New private five-library image; pinned external Java base",
+    "kubernetesValidation": "Historical private image with verified five-library overlay plus full package Java-adapter command",
+    "privacy": "Archive owner fields removed; normalized member bytes checked against pinned contracts; package text paths/credential scan passed",
+    "repoVisibility": "Both PRIVATE; no pushes or publication",
+    "sourceReceiptHashes": {
+      "rq1": "35f44afc627b6117943c31b732b2c4c1d05aece8effc97826d5fc5e005fc3f24",
+      "rq3Native": "628d64fef9eb664a6ea9c51450f476c7bae017addc14918cd0de71ccc8efd285",
+      "rq3Comparison": "1c9e4ac213592646f0de775df7830e45476fa7b6a5e29f5f3036da302763bd60"
+    }
+  }
+}

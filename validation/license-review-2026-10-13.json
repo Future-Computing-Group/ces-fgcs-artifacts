@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "version": "0.2.1",
+  "updated": "2026-10-13T23:31:22+03:00",
+  "parentScientificVerification": "clean-submission-2026-10-13.json",
+  "scientificArchiveIdentitiesUnchanged": 39,
+  "licenseReview": "Checked, with concrete corresponding-source and Intel historical-terms gaps",
+  "candidate": {
+    "schema": "ces-clean-submission-record/v1",
+    "version": "0.2.1",
+    "status": "PRIVATE_VERIFIED_REVIEW_CANDIDATE",
+    "manifestSha256": "b66d79707869ab4126d3514fc831cff7817d875a2c06ff577666b89a52cb4e72",
+    "launcherSha256": "2324376beb61847792b19f79be66d0b22e6fc5ddda2e0caaa866b52ff72c5096",
+    "files": 1165,
+    "totalPayloadBytes": 6729615130,
+    "publicUrl": null,
+    "doi": null,
+    "dataLicense": "CC-BY-4.0; author approved",
+    "binaryRedistribution": "License inventories checked; matching source and controlling historical Intel terms remain pending"
+  },
+  "publicReleaseCleared": false,
+  "tests": {
+    "python3.14": 89,
+    "python3.12": 89
+  },
+  "parentPackageIntegrity": "PASS: 0.2.0 unchanged, manifest 3432f2eca10de78ef2def14a431fca96ed6bed211181bc69cc35af05ee3ccc5d",
+  "nestedBundleIntegrity": "PASS",
+  "bothRepositoriesPrivate": true,
+  "finalCandidateIntegrity": {
+    "status": "PASS",
+    "files": 1167,
+    "manifestSha256": "b66d79707869ab4126d3514fc831cff7817d875a2c06ff577666b89a52cb4e72",
+    "scope": "Private candidate file integrity; not public availability or redistribution clearance"
+  },
+  "readerFacingPrivacyCheck": {
+    "status": "PASS",
+    "textFiles": 508,
+    "obsoleteApprovalConditionAbsent": true,
+    "generatedCachesAbsent": true
+  }
+}

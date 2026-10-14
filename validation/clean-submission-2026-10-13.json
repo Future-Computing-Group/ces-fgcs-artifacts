@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "version": "0.2.0",
+  "updated": "2026-10-13T23:10:33+03:00",
+  "privacy": "Private candidate; no upload or visibility change",
+  "analyses": 11,
+  "scientificPdfFigures": 10,
+  "nativeReplayCases": 6,
+  "scientificCsvMatches": 24,
+  "rq1ConfigurationsWithIdenticalScientificInputs": 9120,
+  "byteIdenticalEvidenceCsvFiles": 102107,
+  "byteIdenticalRawRq3CsvFiles": 1045,
+  "jsonFilesWithIdenticalNumericValuesAndStructure": 36048,
+  "baselineSourceExactClassMatches": 194,
+  "rawRq3AcceptedCases": 135,
+  "rawRq3Files": 1535,
+  "runtimePayloads": 30,
+  "cacheDisclosure": "Cleaned evidence cache reused; every file verified before execution. No fresh physical measurements.",
+  "limits": [
+    "CC BY 4.0 proposal requires coauthor approval",
+    "Historical binary/container redistribution and corresponding-source coverage remain pending",
+    "Manuscript is a draft with calibration accounting and declarations pending",
+    "No public deposit URL or DOI",
+    "New performance measurements are not substituted for paper measurements"
+  ],
+  "finalIntegrity": {
+    "status": "PASS",
+    "manifestSha256": "3432f2eca10de78ef2def14a431fca96ed6bed211181bc69cc35af05ee3ccc5d",
+    "packagePinnedFiles": 764,
+    "entryPoints": [
+      "repository",
+      "standalone"
+    ],
+    "unchangedPrivateParentFiles": 176
+  },
+  "tests": {
+    "passedPerVersion": 78,
+    "pythonVersions": [
+      "3.12",
+      "3.14"
+    ]
+  }
+}
