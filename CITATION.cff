@@ -7,5 +7,20 @@ date-released: 2026-11-30
 authors:
   - family-names: Do
     given-names: Nam
-    affiliation: University of Oulu
+    affiliation: Future Computing Group, University of Oulu, Finland
+  - family-names: Nayreed
+    given-names: Rezwan Ahmad
+    affiliation: Future Computing Group, University of Oulu, Finland
+  - family-names: Kokkonen
+    given-names: Henna
+    affiliation: ALM Partners, Helsinki, Finland
+  - family-names: Mehmood
+    given-names: Hassan
+    affiliation: Future Computing Group, University of Oulu, Finland
+  - family-names: Truong
+    given-names: Vu
+    affiliation: Future Computing Group, University of Oulu, Finland
+  - family-names: Lovén
+    given-names: Lauri
+    affiliation: Future Computing Group, University of Oulu, Finland
 repository-code: https://github.com/Future-Computing-Group/ces-fgcs-artifacts
