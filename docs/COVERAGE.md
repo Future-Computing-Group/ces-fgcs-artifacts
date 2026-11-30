@@ -1,4 +1,6 @@
-# Reproduction coverage
+# Reproduction coverage (October 2026 candidate)
+
+These notes describe the October candidate at the time it was prepared. See the [current manuscript guide](../README.md) and [public archive](https://doi.org/10.5281/zenodo.24696269) for version 0.4.0.
 
 Updated 2026-10-13. Scientific models, endpoints, and acceptance contracts remain frozen.
 

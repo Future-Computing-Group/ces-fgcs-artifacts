@@ -1,4 +1,6 @@
-# Package contents and identities
+# Package contents and identities (October 2026 candidate)
+
+These notes describe the October candidate at the time it was prepared. See the [current manuscript guide](../README.md) and [public archive](https://doi.org/10.5281/zenodo.24696269) for version 0.4.0.
 
 The Git repository contains the launcher, release record, analysis dependency lock, tests, documentation, expected numerical claims, and a summary of prior verification. Gigabyte evidence and runtime archives stay in the selected external package.
 

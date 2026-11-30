@@ -1,5 +1,6 @@
 cff-version: 1.2.0
-message: "Cite the final archived artifact version and DOI once deposited; this is a preparation repository."
+message: "Please cite the archived artifact when using these materials."
+doi: 10.5281/zenodo.24696269
 title: "CES FGCS paper reproduction artifacts"
 type: dataset
 version: "0.4.0"
