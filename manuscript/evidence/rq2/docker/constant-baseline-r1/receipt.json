@@ -1,0 +1,29 @@
+{
+  "actualConfigSha256": "16df4339d6729b9dd3181da7c07445750021f6c6061adb79b8764c487341e41e",
+  "case": "constant-baseline",
+  "frozenConfigSha256": "ab6f7fbf35af8729d9819e5fdb6f9c62d974cbd17e8e603637f6b002e3b38e4b",
+  "repetition": 1,
+  "schema": "ces-rq2-configuration-breadth-receipt-rc25/v1",
+  "scientificFiles": {
+    "aggregate": {
+      "path": "evidence/2026-09-19_16-26-36/Sequential_simulation.csv",
+      "sha256": "497e89489f2180deba528b062b794574494612eedaf882a2288b82e5890e745c"
+    },
+    "providers": {
+      "path": "evidence/2026-09-19_16-26-36/Sequential_simulation_providers.csv",
+      "sha256": "de7553500b8dc9c65dfebbd4a16c6cf23ce6156e4d34a15a9c237619cf389a85"
+    },
+    "queue": {
+      "path": "evidence/2026-09-19_16-26-36/queue_telemetry_scenario_CENTRALIZED_EDGE_AND_CLOUD_200.csv",
+      "sha256": "e11d832d1eb43e7c568b5ebe57a477d800e0f7ffc053ce153f5db60811ef439e"
+    },
+    "tasks": {
+      "path": "evidence/2026-09-19_16-26-36/Sequential_simulation_tasks.csv",
+      "sha256": "f32cde319b3e73926f7936c01e3a3e2792b8769de54ed594a4bf6458c6514ba9"
+    }
+  },
+  "status": "completed",
+  "target": "docker",
+  "tasks": 5817,
+  "wallSeconds": 5.563026003001141
+}

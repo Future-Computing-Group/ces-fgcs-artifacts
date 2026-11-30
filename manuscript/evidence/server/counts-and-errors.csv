@@ -1,0 +1,901 @@
+cohort,job,model,workers,metric,traces,within_tolerance,mae_microseconds
+Image,2835140,CES,1,queue_mean,30,29,338.245894890927
+Image,2835140,CES,1,queue_q90,30,29,615.2769413859658
+Image,2835140,CES,1,execution_mean,30,30,42.172570452039416
+Image,2835140,CES,1,execution_q90,30,30,68.19781827147415
+Image,2835140,CES,1,sojourn_mean,30,29,375.10688138389685
+Image,2835140,CES,1,sojourn_q90,30,30,643.1273001751391
+Image,2835140,CES,2,queue_mean,30,26,211.8300152951126
+Image,2835140,CES,2,queue_q90,30,29,357.75145548386126
+Image,2835140,CES,2,execution_mean,30,30,47.10242220665797
+Image,2835140,CES,2,execution_q90,30,30,94.53408847568782
+Image,2835140,CES,2,sojourn_mean,30,29,257.2406519948407
+Image,2835140,CES,2,sojourn_q90,30,30,419.75051510567204
+Image,2835140,CES,4,queue_mean,30,27,126.86839928983218
+Image,2835140,CES,4,queue_q90,30,27,249.81735867191162
+Image,2835140,CES,4,execution_mean,30,30,36.57721275297764
+Image,2835140,CES,4,execution_q90,30,30,78.66070891649721
+Image,2835140,CES,4,sojourn_mean,30,30,160.59109579219123
+Image,2835140,CES,4,sojourn_q90,30,29,305.447485192383
+Image,2835140,eisim/occupancy,1,queue_mean,30,28,388.6772291201245
+Image,2835140,eisim/occupancy,1,queue_q90,30,29,728.0205390998162
+Image,2835140,eisim/occupancy,1,execution_mean,30,30,42.266299249604344
+Image,2835140,eisim/occupancy,1,execution_q90,30,30,73.20248356942709
+Image,2835140,eisim/occupancy,1,sojourn_mean,30,29,425.0219843767506
+Image,2835140,eisim/occupancy,1,sojourn_q90,30,29,762.5166326761246
+Image,2835140,eisim/occupancy,2,queue_mean,30,28,203.81525565850703
+Image,2835140,eisim/occupancy,2,queue_q90,30,28,360.145164692464
+Image,2835140,eisim/occupancy,2,execution_mean,30,30,43.06228780478706
+Image,2835140,eisim/occupancy,2,execution_q90,30,30,95.31316294063193
+Image,2835140,eisim/occupancy,2,sojourn_mean,30,29,242.3136166471523
+Image,2835140,eisim/occupancy,2,sojourn_q90,30,30,414.2569967370946
+Image,2835140,eisim/occupancy,4,queue_mean,30,25,192.28856118570548
+Image,2835140,eisim/occupancy,4,queue_q90,30,23,341.1550809687469
+Image,2835140,eisim/occupancy,4,execution_mean,30,30,43.072327568855414
+Image,2835140,eisim/occupancy,4,execution_q90,30,30,81.39406418194994
+Image,2835140,eisim/occupancy,4,sojourn_mean,30,28,230.99631192356665
+Image,2835140,eisim/occupancy,4,sojourn_q90,30,26,401.8725541148645
+Image,2835140,eisim/empirical,1,queue_mean,30,0,3682.5532745181895
+Image,2835140,eisim/empirical,1,queue_q90,30,0,7462.384274549549
+Image,2835140,eisim/empirical,1,execution_mean,30,30,42.266299249604344
+Image,2835140,eisim/empirical,1,execution_q90,30,30,73.20248356942709
+Image,2835140,eisim/empirical,1,sojourn_mean,30,0,3703.781875054119
+Image,2835140,eisim/empirical,1,sojourn_q90,30,0,7456.374506000429
+Image,2835140,eisim/empirical,2,queue_mean,30,0,1864.4782471334718
+Image,2835140,eisim/empirical,2,queue_q90,30,0,3789.0232517383993
+Image,2835140,eisim/empirical,2,execution_mean,30,30,43.06228780478706
+Image,2835140,eisim/empirical,2,execution_q90,30,30,95.31316294063193
+Image,2835140,eisim/empirical,2,sojourn_mean,30,0,1856.8591593405774
+Image,2835140,eisim/empirical,2,sojourn_q90,30,0,3727.2646945590773
+Image,2835140,eisim/empirical,4,queue_mean,30,0,1167.2081521343596
+Image,2835140,eisim/empirical,4,queue_q90,30,0,2459.049530686267
+Image,2835140,eisim/empirical,4,execution_mean,30,30,43.072327568855414
+Image,2835140,eisim/empirical,4,execution_q90,30,30,81.39406418194994
+Image,2835140,eisim/empirical,4,sojourn_mean,30,2,1206.167390739817
+Image,2835140,eisim/empirical,4,sojourn_q90,30,0,2384.3864752658797
+Image,2835140,eisim/mean,1,queue_mean,30,0,3684.4055586281843
+Image,2835140,eisim/mean,1,queue_q90,30,0,7483.41059767408
+Image,2835140,eisim/mean,1,execution_mean,30,30,41.350268040938836
+Image,2835140,eisim/mean,1,execution_q90,30,30,74.76835973793209
+Image,2835140,eisim/mean,1,sojourn_mean,30,0,3705.516318656813
+Image,2835140,eisim/mean,1,sojourn_q90,30,0,7486.696438429253
+Image,2835140,eisim/mean,2,queue_mean,30,0,1867.564058726576
+Image,2835140,eisim/mean,2,queue_q90,30,0,3808.8387039878103
+Image,2835140,eisim/mean,2,execution_mean,30,30,42.325464411017535
+Image,2835140,eisim/mean,2,execution_q90,30,29,109.91552993655137
+Image,2835140,eisim/mean,2,sojourn_mean,30,0,1860.4599225604136
+Image,2835140,eisim/mean,2,sojourn_q90,30,0,3795.5369456205535
+Image,2835140,eisim/mean,4,queue_mean,30,0,1168.0462673047248
+Image,2835140,eisim/mean,4,queue_q90,30,0,2459.4779035231722
+Image,2835140,eisim/mean,4,execution_mean,30,30,43.371214664852076
+Image,2835140,eisim/mean,4,execution_q90,30,27,215.3873092650126
+Image,2835140,eisim/mean,4,sojourn_mean,30,2,1207.6300139434954
+Image,2835140,eisim/mean,4,sojourn_q90,30,0,2518.084818373124
+Image,2835140,pureedgesim/occupancy,1,queue_mean,30,28,388.6772291201245
+Image,2835140,pureedgesim/occupancy,1,queue_q90,30,29,728.0205390998162
+Image,2835140,pureedgesim/occupancy,1,execution_mean,30,30,42.266299249604344
+Image,2835140,pureedgesim/occupancy,1,execution_q90,30,30,73.20248356942709
+Image,2835140,pureedgesim/occupancy,1,sojourn_mean,30,29,425.0219843767506
+Image,2835140,pureedgesim/occupancy,1,sojourn_q90,30,29,762.5166326761246
+Image,2835140,pureedgesim/occupancy,2,queue_mean,30,28,203.81525565850703
+Image,2835140,pureedgesim/occupancy,2,queue_q90,30,28,360.145164692464
+Image,2835140,pureedgesim/occupancy,2,execution_mean,30,30,43.06228780478706
+Image,2835140,pureedgesim/occupancy,2,execution_q90,30,30,95.31316294063193
+Image,2835140,pureedgesim/occupancy,2,sojourn_mean,30,29,242.3136166471523
+Image,2835140,pureedgesim/occupancy,2,sojourn_q90,30,30,414.2569967370946
+Image,2835140,pureedgesim/occupancy,4,queue_mean,30,25,192.28856118570548
+Image,2835140,pureedgesim/occupancy,4,queue_q90,30,23,341.1550809687469
+Image,2835140,pureedgesim/occupancy,4,execution_mean,30,30,43.072327568855414
+Image,2835140,pureedgesim/occupancy,4,execution_q90,30,30,81.39406418194994
+Image,2835140,pureedgesim/occupancy,4,sojourn_mean,30,28,230.99631192356665
+Image,2835140,pureedgesim/occupancy,4,sojourn_q90,30,26,401.8725541148645
+Image,2835140,pureedgesim/empirical,1,queue_mean,30,0,3682.5532745181895
+Image,2835140,pureedgesim/empirical,1,queue_q90,30,0,7462.384274549549
+Image,2835140,pureedgesim/empirical,1,execution_mean,30,30,42.266299249604344
+Image,2835140,pureedgesim/empirical,1,execution_q90,30,30,73.20248356942709
+Image,2835140,pureedgesim/empirical,1,sojourn_mean,30,0,3703.781875054119
+Image,2835140,pureedgesim/empirical,1,sojourn_q90,30,0,7456.374506000429
+Image,2835140,pureedgesim/empirical,2,queue_mean,30,0,1864.4782471334718
+Image,2835140,pureedgesim/empirical,2,queue_q90,30,0,3789.0232517383993
+Image,2835140,pureedgesim/empirical,2,execution_mean,30,30,43.06228780478706
+Image,2835140,pureedgesim/empirical,2,execution_q90,30,30,95.31316294063193
+Image,2835140,pureedgesim/empirical,2,sojourn_mean,30,0,1856.8591593405774
+Image,2835140,pureedgesim/empirical,2,sojourn_q90,30,0,3727.2646945590773
+Image,2835140,pureedgesim/empirical,4,queue_mean,30,0,1167.2081521343596
+Image,2835140,pureedgesim/empirical,4,queue_q90,30,0,2459.049530686267
+Image,2835140,pureedgesim/empirical,4,execution_mean,30,30,43.072327568855414
+Image,2835140,pureedgesim/empirical,4,execution_q90,30,30,81.39406418194994
+Image,2835140,pureedgesim/empirical,4,sojourn_mean,30,2,1206.167390739817
+Image,2835140,pureedgesim/empirical,4,sojourn_q90,30,0,2384.3864752658797
+Image,2835140,pureedgesim/mean,1,queue_mean,30,0,3684.4055586281843
+Image,2835140,pureedgesim/mean,1,queue_q90,30,0,7483.41059767408
+Image,2835140,pureedgesim/mean,1,execution_mean,30,30,41.350268040938836
+Image,2835140,pureedgesim/mean,1,execution_q90,30,30,74.76835973793209
+Image,2835140,pureedgesim/mean,1,sojourn_mean,30,0,3705.516318656813
+Image,2835140,pureedgesim/mean,1,sojourn_q90,30,0,7486.696438429253
+Image,2835140,pureedgesim/mean,2,queue_mean,30,0,1867.564058726576
+Image,2835140,pureedgesim/mean,2,queue_q90,30,0,3808.8387039878103
+Image,2835140,pureedgesim/mean,2,execution_mean,30,30,42.325464411017535
+Image,2835140,pureedgesim/mean,2,execution_q90,30,29,109.91552993655137
+Image,2835140,pureedgesim/mean,2,sojourn_mean,30,0,1860.4599225604136
+Image,2835140,pureedgesim/mean,2,sojourn_q90,30,0,3795.5369456205535
+Image,2835140,pureedgesim/mean,4,queue_mean,30,0,1168.0462673047248
+Image,2835140,pureedgesim/mean,4,queue_q90,30,0,2459.4779035231722
+Image,2835140,pureedgesim/mean,4,execution_mean,30,30,43.371214664852076
+Image,2835140,pureedgesim/mean,4,execution_q90,30,27,215.3873092650126
+Image,2835140,pureedgesim/mean,4,sojourn_mean,30,2,1207.6300139434954
+Image,2835140,pureedgesim/mean,4,sojourn_q90,30,0,2518.084818373124
+Image,2835140,edgecloudsim/occupancy,1,queue_mean,30,28,388.67722850404846
+Image,2835140,edgecloudsim/occupancy,1,queue_q90,30,29,728.0205378015463
+Image,2835140,edgecloudsim/occupancy,1,execution_mean,30,30,42.266299249604344
+Image,2835140,edgecloudsim/occupancy,1,execution_q90,30,30,73.20248356942707
+Image,2835140,edgecloudsim/occupancy,1,sojourn_mean,30,29,425.0219833959593
+Image,2835140,edgecloudsim/occupancy,1,sojourn_q90,30,29,762.5166313948349
+Image,2835140,edgecloudsim/occupancy,2,queue_mean,30,28,203.81525459884932
+Image,2835140,edgecloudsim/occupancy,2,queue_q90,30,28,360.1451638771203
+Image,2835140,edgecloudsim/occupancy,2,execution_mean,30,30,43.06228780478708
+Image,2835140,edgecloudsim/occupancy,2,execution_q90,30,30,95.31316294063194
+Image,2835140,edgecloudsim/occupancy,2,sojourn_mean,30,29,242.31361551137596
+Image,2835140,edgecloudsim/occupancy,2,sojourn_q90,30,30,414.25699623316063
+Image,2835140,edgecloudsim/occupancy,4,queue_mean,30,25,192.28856256074963
+Image,2835140,edgecloudsim/occupancy,4,queue_q90,30,23,341.1550828138382
+Image,2835140,edgecloudsim/occupancy,4,execution_mean,30,30,43.07232756885543
+Image,2835140,edgecloudsim/occupancy,4,execution_q90,30,30,81.39406418194994
+Image,2835140,edgecloudsim/occupancy,4,sojourn_mean,30,28,230.9963132301448
+Image,2835140,edgecloudsim/occupancy,4,sojourn_q90,30,26,401.87255578582364
+Image,2835140,edgecloudsim/empirical,1,queue_mean,30,0,3682.5532751242513
+Image,2835140,edgecloudsim/empirical,1,queue_q90,30,0,7462.384275991348
+Image,2835140,edgecloudsim/empirical,1,execution_mean,30,30,42.2662991584706
+Image,2835140,edgecloudsim/empirical,1,execution_q90,30,30,73.20248347557431
+Image,2835140,edgecloudsim/empirical,1,sojourn_mean,30,0,3703.7818760531904
+Image,2835140,edgecloudsim/empirical,1,sojourn_q90,30,0,7456.374508201436
+Image,2835140,edgecloudsim/empirical,2,queue_mean,30,0,1864.4782473798796
+Image,2835140,edgecloudsim/empirical,2,queue_q90,30,0,3789.023252703776
+Image,2835140,edgecloudsim/empirical,2,execution_mean,30,30,43.06228769979021
+Image,2835140,edgecloudsim/empirical,2,execution_q90,30,30,95.31316267794571
+Image,2835140,edgecloudsim/empirical,2,sojourn_mean,30,0,1856.8591601549333
+Image,2835140,edgecloudsim/empirical,2,sojourn_q90,30,0,3727.264696131023
+Image,2835140,edgecloudsim/empirical,4,queue_mean,30,0,1167.2081522589285
+Image,2835140,edgecloudsim/empirical,4,queue_q90,30,0,2459.049531063867
+Image,2835140,edgecloudsim/empirical,4,execution_mean,30,30,43.072328085413616
+Image,2835140,edgecloudsim/empirical,4,execution_q90,30,30,81.39406479290241
+Image,2835140,edgecloudsim/empirical,4,sojourn_mean,30,2,1206.167391629623
+Image,2835140,edgecloudsim/empirical,4,sojourn_q90,30,0,2384.3864764119776
+Image,2835140,edgecloudsim/mean,1,queue_mean,30,0,3684.4055594336505
+Image,2835140,edgecloudsim/mean,1,queue_q90,30,0,7483.410599688806
+Image,2835140,edgecloudsim/mean,1,execution_mean,30,30,41.35026782049538
+Image,2835140,edgecloudsim/mean,1,execution_q90,30,30,74.76835992975549
+Image,2835140,edgecloudsim/mean,1,sojourn_mean,30,0,3705.5163201084288
+Image,2835140,edgecloudsim/mean,1,sojourn_q90,30,0,7486.696441461067
+Image,2835140,edgecloudsim/mean,2,queue_mean,30,0,1867.5640588969773
+Image,2835140,edgecloudsim/mean,2,queue_q90,30,0,3808.83870464671
+Image,2835140,edgecloudsim/mean,2,execution_mean,30,30,42.32546434871172
+Image,2835140,edgecloudsim/mean,2,execution_q90,30,29,109.91552982050594
+Image,2835140,edgecloudsim/mean,2,sojourn_mean,30,0,1860.4599230799156
+Image,2835140,edgecloudsim/mean,2,sojourn_q90,30,0,3795.5369467940513
+Image,2835140,edgecloudsim/mean,4,queue_mean,30,0,1168.0462674834025
+Image,2835140,edgecloudsim/mean,4,queue_q90,30,0,2459.477903951222
+Image,2835140,edgecloudsim/mean,4,execution_mean,30,30,43.37121552834176
+Image,2835140,edgecloudsim/mean,4,execution_q90,30,27,215.38731010577249
+Image,2835140,edgecloudsim/mean,4,sojourn_mean,30,2,1207.6300152982828
+Image,2835140,edgecloudsim/mean,4,sojourn_q90,30,0,2518.084819582126
+Scalar arithmetic,2884069,CES,1,queue_mean,30,29,177.7416615312758
+Scalar arithmetic,2884069,CES,1,queue_q90,30,29,256.68228920222253
+Scalar arithmetic,2884069,CES,1,execution_mean,30,30,28.473760609525325
+Scalar arithmetic,2884069,CES,1,execution_q90,30,30,28.076773099425758
+Scalar arithmetic,2884069,CES,1,sojourn_mean,30,30,203.01735318598324
+Scalar arithmetic,2884069,CES,1,sojourn_q90,30,29,277.8537434904368
+Scalar arithmetic,2884069,CES,2,queue_mean,30,28,94.58022772965873
+Scalar arithmetic,2884069,CES,2,queue_q90,30,28,184.7272549227329
+Scalar arithmetic,2884069,CES,2,execution_mean,30,30,18.448659653308493
+Scalar arithmetic,2884069,CES,2,execution_q90,30,30,20.883854842584775
+Scalar arithmetic,2884069,CES,2,sojourn_mean,30,30,108.36916116676649
+Scalar arithmetic,2884069,CES,2,sojourn_q90,30,29,205.47216361430625
+Scalar arithmetic,2884069,CES,4,queue_mean,30,30,34.95838899298767
+Scalar arithmetic,2884069,CES,4,queue_q90,30,29,74.53401758774358
+Scalar arithmetic,2884069,CES,4,execution_mean,30,30,16.890609971084857
+Scalar arithmetic,2884069,CES,4,execution_q90,30,30,32.095271733011764
+Scalar arithmetic,2884069,CES,4,sojourn_mean,30,30,51.27712069852999
+Scalar arithmetic,2884069,CES,4,sojourn_q90,30,30,85.91258741166274
+Scalar arithmetic,2884069,eisim/occupancy,1,queue_mean,30,29,206.57187899632845
+Scalar arithmetic,2884069,eisim/occupancy,1,queue_q90,30,29,302.9335185904832
+Scalar arithmetic,2884069,eisim/occupancy,1,execution_mean,30,30,27.195937145734202
+Scalar arithmetic,2884069,eisim/occupancy,1,execution_q90,30,30,30.952493155685563
+Scalar arithmetic,2884069,eisim/occupancy,1,sojourn_mean,30,29,231.77826331326887
+Scalar arithmetic,2884069,eisim/occupancy,1,sojourn_q90,30,30,317.73612499819137
+Scalar arithmetic,2884069,eisim/occupancy,2,queue_mean,30,29,81.95564759565364
+Scalar arithmetic,2884069,eisim/occupancy,2,queue_q90,30,26,186.33629588293843
+Scalar arithmetic,2884069,eisim/occupancy,2,execution_mean,30,30,19.17013647713854
+Scalar arithmetic,2884069,eisim/occupancy,2,execution_q90,30,30,20.448052722106997
+Scalar arithmetic,2884069,eisim/occupancy,2,sojourn_mean,30,30,88.96125144868466
+Scalar arithmetic,2884069,eisim/occupancy,2,sojourn_q90,30,29,203.679753515947
+Scalar arithmetic,2884069,eisim/occupancy,4,queue_mean,30,29,64.58836592598041
+Scalar arithmetic,2884069,eisim/occupancy,4,queue_q90,30,25,121.96630996186286
+Scalar arithmetic,2884069,eisim/occupancy,4,execution_mean,30,30,17.70300830927832
+Scalar arithmetic,2884069,eisim/occupancy,4,execution_q90,30,30,28.50659899801637
+Scalar arithmetic,2884069,eisim/occupancy,4,sojourn_mean,30,30,70.38675386381028
+Scalar arithmetic,2884069,eisim/occupancy,4,sojourn_q90,30,29,135.2348602570904
+Scalar arithmetic,2884069,eisim/empirical,1,queue_mean,30,0,1648.2044977213566
+Scalar arithmetic,2884069,eisim/empirical,1,queue_q90,30,0,2590.885305350336
+Scalar arithmetic,2884069,eisim/empirical,1,execution_mean,30,30,27.195937145734202
+Scalar arithmetic,2884069,eisim/empirical,1,execution_q90,30,30,30.952493155685563
+Scalar arithmetic,2884069,eisim/empirical,1,sojourn_mean,30,0,1665.6461898819543
+Scalar arithmetic,2884069,eisim/empirical,1,sojourn_q90,30,0,2611.2187246326357
+Scalar arithmetic,2884069,eisim/empirical,2,queue_mean,30,0,588.8244069938082
+Scalar arithmetic,2884069,eisim/empirical,2,queue_q90,30,0,1035.5814748133223
+Scalar arithmetic,2884069,eisim/empirical,2,execution_mean,30,30,19.17013647713854
+Scalar arithmetic,2884069,eisim/empirical,2,execution_q90,30,30,20.448052722106997
+Scalar arithmetic,2884069,eisim/empirical,2,sojourn_mean,30,7,571.8068704542626
+Scalar arithmetic,2884069,eisim/empirical,2,sojourn_q90,30,2,1030.9409046991884
+Scalar arithmetic,2884069,eisim/empirical,4,queue_mean,30,8,319.34314721729606
+Scalar arithmetic,2884069,eisim/empirical,4,queue_q90,30,0,557.8724924513759
+Scalar arithmetic,2884069,eisim/empirical,4,execution_mean,30,30,17.70300830927832
+Scalar arithmetic,2884069,eisim/empirical,4,execution_q90,30,30,28.50659899801637
+Scalar arithmetic,2884069,eisim/empirical,4,sojourn_mean,30,20,307.319372916633
+Scalar arithmetic,2884069,eisim/empirical,4,sojourn_q90,30,6,546.2621877086349
+Scalar arithmetic,2884069,eisim/mean,1,queue_mean,30,0,1658.267723523928
+Scalar arithmetic,2884069,eisim/mean,1,queue_q90,30,0,2618.0069458593184
+Scalar arithmetic,2884069,eisim/mean,1,execution_mean,30,30,28.32049793796505
+Scalar arithmetic,2884069,eisim/mean,1,execution_q90,30,30,54.60696183532861
+Scalar arithmetic,2884069,eisim/mean,1,sojourn_mean,30,0,1677.3280209468132
+Scalar arithmetic,2884069,eisim/mean,1,sojourn_q90,30,0,2640.769646328395
+Scalar arithmetic,2884069,eisim/mean,2,queue_mean,30,0,595.3278516875574
+Scalar arithmetic,2884069,eisim/mean,2,queue_q90,30,0,1048.4232066199177
+Scalar arithmetic,2884069,eisim/mean,2,execution_mean,30,30,17.4156645856181
+Scalar arithmetic,2884069,eisim/mean,2,execution_q90,30,30,33.30868689420694
+Scalar arithmetic,2884069,eisim/mean,2,sojourn_mean,30,6,581.6859001400868
+Scalar arithmetic,2884069,eisim/mean,2,sojourn_q90,30,2,1053.201676125171
+Scalar arithmetic,2884069,eisim/mean,4,queue_mean,30,8,320.1143992609035
+Scalar arithmetic,2884069,eisim/mean,4,queue_q90,30,0,563.191254939108
+Scalar arithmetic,2884069,eisim/mean,4,execution_mean,30,30,16.909607731116406
+Scalar arithmetic,2884069,eisim/mean,4,execution_q90,30,30,26.128771300427072
+Scalar arithmetic,2884069,eisim/mean,4,sojourn_mean,30,20,308.0280206719413
+Scalar arithmetic,2884069,eisim/mean,4,sojourn_q90,30,6,558.2230406013939
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,queue_mean,30,29,206.57187899632845
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,queue_q90,30,29,302.9335185904832
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,execution_mean,30,30,27.195937145734202
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,execution_q90,30,30,30.952493155685563
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,sojourn_mean,30,29,231.77826331326887
+Scalar arithmetic,2884069,pureedgesim/occupancy,1,sojourn_q90,30,30,317.73612499819137
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,queue_mean,30,29,81.95564759565364
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,queue_q90,30,26,186.33629588293843
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,execution_mean,30,30,19.17013647713854
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,execution_q90,30,30,20.448052722106997
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,sojourn_mean,30,30,88.96125144868466
+Scalar arithmetic,2884069,pureedgesim/occupancy,2,sojourn_q90,30,29,203.679753515947
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,queue_mean,30,29,64.58836592598041
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,queue_q90,30,25,121.96630996186286
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,execution_mean,30,30,17.70300830927832
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,execution_q90,30,30,28.50659899801637
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,sojourn_mean,30,30,70.38675386381028
+Scalar arithmetic,2884069,pureedgesim/occupancy,4,sojourn_q90,30,29,135.2348602570904
+Scalar arithmetic,2884069,pureedgesim/empirical,1,queue_mean,30,0,1648.2044977213566
+Scalar arithmetic,2884069,pureedgesim/empirical,1,queue_q90,30,0,2590.885305350336
+Scalar arithmetic,2884069,pureedgesim/empirical,1,execution_mean,30,30,27.195937145734202
+Scalar arithmetic,2884069,pureedgesim/empirical,1,execution_q90,30,30,30.952493155685563
+Scalar arithmetic,2884069,pureedgesim/empirical,1,sojourn_mean,30,0,1665.6461898819543
+Scalar arithmetic,2884069,pureedgesim/empirical,1,sojourn_q90,30,0,2611.2187246326357
+Scalar arithmetic,2884069,pureedgesim/empirical,2,queue_mean,30,0,588.8244069938082
+Scalar arithmetic,2884069,pureedgesim/empirical,2,queue_q90,30,0,1035.5814748133223
+Scalar arithmetic,2884069,pureedgesim/empirical,2,execution_mean,30,30,19.17013647713854
+Scalar arithmetic,2884069,pureedgesim/empirical,2,execution_q90,30,30,20.448052722106997
+Scalar arithmetic,2884069,pureedgesim/empirical,2,sojourn_mean,30,7,571.8068704542626
+Scalar arithmetic,2884069,pureedgesim/empirical,2,sojourn_q90,30,2,1030.9409046991884
+Scalar arithmetic,2884069,pureedgesim/empirical,4,queue_mean,30,8,319.34314721729606
+Scalar arithmetic,2884069,pureedgesim/empirical,4,queue_q90,30,0,557.8724924513759
+Scalar arithmetic,2884069,pureedgesim/empirical,4,execution_mean,30,30,17.70300830927832
+Scalar arithmetic,2884069,pureedgesim/empirical,4,execution_q90,30,30,28.50659899801637
+Scalar arithmetic,2884069,pureedgesim/empirical,4,sojourn_mean,30,20,307.319372916633
+Scalar arithmetic,2884069,pureedgesim/empirical,4,sojourn_q90,30,6,546.2621877086349
+Scalar arithmetic,2884069,pureedgesim/mean,1,queue_mean,30,0,1658.267723523928
+Scalar arithmetic,2884069,pureedgesim/mean,1,queue_q90,30,0,2618.0069458593184
+Scalar arithmetic,2884069,pureedgesim/mean,1,execution_mean,30,30,28.32049793796505
+Scalar arithmetic,2884069,pureedgesim/mean,1,execution_q90,30,30,54.60696183532861
+Scalar arithmetic,2884069,pureedgesim/mean,1,sojourn_mean,30,0,1677.3280209468132
+Scalar arithmetic,2884069,pureedgesim/mean,1,sojourn_q90,30,0,2640.769646328395
+Scalar arithmetic,2884069,pureedgesim/mean,2,queue_mean,30,0,595.3278516875574
+Scalar arithmetic,2884069,pureedgesim/mean,2,queue_q90,30,0,1048.4232066199177
+Scalar arithmetic,2884069,pureedgesim/mean,2,execution_mean,30,30,17.4156645856181
+Scalar arithmetic,2884069,pureedgesim/mean,2,execution_q90,30,30,33.30868689420694
+Scalar arithmetic,2884069,pureedgesim/mean,2,sojourn_mean,30,6,581.6859001400868
+Scalar arithmetic,2884069,pureedgesim/mean,2,sojourn_q90,30,2,1053.201676125171
+Scalar arithmetic,2884069,pureedgesim/mean,4,queue_mean,30,8,320.1143992609035
+Scalar arithmetic,2884069,pureedgesim/mean,4,queue_q90,30,0,563.191254939108
+Scalar arithmetic,2884069,pureedgesim/mean,4,execution_mean,30,30,16.909607731116406
+Scalar arithmetic,2884069,pureedgesim/mean,4,execution_q90,30,30,26.128771300427072
+Scalar arithmetic,2884069,pureedgesim/mean,4,sojourn_mean,30,20,308.0280206719413
+Scalar arithmetic,2884069,pureedgesim/mean,4,sojourn_q90,30,6,558.2230406013939
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,queue_mean,30,29,206.57188289140447
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,queue_q90,30,29,302.93351898081437
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,execution_mean,30,30,27.19593714573421
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,execution_q90,30,30,30.952493155685556
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,sojourn_mean,30,29,231.778267208345
+Scalar arithmetic,2884069,edgecloudsim/occupancy,1,sojourn_q90,30,30,317.73612810806935
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,queue_mean,30,29,81.95564687855567
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,queue_q90,30,26,186.3362943735436
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,execution_mean,30,30,19.170136477138556
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,execution_q90,30,30,20.44805272210699
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,sojourn_mean,30,30,88.96125073158673
+Scalar arithmetic,2884069,edgecloudsim/occupancy,2,sojourn_q90,30,29,203.6797519216287
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,queue_mean,30,29,64.58836616617265
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,queue_q90,30,25,121.96630988683935
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,execution_mean,30,30,17.703008309278328
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,execution_q90,30,30,28.50659899801637
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,sojourn_mean,30,30,70.38675407009045
+Scalar arithmetic,2884069,edgecloudsim/occupancy,4,sojourn_q90,30,29,135.23486002818163
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,queue_mean,30,0,1648.204501570907
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,queue_q90,30,0,2590.8853126608487
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,execution_mean,30,30,27.195937486861812
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,execution_q90,30,30,30.95249345279949
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,sojourn_mean,30,0,1665.6461943958934
+Scalar arithmetic,2884069,edgecloudsim/empirical,1,sojourn_q90,30,0,2611.218732903624
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,queue_mean,30,0,588.8244083408424
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,queue_q90,30,0,1035.5814778672493
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,execution_mean,30,30,19.170135966958036
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,execution_q90,30,30,20.448052481263606
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,sojourn_mean,30,7,571.8068725640989
+Scalar arithmetic,2884069,edgecloudsim/empirical,2,sojourn_q90,30,2,1030.9409086511096
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,queue_mean,30,8,319.34314776152854
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,queue_q90,30,0,557.8724940420847
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,execution_mean,30,30,17.70300796409095
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,execution_q90,30,30,28.506598570449444
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,sojourn_mean,30,20,307.3193743440439
+Scalar arithmetic,2884069,edgecloudsim/empirical,4,sojourn_q90,30,6,546.2621901925796
+Scalar arithmetic,2884069,edgecloudsim/mean,1,queue_mean,30,0,1658.2677289141193
+Scalar arithmetic,2884069,edgecloudsim/mean,1,queue_q90,30,0,2618.0069565565805
+Scalar arithmetic,2884069,edgecloudsim/mean,1,execution_mean,30,30,28.32049855885206
+Scalar arithmetic,2884069,edgecloudsim/mean,1,execution_q90,30,30,54.606962160173396
+Scalar arithmetic,2884069,edgecloudsim/mean,1,sojourn_mean,30,0,1677.328027379595
+Scalar arithmetic,2884069,edgecloudsim/mean,1,sojourn_q90,30,0,2640.769658310498
+Scalar arithmetic,2884069,edgecloudsim/mean,2,queue_mean,30,0,595.3278529609223
+Scalar arithmetic,2884069,edgecloudsim/mean,2,queue_q90,30,0,1048.423209318496
+Scalar arithmetic,2884069,edgecloudsim/mean,2,execution_mean,30,30,17.415664100460756
+Scalar arithmetic,2884069,edgecloudsim/mean,2,execution_q90,30,30,33.308687176977145
+Scalar arithmetic,2884069,edgecloudsim/mean,2,sojourn_mean,30,6,581.6859021361421
+Scalar arithmetic,2884069,edgecloudsim/mean,2,sojourn_q90,30,2,1053.201679689884
+Scalar arithmetic,2884069,edgecloudsim/mean,4,queue_mean,30,8,320.1143999837586
+Scalar arithmetic,2884069,edgecloudsim/mean,4,queue_q90,30,0,563.1912571142165
+Scalar arithmetic,2884069,edgecloudsim/mean,4,execution_mean,30,30,16.90960699793453
+Scalar arithmetic,2884069,edgecloudsim/mean,4,execution_q90,30,30,26.128771818538155
+Scalar arithmetic,2884069,edgecloudsim/mean,4,sojourn_mean,30,20,308.02802261959835
+Scalar arithmetic,2884069,edgecloudsim/mean,4,sojourn_q90,30,6,558.223044033842
+Compression,2884071,CES,1,queue_mean,30,27,643.1901021073925
+Compression,2884071,CES,1,queue_q90,30,28,1192.8872411828804
+Compression,2884071,CES,1,execution_mean,30,30,46.90563060114303
+Compression,2884071,CES,1,execution_q90,30,30,57.519793666963864
+Compression,2884071,CES,1,sojourn_mean,30,30,681.2087747148412
+Compression,2884071,CES,1,sojourn_q90,30,30,1238.1365239597808
+Compression,2884071,CES,2,queue_mean,30,30,195.48809088018166
+Compression,2884071,CES,2,queue_q90,30,29,334.366132919237
+Compression,2884071,CES,2,execution_mean,30,30,47.51059912628158
+Compression,2884071,CES,2,execution_q90,30,30,74.55923179716083
+Compression,2884071,CES,2,sojourn_mean,30,30,235.5996619748378
+Compression,2884071,CES,2,sojourn_q90,30,30,380.5512139501343
+Compression,2884071,CES,4,queue_mean,30,29,112.12347066128012
+Compression,2884071,CES,4,queue_q90,30,26,218.16521981508453
+Compression,2884071,CES,4,execution_mean,30,30,44.53917582837947
+Compression,2884071,CES,4,execution_q90,30,30,83.14548172645107
+Compression,2884071,CES,4,sojourn_mean,30,30,154.75239447440788
+Compression,2884071,CES,4,sojourn_q90,30,30,257.0636602651744
+Compression,2884071,eisim/occupancy,1,queue_mean,30,25,721.8240399912854
+Compression,2884071,eisim/occupancy,1,queue_q90,30,26,1356.4437751483638
+Compression,2884071,eisim/occupancy,1,execution_mean,30,30,44.44411458583393
+Compression,2884071,eisim/occupancy,1,execution_q90,30,30,60.339889265984915
+Compression,2884071,eisim/occupancy,1,sojourn_mean,30,28,759.2799313133581
+Compression,2884071,eisim/occupancy,1,sojourn_q90,30,27,1396.1356060463004
+Compression,2884071,eisim/occupancy,2,queue_mean,30,30,190.79634774728518
+Compression,2884071,eisim/occupancy,2,queue_q90,30,30,338.51648161847453
+Compression,2884071,eisim/occupancy,2,execution_mean,30,30,45.189223368652215
+Compression,2884071,eisim/occupancy,2,execution_q90,30,30,86.35386281336348
+Compression,2884071,eisim/occupancy,2,sojourn_mean,30,30,224.85093507081433
+Compression,2884071,eisim/occupancy,2,sojourn_q90,30,30,378.15327862820897
+Compression,2884071,eisim/occupancy,4,queue_mean,30,28,113.34287333981284
+Compression,2884071,eisim/occupancy,4,queue_q90,30,25,244.41317558133355
+Compression,2884071,eisim/occupancy,4,execution_mean,30,30,42.73869414464566
+Compression,2884071,eisim/occupancy,4,execution_q90,30,30,73.52656515043539
+Compression,2884071,eisim/occupancy,4,sojourn_mean,30,30,150.16584271506878
+Compression,2884071,eisim/occupancy,4,sojourn_q90,30,30,288.7900035905962
+Compression,2884071,eisim/empirical,1,queue_mean,30,0,3579.6210312546464
+Compression,2884071,eisim/empirical,1,queue_q90,30,0,6652.190989552764
+Compression,2884071,eisim/empirical,1,execution_mean,30,30,44.44411458583393
+Compression,2884071,eisim/empirical,1,execution_q90,30,30,60.339889265984915
+Compression,2884071,eisim/empirical,1,sojourn_mean,30,0,3547.26954587386
+Compression,2884071,eisim/empirical,1,sojourn_q90,30,0,6616.8238467071205
+Compression,2884071,eisim/empirical,2,queue_mean,30,0,1655.9970868353655
+Compression,2884071,eisim/empirical,2,queue_q90,30,0,3585.3365285826535
+Compression,2884071,eisim/empirical,2,execution_mean,30,30,45.189223368652215
+Compression,2884071,eisim/empirical,2,execution_q90,30,30,86.35386281336348
+Compression,2884071,eisim/empirical,2,sojourn_mean,30,5,1615.1826929077895
+Compression,2884071,eisim/empirical,2,sojourn_q90,30,0,3532.554246339714
+Compression,2884071,eisim/empirical,4,queue_mean,30,0,1047.454470821928
+Compression,2884071,eisim/empirical,4,queue_q90,30,0,2101.7237961738524
+Compression,2884071,eisim/empirical,4,execution_mean,30,30,42.73869414464566
+Compression,2884071,eisim/empirical,4,execution_q90,30,30,73.52656515043539
+Compression,2884071,eisim/empirical,4,sojourn_mean,30,18,1043.643297671224
+Compression,2884071,eisim/empirical,4,sojourn_q90,30,1,2083.5640597700453
+Compression,2884071,eisim/mean,1,queue_mean,30,0,3581.97645619341
+Compression,2884071,eisim/mean,1,queue_q90,30,0,6654.669571256578
+Compression,2884071,eisim/mean,1,execution_mean,30,30,44.524019568537035
+Compression,2884071,eisim/mean,1,execution_q90,30,30,35.27160741699231
+Compression,2884071,eisim/mean,1,sojourn_mean,30,0,3548.6715637906473
+Compression,2884071,eisim/mean,1,sojourn_q90,30,0,6617.063068606272
+Compression,2884071,eisim/mean,2,queue_mean,30,0,1659.0884212552357
+Compression,2884071,eisim/mean,2,queue_q90,30,0,3589.559109567205
+Compression,2884071,eisim/mean,2,execution_mean,30,30,44.4886173238033
+Compression,2884071,eisim/mean,2,execution_q90,30,30,30.09851624956386
+Compression,2884071,eisim/mean,2,sojourn_mean,30,5,1618.0956406084626
+Compression,2884071,eisim/mean,2,sojourn_q90,30,0,3539.254626197129
+Compression,2884071,eisim/mean,4,queue_mean,30,0,1050.1780577552345
+Compression,2884071,eisim/mean,4,queue_q90,30,0,2112.1717166140043
+Compression,2884071,eisim/mean,4,execution_mean,30,30,42.23911752303477
+Compression,2884071,eisim/mean,4,execution_q90,30,30,71.12665115545092
+Compression,2884071,eisim/mean,4,sojourn_mean,30,18,1046.6361979803828
+Compression,2884071,eisim/mean,4,sojourn_q90,30,0,2119.2593280753713
+Compression,2884071,pureedgesim/occupancy,1,queue_mean,30,25,721.8240399912854
+Compression,2884071,pureedgesim/occupancy,1,queue_q90,30,26,1356.4437751483638
+Compression,2884071,pureedgesim/occupancy,1,execution_mean,30,30,44.44411458583393
+Compression,2884071,pureedgesim/occupancy,1,execution_q90,30,30,60.339889265984915
+Compression,2884071,pureedgesim/occupancy,1,sojourn_mean,30,28,759.2799313133581
+Compression,2884071,pureedgesim/occupancy,1,sojourn_q90,30,27,1396.1356060463004
+Compression,2884071,pureedgesim/occupancy,2,queue_mean,30,30,190.79634774728518
+Compression,2884071,pureedgesim/occupancy,2,queue_q90,30,30,338.51648161847453
+Compression,2884071,pureedgesim/occupancy,2,execution_mean,30,30,45.189223368652215
+Compression,2884071,pureedgesim/occupancy,2,execution_q90,30,30,86.35386281336348
+Compression,2884071,pureedgesim/occupancy,2,sojourn_mean,30,30,224.85093507081433
+Compression,2884071,pureedgesim/occupancy,2,sojourn_q90,30,30,378.15327862820897
+Compression,2884071,pureedgesim/occupancy,4,queue_mean,30,28,113.34287333981284
+Compression,2884071,pureedgesim/occupancy,4,queue_q90,30,25,244.41317558133355
+Compression,2884071,pureedgesim/occupancy,4,execution_mean,30,30,42.73869414464566
+Compression,2884071,pureedgesim/occupancy,4,execution_q90,30,30,73.52656515043539
+Compression,2884071,pureedgesim/occupancy,4,sojourn_mean,30,30,150.16584271506878
+Compression,2884071,pureedgesim/occupancy,4,sojourn_q90,30,30,288.7900035905962
+Compression,2884071,pureedgesim/empirical,1,queue_mean,30,0,3579.6210312546464
+Compression,2884071,pureedgesim/empirical,1,queue_q90,30,0,6652.190989552764
+Compression,2884071,pureedgesim/empirical,1,execution_mean,30,30,44.44411458583393
+Compression,2884071,pureedgesim/empirical,1,execution_q90,30,30,60.339889265984915
+Compression,2884071,pureedgesim/empirical,1,sojourn_mean,30,0,3547.26954587386
+Compression,2884071,pureedgesim/empirical,1,sojourn_q90,30,0,6616.8238467071205
+Compression,2884071,pureedgesim/empirical,2,queue_mean,30,0,1655.9970868353655
+Compression,2884071,pureedgesim/empirical,2,queue_q90,30,0,3585.3365285826535
+Compression,2884071,pureedgesim/empirical,2,execution_mean,30,30,45.189223368652215
+Compression,2884071,pureedgesim/empirical,2,execution_q90,30,30,86.35386281336348
+Compression,2884071,pureedgesim/empirical,2,sojourn_mean,30,5,1615.1826929077895
+Compression,2884071,pureedgesim/empirical,2,sojourn_q90,30,0,3532.554246339714
+Compression,2884071,pureedgesim/empirical,4,queue_mean,30,0,1047.454470821928
+Compression,2884071,pureedgesim/empirical,4,queue_q90,30,0,2101.7237961738524
+Compression,2884071,pureedgesim/empirical,4,execution_mean,30,30,42.73869414464566
+Compression,2884071,pureedgesim/empirical,4,execution_q90,30,30,73.52656515043539
+Compression,2884071,pureedgesim/empirical,4,sojourn_mean,30,18,1043.643297671224
+Compression,2884071,pureedgesim/empirical,4,sojourn_q90,30,1,2083.5640597700453
+Compression,2884071,pureedgesim/mean,1,queue_mean,30,0,3581.97645619341
+Compression,2884071,pureedgesim/mean,1,queue_q90,30,0,6654.669571256578
+Compression,2884071,pureedgesim/mean,1,execution_mean,30,30,44.524019568537035
+Compression,2884071,pureedgesim/mean,1,execution_q90,30,30,35.27160741699231
+Compression,2884071,pureedgesim/mean,1,sojourn_mean,30,0,3548.6715637906473
+Compression,2884071,pureedgesim/mean,1,sojourn_q90,30,0,6617.063068606272
+Compression,2884071,pureedgesim/mean,2,queue_mean,30,0,1659.0884212552357
+Compression,2884071,pureedgesim/mean,2,queue_q90,30,0,3589.559109567205
+Compression,2884071,pureedgesim/mean,2,execution_mean,30,30,44.4886173238033
+Compression,2884071,pureedgesim/mean,2,execution_q90,30,30,30.09851624956386
+Compression,2884071,pureedgesim/mean,2,sojourn_mean,30,5,1618.0956406084626
+Compression,2884071,pureedgesim/mean,2,sojourn_q90,30,0,3539.254626197129
+Compression,2884071,pureedgesim/mean,4,queue_mean,30,0,1050.1780577552345
+Compression,2884071,pureedgesim/mean,4,queue_q90,30,0,2112.1717166140043
+Compression,2884071,pureedgesim/mean,4,execution_mean,30,30,42.23911752303477
+Compression,2884071,pureedgesim/mean,4,execution_q90,30,30,71.12665115545092
+Compression,2884071,pureedgesim/mean,4,sojourn_mean,30,18,1046.6361979803828
+Compression,2884071,pureedgesim/mean,4,sojourn_q90,30,0,2119.2593280753713
+Compression,2884071,edgecloudsim/occupancy,1,queue_mean,30,25,721.8240360482739
+Compression,2884071,edgecloudsim/occupancy,1,queue_q90,30,26,1356.443768043077
+Compression,2884071,edgecloudsim/occupancy,1,execution_mean,30,30,44.44411458583396
+Compression,2884071,edgecloudsim/occupancy,1,execution_q90,30,30,60.33988926598487
+Compression,2884071,edgecloudsim/occupancy,1,sojourn_mean,30,28,759.2799272013683
+Compression,2884071,edgecloudsim/occupancy,1,sojourn_q90,30,27,1396.1355990354682
+Compression,2884071,edgecloudsim/occupancy,2,queue_mean,30,30,190.79634605355818
+Compression,2884071,edgecloudsim/occupancy,2,queue_q90,30,30,338.5164802122835
+Compression,2884071,edgecloudsim/occupancy,2,execution_mean,30,30,45.1892233686522
+Compression,2884071,edgecloudsim/occupancy,2,execution_q90,30,30,86.35386281336348
+Compression,2884071,edgecloudsim/occupancy,2,sojourn_mean,30,30,224.85093317306547
+Compression,2884071,edgecloudsim/occupancy,2,sojourn_q90,30,30,378.1532759179497
+Compression,2884071,edgecloudsim/occupancy,4,queue_mean,30,28,113.34287287493241
+Compression,2884071,edgecloudsim/occupancy,4,queue_q90,30,25,244.41317461044042
+Compression,2884071,edgecloudsim/occupancy,4,execution_mean,30,30,42.73869414464568
+Compression,2884071,edgecloudsim/occupancy,4,execution_q90,30,30,73.52656515043539
+Compression,2884071,edgecloudsim/occupancy,4,sojourn_mean,30,30,150.16584219563197
+Compression,2884071,edgecloudsim/occupancy,4,sojourn_q90,30,30,288.7900027402343
+Compression,2884071,edgecloudsim/empirical,1,queue_mean,30,0,3579.6210326974415
+Compression,2884071,edgecloudsim/empirical,1,queue_q90,30,0,6652.1909929971625
+Compression,2884071,edgecloudsim/empirical,1,execution_mean,30,30,44.444114228307605
+Compression,2884071,edgecloudsim/empirical,1,execution_q90,30,30,60.33988890126466
+Compression,2884071,edgecloudsim/empirical,1,sojourn_mean,30,0,3547.2695478461915
+Compression,2884071,edgecloudsim/empirical,1,sojourn_q90,30,0,6616.8238509743705
+Compression,2884071,edgecloudsim/empirical,2,queue_mean,30,0,1655.9970876071325
+Compression,2884071,edgecloudsim/empirical,2,queue_q90,30,0,3585.3365305080224
+Compression,2884071,edgecloudsim/empirical,2,execution_mean,30,30,45.18922284370663
+Compression,2884071,edgecloudsim/empirical,2,execution_q90,30,30,86.35386206575257
+Compression,2884071,edgecloudsim/empirical,2,sojourn_mean,30,5,1615.1826944039863
+Compression,2884071,edgecloudsim/empirical,2,sojourn_q90,30,0,3532.5542491192828
+Compression,2884071,edgecloudsim/empirical,4,queue_mean,30,0,1047.454471290858
+Compression,2884071,edgecloudsim/empirical,4,queue_q90,30,0,2101.7237972952466
+Compression,2884071,edgecloudsim/empirical,4,execution_mean,30,30,42.73869391662353
+Compression,2884071,edgecloudsim/empirical,4,execution_q90,30,30,73.52656464049907
+Compression,2884071,edgecloudsim/empirical,4,sojourn_mean,30,18,1043.6432989926045
+Compression,2884071,edgecloudsim/empirical,4,sojourn_q90,30,1,2083.5640617988606
+Compression,2884071,edgecloudsim/mean,1,queue_mean,30,0,3581.9764575070817
+Compression,2884071,edgecloudsim/mean,1,queue_q90,30,0,6654.669574274026
+Compression,2884071,edgecloudsim/mean,1,execution_mean,30,30,44.52401921891212
+Compression,2884071,edgecloudsim/mean,1,execution_q90,30,30,35.2716073899188
+Compression,2884071,edgecloudsim/mean,1,sojourn_mean,30,0,3548.671565575372
+Compression,2884071,edgecloudsim/mean,1,sojourn_q90,30,0,6617.0630723838585
+Compression,2884071,edgecloudsim/mean,2,queue_mean,30,0,1659.0884221074111
+Compression,2884071,edgecloudsim/mean,2,queue_q90,30,0,3589.559111615419
+Compression,2884071,edgecloudsim/mean,2,execution_mean,30,30,44.48861673895491
+Compression,2884071,edgecloudsim/mean,2,execution_q90,30,30,30.098516207130864
+Compression,2884071,edgecloudsim/mean,2,sojourn_mean,30,5,1618.0956422668485
+Compression,2884071,edgecloudsim/mean,2,sojourn_q90,30,0,3539.2546291747776
+Compression,2884071,edgecloudsim/mean,4,queue_mean,30,0,1050.178058226764
+Compression,2884071,edgecloudsim/mean,4,queue_q90,30,0,2112.17171777792
+Compression,2884071,edgecloudsim/mean,4,execution_mean,30,30,42.23911728857951
+Compression,2884071,edgecloudsim/mean,4,execution_q90,30,30,71.12665148510433
+Compression,2884071,edgecloudsim/mean,4,sojourn_mean,30,18,1046.636199327013
+Compression,2884071,edgecloudsim/mean,4,sojourn_q90,30,0,2119.259330046929
+"Retrieval, original",2884070,CES,1,queue_mean,30,12,622.5114940280844
+"Retrieval, original",2884070,CES,1,queue_q90,30,13,1061.865157650176
+"Retrieval, original",2884070,CES,1,execution_mean,30,30,12.219084057830086
+"Retrieval, original",2884070,CES,1,execution_q90,30,30,35.201304802849165
+"Retrieval, original",2884070,CES,1,sojourn_mean,30,12,631.1117769420498
+"Retrieval, original",2884070,CES,1,sojourn_q90,30,13,1077.1077381072487
+"Retrieval, original",2884070,CES,2,queue_mean,30,22,239.43427691821043
+"Retrieval, original",2884070,CES,2,queue_q90,30,20,482.3379503135873
+"Retrieval, original",2884070,CES,2,execution_mean,30,30,14.406049551595032
+"Retrieval, original",2884070,CES,2,execution_q90,30,30,81.23917744795456
+"Retrieval, original",2884070,CES,2,sojourn_mean,30,21,249.69107314656253
+"Retrieval, original",2884070,CES,2,sojourn_q90,30,20,497.541623304235
+"Retrieval, original",2884070,CES,4,queue_mean,30,21,218.14876134512517
+"Retrieval, original",2884070,CES,4,queue_q90,30,19,339.5917369271013
+"Retrieval, original",2884070,CES,4,execution_mean,30,30,17.92443550205402
+"Retrieval, original",2884070,CES,4,execution_q90,30,30,77.2858307708362
+"Retrieval, original",2884070,CES,4,sojourn_mean,30,21,235.09715720954338
+"Retrieval, original",2884070,CES,4,sojourn_q90,30,16,355.7616024381761
+"Retrieval, original",2884070,eisim/occupancy,1,queue_mean,30,25,375.76588085115264
+"Retrieval, original",2884070,eisim/occupancy,1,queue_q90,30,24,629.3549689871725
+"Retrieval, original",2884070,eisim/occupancy,1,execution_mean,30,30,10.633221691629538
+"Retrieval, original",2884070,eisim/occupancy,1,execution_q90,30,30,36.75223172952732
+"Retrieval, original",2884070,eisim/occupancy,1,sojourn_mean,30,25,382.8660751169082
+"Retrieval, original",2884070,eisim/occupancy,1,sojourn_q90,30,24,635.0266431885151
+"Retrieval, original",2884070,eisim/occupancy,2,queue_mean,30,22,242.26843342088011
+"Retrieval, original",2884070,eisim/occupancy,2,queue_q90,30,21,486.99705221224576
+"Retrieval, original",2884070,eisim/occupancy,2,execution_mean,30,30,15.559998282697054
+"Retrieval, original",2884070,eisim/occupancy,2,execution_q90,30,30,84.17854575479093
+"Retrieval, original",2884070,eisim/occupancy,2,sojourn_mean,30,22,254.27123820312167
+"Retrieval, original",2884070,eisim/occupancy,2,sojourn_q90,30,22,487.21712082624435
+"Retrieval, original",2884070,eisim/occupancy,4,queue_mean,30,22,275.1156621379778
+"Retrieval, original",2884070,eisim/occupancy,4,queue_q90,30,10,439.20741154579446
+"Retrieval, original",2884070,eisim/occupancy,4,execution_mean,30,30,29.65328569795626
+"Retrieval, original",2884070,eisim/occupancy,4,execution_q90,30,27,131.77777921858555
+"Retrieval, original",2884070,eisim/occupancy,4,sojourn_mean,30,21,292.6896068771991
+"Retrieval, original",2884070,eisim/occupancy,4,sojourn_q90,30,11,452.91326217314537
+"Retrieval, original",2884070,eisim/empirical,1,queue_mean,30,0,2487.954250527158
+"Retrieval, original",2884070,eisim/empirical,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,eisim/empirical,1,execution_mean,30,30,10.633221691629538
+"Retrieval, original",2884070,eisim/empirical,1,execution_q90,30,30,36.75223172952732
+"Retrieval, original",2884070,eisim/empirical,1,sojourn_mean,30,0,2485.8705257065594
+"Retrieval, original",2884070,eisim/empirical,1,sojourn_q90,30,0,5312.500215222826
+"Retrieval, original",2884070,eisim/empirical,2,queue_mean,30,0,1143.8189021913179
+"Retrieval, original",2884070,eisim/empirical,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,eisim/empirical,2,execution_mean,30,30,15.559998282697054
+"Retrieval, original",2884070,eisim/empirical,2,execution_q90,30,30,84.17854575479093
+"Retrieval, original",2884070,eisim/empirical,2,sojourn_mean,30,0,1153.1167011416983
+"Retrieval, original",2884070,eisim/empirical,2,sojourn_q90,30,0,2597.450537723489
+"Retrieval, original",2884070,eisim/empirical,4,queue_mean,30,2,805.6312698172405
+"Retrieval, original",2884070,eisim/empirical,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,eisim/empirical,4,execution_mean,30,30,29.65328569795626
+"Retrieval, original",2884070,eisim/empirical,4,execution_q90,30,27,131.77777921858555
+"Retrieval, original",2884070,eisim/empirical,4,sojourn_mean,30,2,835.2845555151968
+"Retrieval, original",2884070,eisim/empirical,4,sojourn_q90,30,0,1537.2752255643718
+"Retrieval, original",2884070,eisim/mean,1,queue_mean,30,0,2488.137712409875
+"Retrieval, original",2884070,eisim/mean,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,eisim/mean,1,execution_mean,30,30,11.81309775759794
+"Retrieval, original",2884070,eisim/mean,1,execution_q90,30,30,32.452067049841084
+"Retrieval, original",2884070,eisim/mean,1,sojourn_mean,30,0,2482.392639483169
+"Retrieval, original",2884070,eisim/mean,1,sojourn_q90,30,0,5351.031408567601
+"Retrieval, original",2884070,eisim/mean,2,queue_mean,30,0,1143.8256268824916
+"Retrieval, original",2884070,eisim/mean,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,eisim/mean,2,execution_mean,30,30,14.724984613712678
+"Retrieval, original",2884070,eisim/mean,2,execution_q90,30,29,128.95722875448843
+"Retrieval, original",2884070,eisim/mean,2,sojourn_mean,30,0,1149.2608966935259
+"Retrieval, original",2884070,eisim/mean,2,sojourn_q90,30,0,2642.89679007682
+"Retrieval, original",2884070,eisim/mean,4,queue_mean,30,2,805.6326933826009
+"Retrieval, original",2884070,eisim/mean,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,eisim/mean,4,execution_mean,30,30,27.062363230312677
+"Retrieval, original",2884070,eisim/mean,4,execution_q90,30,20,176.00373041350286
+"Retrieval, original",2884070,eisim/mean,4,sojourn_mean,30,2,832.6680309682462
+"Retrieval, original",2884070,eisim/mean,4,sojourn_q90,30,0,1581.5011767592891
+"Retrieval, original",2884070,pureedgesim/occupancy,1,queue_mean,30,25,375.76588085115264
+"Retrieval, original",2884070,pureedgesim/occupancy,1,queue_q90,30,24,629.3549689871725
+"Retrieval, original",2884070,pureedgesim/occupancy,1,execution_mean,30,30,10.633221691629538
+"Retrieval, original",2884070,pureedgesim/occupancy,1,execution_q90,30,30,36.75223172952732
+"Retrieval, original",2884070,pureedgesim/occupancy,1,sojourn_mean,30,25,382.8660751169082
+"Retrieval, original",2884070,pureedgesim/occupancy,1,sojourn_q90,30,24,635.0266431885151
+"Retrieval, original",2884070,pureedgesim/occupancy,2,queue_mean,30,22,242.26843342088011
+"Retrieval, original",2884070,pureedgesim/occupancy,2,queue_q90,30,21,486.99705221224576
+"Retrieval, original",2884070,pureedgesim/occupancy,2,execution_mean,30,30,15.559998282697054
+"Retrieval, original",2884070,pureedgesim/occupancy,2,execution_q90,30,30,84.17854575479093
+"Retrieval, original",2884070,pureedgesim/occupancy,2,sojourn_mean,30,22,254.27123820312167
+"Retrieval, original",2884070,pureedgesim/occupancy,2,sojourn_q90,30,22,487.21712082624435
+"Retrieval, original",2884070,pureedgesim/occupancy,4,queue_mean,30,22,275.1156621379778
+"Retrieval, original",2884070,pureedgesim/occupancy,4,queue_q90,30,10,439.20741154579446
+"Retrieval, original",2884070,pureedgesim/occupancy,4,execution_mean,30,30,29.65328569795626
+"Retrieval, original",2884070,pureedgesim/occupancy,4,execution_q90,30,27,131.77777921858555
+"Retrieval, original",2884070,pureedgesim/occupancy,4,sojourn_mean,30,21,292.6896068771991
+"Retrieval, original",2884070,pureedgesim/occupancy,4,sojourn_q90,30,11,452.91326217314537
+"Retrieval, original",2884070,pureedgesim/empirical,1,queue_mean,30,0,2487.954250527158
+"Retrieval, original",2884070,pureedgesim/empirical,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,pureedgesim/empirical,1,execution_mean,30,30,10.633221691629538
+"Retrieval, original",2884070,pureedgesim/empirical,1,execution_q90,30,30,36.75223172952732
+"Retrieval, original",2884070,pureedgesim/empirical,1,sojourn_mean,30,0,2485.8705257065594
+"Retrieval, original",2884070,pureedgesim/empirical,1,sojourn_q90,30,0,5312.500215222826
+"Retrieval, original",2884070,pureedgesim/empirical,2,queue_mean,30,0,1143.8189021913179
+"Retrieval, original",2884070,pureedgesim/empirical,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,pureedgesim/empirical,2,execution_mean,30,30,15.559998282697054
+"Retrieval, original",2884070,pureedgesim/empirical,2,execution_q90,30,30,84.17854575479093
+"Retrieval, original",2884070,pureedgesim/empirical,2,sojourn_mean,30,0,1153.1167011416983
+"Retrieval, original",2884070,pureedgesim/empirical,2,sojourn_q90,30,0,2597.450537723489
+"Retrieval, original",2884070,pureedgesim/empirical,4,queue_mean,30,2,805.6312698172405
+"Retrieval, original",2884070,pureedgesim/empirical,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,pureedgesim/empirical,4,execution_mean,30,30,29.65328569795626
+"Retrieval, original",2884070,pureedgesim/empirical,4,execution_q90,30,27,131.77777921858555
+"Retrieval, original",2884070,pureedgesim/empirical,4,sojourn_mean,30,2,835.2845555151968
+"Retrieval, original",2884070,pureedgesim/empirical,4,sojourn_q90,30,0,1537.2752255643718
+"Retrieval, original",2884070,pureedgesim/mean,1,queue_mean,30,0,2488.137712409875
+"Retrieval, original",2884070,pureedgesim/mean,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,pureedgesim/mean,1,execution_mean,30,30,11.81309775759794
+"Retrieval, original",2884070,pureedgesim/mean,1,execution_q90,30,30,32.452067049841084
+"Retrieval, original",2884070,pureedgesim/mean,1,sojourn_mean,30,0,2482.392639483169
+"Retrieval, original",2884070,pureedgesim/mean,1,sojourn_q90,30,0,5351.031408567601
+"Retrieval, original",2884070,pureedgesim/mean,2,queue_mean,30,0,1143.8256268824916
+"Retrieval, original",2884070,pureedgesim/mean,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,pureedgesim/mean,2,execution_mean,30,30,14.724984613712678
+"Retrieval, original",2884070,pureedgesim/mean,2,execution_q90,30,29,128.95722875448843
+"Retrieval, original",2884070,pureedgesim/mean,2,sojourn_mean,30,0,1149.2608966935259
+"Retrieval, original",2884070,pureedgesim/mean,2,sojourn_q90,30,0,2642.89679007682
+"Retrieval, original",2884070,pureedgesim/mean,4,queue_mean,30,2,805.6326933826009
+"Retrieval, original",2884070,pureedgesim/mean,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,pureedgesim/mean,4,execution_mean,30,30,27.062363230312677
+"Retrieval, original",2884070,pureedgesim/mean,4,execution_q90,30,20,176.00373041350286
+"Retrieval, original",2884070,pureedgesim/mean,4,sojourn_mean,30,2,832.6680309682462
+"Retrieval, original",2884070,pureedgesim/mean,4,sojourn_q90,30,0,1581.5011767592891
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,queue_mean,30,25,375.76587793836666
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,queue_q90,30,24,629.3549645733215
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,execution_mean,30,30,10.633221691629538
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,execution_q90,30,30,36.752231729527324
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,sojourn_mean,30,25,382.8660723860684
+"Retrieval, original",2884070,edgecloudsim/occupancy,1,sojourn_q90,30,24,635.0266387440787
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,queue_mean,30,22,242.2684327886648
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,queue_q90,30,21,486.99705262564515
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,execution_mean,30,30,15.559998282697054
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,execution_q90,30,30,84.17854575479092
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,sojourn_mean,30,22,254.2712380325179
+"Retrieval, original",2884070,edgecloudsim/occupancy,2,sojourn_q90,30,22,487.21712149233605
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,queue_mean,30,22,275.1156627426434
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,queue_q90,30,10,439.20741192251063
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,execution_mean,30,30,29.65328569795626
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,execution_q90,30,27,131.77777921858555
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,sojourn_mean,30,21,292.6896075349429
+"Retrieval, original",2884070,edgecloudsim/occupancy,4,sojourn_q90,30,11,452.91326283821365
+"Retrieval, original",2884070,edgecloudsim/empirical,1,queue_mean,30,0,2487.9542505492795
+"Retrieval, original",2884070,edgecloudsim/empirical,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,edgecloudsim/empirical,1,execution_mean,30,30,10.633221687838786
+"Retrieval, original",2884070,edgecloudsim/empirical,1,execution_q90,30,30,36.75223172259116
+"Retrieval, original",2884070,edgecloudsim/empirical,1,sojourn_mean,30,0,2485.8705257606716
+"Retrieval, original",2884070,edgecloudsim/empirical,1,sojourn_q90,30,0,5312.500215330745
+"Retrieval, original",2884070,edgecloudsim/empirical,2,queue_mean,30,0,1143.8189021939152
+"Retrieval, original",2884070,edgecloudsim/empirical,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,edgecloudsim/empirical,2,execution_mean,30,30,15.559998297844514
+"Retrieval, original",2884070,edgecloudsim/empirical,2,execution_q90,30,30,84.17854585132044
+"Retrieval, original",2884070,edgecloudsim/empirical,2,sojourn_mean,30,0,1153.1167012008566
+"Retrieval, original",2884070,edgecloudsim/empirical,2,sojourn_q90,30,0,2597.450537829157
+"Retrieval, original",2884070,edgecloudsim/empirical,4,queue_mean,30,2,805.6312698172649
+"Retrieval, original",2884070,edgecloudsim/empirical,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,edgecloudsim/empirical,4,execution_mean,30,30,29.653285810530523
+"Retrieval, original",2884070,edgecloudsim/empirical,4,execution_q90,30,27,131.77777937529785
+"Retrieval, original",2884070,edgecloudsim/empirical,4,sojourn_mean,30,2,835.2845556277954
+"Retrieval, original",2884070,edgecloudsim/empirical,4,sojourn_q90,30,0,1537.275225721084
+"Retrieval, original",2884070,edgecloudsim/mean,1,queue_mean,30,0,2488.137712436248
+"Retrieval, original",2884070,edgecloudsim/mean,1,queue_q90,30,0,5375.2307159205275
+"Retrieval, original",2884070,edgecloudsim/mean,1,execution_mean,30,30,11.81309769078014
+"Retrieval, original",2884070,edgecloudsim/mean,1,execution_q90,30,30,32.452067049841084
+"Retrieval, original",2884070,edgecloudsim/mean,1,sojourn_mean,30,0,2482.392639757108
+"Retrieval, original",2884070,edgecloudsim/mean,1,sojourn_q90,30,0,5351.031408783164
+"Retrieval, original",2884070,edgecloudsim/mean,2,queue_mean,30,0,1143.8256268860225
+"Retrieval, original",2884070,edgecloudsim/mean,2,queue_q90,30,0,2649.9204880868397
+"Retrieval, original",2884070,edgecloudsim/mean,2,execution_mean,30,30,14.72498465220283
+"Retrieval, original",2884070,edgecloudsim/mean,2,execution_q90,30,29,128.9572289125356
+"Retrieval, original",2884070,edgecloudsim/mean,2,sojourn_mean,30,0,1149.2608969127757
+"Retrieval, original",2884070,edgecloudsim/mean,2,sojourn_q90,30,0,2642.8967902348672
+"Retrieval, original",2884070,edgecloudsim/mean,4,queue_mean,30,2,805.6326933826009
+"Retrieval, original",2884070,edgecloudsim/mean,4,queue_q90,30,0,1567.5413111845653
+"Retrieval, original",2884070,edgecloudsim/mean,4,execution_mean,30,30,27.062363522911937
+"Retrieval, original",2884070,edgecloudsim/mean,4,execution_q90,30,20,176.00373061451631
+"Retrieval, original",2884070,edgecloudsim/mean,4,sojourn_mean,30,2,832.6680312795797
+"Retrieval, original",2884070,edgecloudsim/mean,4,sojourn_q90,30,0,1581.5011769603025
+"Retrieval, replication",2896920,CES,1,queue_mean,30,30,67.68671372524818
+"Retrieval, replication",2896920,CES,1,queue_q90,30,30,178.90187836214943
+"Retrieval, replication",2896920,CES,1,execution_mean,30,30,2.151070872048454
+"Retrieval, replication",2896920,CES,1,execution_q90,30,30,12.553575967286523
+"Retrieval, replication",2896920,CES,1,sojourn_mean,30,30,67.8133359805233
+"Retrieval, replication",2896920,CES,1,sojourn_q90,30,30,181.3195739715102
+"Retrieval, replication",2896920,CES,2,queue_mean,30,29,66.8788305215959
+"Retrieval, replication",2896920,CES,2,queue_q90,30,27,162.93313573041053
+"Retrieval, replication",2896920,CES,2,execution_mean,30,30,7.87265841624579
+"Retrieval, replication",2896920,CES,2,execution_q90,30,30,103.7730875534976
+"Retrieval, replication",2896920,CES,2,sojourn_mean,30,29,73.03648737424732
+"Retrieval, replication",2896920,CES,2,sojourn_q90,30,27,165.21925187428306
+"Retrieval, replication",2896920,CES,4,queue_mean,30,29,79.14215577566999
+"Retrieval, replication",2896920,CES,4,queue_q90,30,24,159.32763668974368
+"Retrieval, replication",2896920,CES,4,execution_mean,30,30,17.16812708714669
+"Retrieval, replication",2896920,CES,4,execution_q90,30,30,98.42593445736065
+"Retrieval, replication",2896920,CES,4,sojourn_mean,30,29,94.54413910565972
+"Retrieval, replication",2896920,CES,4,sojourn_q90,30,25,176.8082417346325
+"Retrieval, replication",2896920,eisim/occupancy,1,queue_mean,30,30,117.59406444131555
+"Retrieval, replication",2896920,eisim/occupancy,1,queue_q90,30,29,269.48288480828825
+"Retrieval, replication",2896920,eisim/occupancy,1,execution_mean,30,30,6.130545278817105
+"Retrieval, replication",2896920,eisim/occupancy,1,execution_q90,30,30,12.586791611587008
+"Retrieval, replication",2896920,eisim/occupancy,1,sojourn_mean,30,30,116.82376642905484
+"Retrieval, replication",2896920,eisim/occupancy,1,sojourn_q90,30,29,273.1855202000588
+"Retrieval, replication",2896920,eisim/occupancy,2,queue_mean,30,26,118.39559144088221
+"Retrieval, replication",2896920,eisim/occupancy,2,queue_q90,30,26,223.79709771485068
+"Retrieval, replication",2896920,eisim/occupancy,2,execution_mean,30,30,16.988626201055013
+"Retrieval, replication",2896920,eisim/occupancy,2,execution_q90,30,30,112.37270688676897
+"Retrieval, replication",2896920,eisim/occupancy,2,sojourn_mean,30,24,132.76976343089095
+"Retrieval, replication",2896920,eisim/occupancy,2,sojourn_q90,30,26,225.77005123215108
+"Retrieval, replication",2896920,eisim/occupancy,4,queue_mean,30,24,160.40303439755613
+"Retrieval, replication",2896920,eisim/occupancy,4,queue_q90,30,17,266.9312394573353
+"Retrieval, replication",2896920,eisim/occupancy,4,execution_mean,30,30,34.3655003477276
+"Retrieval, replication",2896920,eisim/occupancy,4,execution_q90,30,30,135.88460788014345
+"Retrieval, replication",2896920,eisim/occupancy,4,sojourn_mean,30,21,194.2045922963492
+"Retrieval, replication",2896920,eisim/occupancy,4,sojourn_q90,30,15,290.97548006878543
+"Retrieval, replication",2896920,eisim/empirical,1,queue_mean,30,0,2079.6949324770444
+"Retrieval, replication",2896920,eisim/empirical,1,queue_q90,30,0,4266.874930908671
+"Retrieval, replication",2896920,eisim/empirical,1,execution_mean,30,30,6.130545278817105
+"Retrieval, replication",2896920,eisim/empirical,1,execution_q90,30,30,12.586791611587008
+"Retrieval, replication",2896920,eisim/empirical,1,sojourn_mean,30,0,2085.8254777558614
+"Retrieval, replication",2896920,eisim/empirical,1,sojourn_q90,30,0,4248.001074059478
+"Retrieval, replication",2896920,eisim/empirical,2,queue_mean,30,0,959.3345452594804
+"Retrieval, replication",2896920,eisim/empirical,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,eisim/empirical,2,execution_mean,30,30,16.988626201055013
+"Retrieval, replication",2896920,eisim/empirical,2,execution_q90,30,30,112.37270688676897
+"Retrieval, replication",2896920,eisim/empirical,2,sojourn_mean,30,0,976.3231714605354
+"Retrieval, replication",2896920,eisim/empirical,2,sojourn_q90,30,0,2212.2767761175055
+"Retrieval, replication",2896920,eisim/empirical,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,eisim/empirical,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,eisim/empirical,4,execution_mean,30,30,34.3655003477276
+"Retrieval, replication",2896920,eisim/empirical,4,execution_q90,30,30,135.88460788014345
+"Retrieval, replication",2896920,eisim/empirical,4,sojourn_mean,30,0,603.4547011610508
+"Retrieval, replication",2896920,eisim/empirical,4,sojourn_q90,30,0,1236.2325828386627
+"Retrieval, replication",2896920,eisim/mean,1,queue_mean,30,0,2079.6584241185724
+"Retrieval, replication",2896920,eisim/mean,1,queue_q90,30,0,4266.513976774877
+"Retrieval, replication",2896920,eisim/mean,1,execution_mean,30,30,3.9223015541202217
+"Retrieval, replication",2896920,eisim/mean,1,execution_q90,30,30,16.805637511421168
+"Retrieval, replication",2896920,eisim/mean,1,sojourn_mean,30,0,2083.5223718756256
+"Retrieval, replication",2896920,eisim/mean,1,sojourn_q90,30,0,4262.496781712005
+"Retrieval, replication",2896920,eisim/mean,2,queue_mean,30,0,959.3354074148616
+"Retrieval, replication",2896920,eisim/mean,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,eisim/mean,2,execution_mean,30,30,13.386034309709597
+"Retrieval, replication",2896920,eisim/mean,2,execution_q90,30,30,124.48717752704363
+"Retrieval, replication",2896920,eisim/mean,2,sojourn_mean,30,0,972.7214417245713
+"Retrieval, replication",2896920,eisim/mean,2,sojourn_q90,30,0,2224.487296674245
+"Retrieval, replication",2896920,eisim/mean,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,eisim/mean,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,eisim/mean,4,execution_mean,30,30,32.027649064547845
+"Retrieval, replication",2896920,eisim/mean,4,execution_q90,30,30,149.8409284511573
+"Retrieval, replication",2896920,eisim/mean,4,sojourn_mean,30,0,601.1168498778711
+"Retrieval, replication",2896920,eisim/mean,4,sojourn_q90,30,0,1250.1889034096764
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,queue_mean,30,30,117.59406444131555
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,queue_q90,30,29,269.48288480828825
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,execution_mean,30,30,6.130545278817105
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,execution_q90,30,30,12.586791611587008
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,sojourn_mean,30,30,116.82376642905484
+"Retrieval, replication",2896920,pureedgesim/occupancy,1,sojourn_q90,30,29,273.1855202000588
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,queue_mean,30,26,118.39559144088221
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,queue_q90,30,26,223.79709771485068
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,execution_mean,30,30,16.988626201055013
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,execution_q90,30,30,112.37270688676897
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,sojourn_mean,30,24,132.76976343089095
+"Retrieval, replication",2896920,pureedgesim/occupancy,2,sojourn_q90,30,26,225.77005123215108
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,queue_mean,30,24,160.40303439755613
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,queue_q90,30,17,266.9312394573353
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,execution_mean,30,30,34.3655003477276
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,execution_q90,30,30,135.88460788014345
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,sojourn_mean,30,21,194.2045922963492
+"Retrieval, replication",2896920,pureedgesim/occupancy,4,sojourn_q90,30,15,290.97548006878543
+"Retrieval, replication",2896920,pureedgesim/empirical,1,queue_mean,30,0,2079.6949324770444
+"Retrieval, replication",2896920,pureedgesim/empirical,1,queue_q90,30,0,4266.874930908671
+"Retrieval, replication",2896920,pureedgesim/empirical,1,execution_mean,30,30,6.130545278817105
+"Retrieval, replication",2896920,pureedgesim/empirical,1,execution_q90,30,30,12.586791611587008
+"Retrieval, replication",2896920,pureedgesim/empirical,1,sojourn_mean,30,0,2085.8254777558614
+"Retrieval, replication",2896920,pureedgesim/empirical,1,sojourn_q90,30,0,4248.001074059478
+"Retrieval, replication",2896920,pureedgesim/empirical,2,queue_mean,30,0,959.3345452594804
+"Retrieval, replication",2896920,pureedgesim/empirical,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,pureedgesim/empirical,2,execution_mean,30,30,16.988626201055013
+"Retrieval, replication",2896920,pureedgesim/empirical,2,execution_q90,30,30,112.37270688676897
+"Retrieval, replication",2896920,pureedgesim/empirical,2,sojourn_mean,30,0,976.3231714605354
+"Retrieval, replication",2896920,pureedgesim/empirical,2,sojourn_q90,30,0,2212.2767761175055
+"Retrieval, replication",2896920,pureedgesim/empirical,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,pureedgesim/empirical,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,pureedgesim/empirical,4,execution_mean,30,30,34.3655003477276
+"Retrieval, replication",2896920,pureedgesim/empirical,4,execution_q90,30,30,135.88460788014345
+"Retrieval, replication",2896920,pureedgesim/empirical,4,sojourn_mean,30,0,603.4547011610508
+"Retrieval, replication",2896920,pureedgesim/empirical,4,sojourn_q90,30,0,1236.2325828386627
+"Retrieval, replication",2896920,pureedgesim/mean,1,queue_mean,30,0,2079.6584241185724
+"Retrieval, replication",2896920,pureedgesim/mean,1,queue_q90,30,0,4266.513976774877
+"Retrieval, replication",2896920,pureedgesim/mean,1,execution_mean,30,30,3.9223015541202217
+"Retrieval, replication",2896920,pureedgesim/mean,1,execution_q90,30,30,16.805637511421168
+"Retrieval, replication",2896920,pureedgesim/mean,1,sojourn_mean,30,0,2083.5223718756256
+"Retrieval, replication",2896920,pureedgesim/mean,1,sojourn_q90,30,0,4262.496781712005
+"Retrieval, replication",2896920,pureedgesim/mean,2,queue_mean,30,0,959.3354074148616
+"Retrieval, replication",2896920,pureedgesim/mean,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,pureedgesim/mean,2,execution_mean,30,30,13.386034309709597
+"Retrieval, replication",2896920,pureedgesim/mean,2,execution_q90,30,30,124.48717752704363
+"Retrieval, replication",2896920,pureedgesim/mean,2,sojourn_mean,30,0,972.7214417245713
+"Retrieval, replication",2896920,pureedgesim/mean,2,sojourn_q90,30,0,2224.487296674245
+"Retrieval, replication",2896920,pureedgesim/mean,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,pureedgesim/mean,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,pureedgesim/mean,4,execution_mean,30,30,32.027649064547845
+"Retrieval, replication",2896920,pureedgesim/mean,4,execution_q90,30,30,149.8409284511573
+"Retrieval, replication",2896920,pureedgesim/mean,4,sojourn_mean,30,0,601.1168498778711
+"Retrieval, replication",2896920,pureedgesim/mean,4,sojourn_q90,30,0,1250.1889034096764
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,queue_mean,30,30,117.59406307752782
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,queue_q90,30,29,269.482880883284
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,execution_mean,30,30,6.130545278817104
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,execution_q90,30,30,12.586791611587008
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,sojourn_mean,30,30,116.82376550652235
+"Retrieval, replication",2896920,edgecloudsim/occupancy,1,sojourn_q90,30,29,273.185516323976
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,queue_mean,30,26,118.39559292066272
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,queue_q90,30,26,223.79709813920303
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,execution_mean,30,30,16.988626201055013
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,execution_q90,30,30,112.37270688676895
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,sojourn_mean,30,24,132.769765295028
+"Retrieval, replication",2896920,edgecloudsim/occupancy,2,sojourn_q90,30,26,225.77005158748258
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,queue_mean,30,24,160.40303545700795
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,queue_q90,30,17,266.9312406510092
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,execution_mean,30,30,34.3655003477276
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,execution_q90,30,30,135.88460788014345
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,sojourn_mean,30,21,194.20459346752259
+"Retrieval, replication",2896920,edgecloudsim/occupancy,4,sojourn_q90,30,15,290.9754812054856
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,queue_mean,30,0,2079.69493249534
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,queue_q90,30,0,4266.8749309329005
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,execution_mean,30,30,6.130545314681058
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,execution_q90,30,30,12.586791624900265
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,sojourn_mean,30,0,2085.825477810021
+"Retrieval, replication",2896920,edgecloudsim/empirical,1,sojourn_q90,30,0,4248.001074257328
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,queue_mean,30,0,959.3345452606255
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,execution_mean,30,30,16.988626268451785
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,execution_q90,30,30,112.37270699609368
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,sojourn_mean,30,0,976.3231715290773
+"Retrieval, replication",2896920,edgecloudsim/empirical,2,sojourn_q90,30,0,2212.2767762276508
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,execution_mean,30,30,34.365500451163385
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,execution_q90,30,30,135.8846079703923
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,sojourn_mean,30,0,603.4547012644866
+"Retrieval, replication",2896920,edgecloudsim/empirical,4,sojourn_q90,30,0,1236.2325829289114
+"Retrieval, replication",2896920,edgecloudsim/mean,1,queue_mean,30,0,2079.6584241547744
+"Retrieval, replication",2896920,edgecloudsim/mean,1,queue_q90,30,0,4266.513976808942
+"Retrieval, replication",2896920,edgecloudsim/mean,1,execution_mean,30,30,3.9223020035401674
+"Retrieval, replication",2896920,edgecloudsim/mean,1,execution_q90,30,30,16.805637806244917
+"Retrieval, replication",2896920,edgecloudsim/mean,1,sojourn_mean,30,0,2083.5223723933964
+"Retrieval, replication",2896920,edgecloudsim/mean,1,sojourn_q90,30,0,4262.4967822023145
+"Retrieval, replication",2896920,edgecloudsim/mean,2,queue_mean,30,0,959.3354074165126
+"Retrieval, replication",2896920,edgecloudsim/mean,2,queue_q90,30,0,2230.0338683029017
+"Retrieval, replication",2896920,edgecloudsim/mean,2,execution_mean,30,30,13.386034847154134
+"Retrieval, replication",2896920,edgecloudsim/mean,2,execution_q90,30,30,124.48717798787118
+"Retrieval, replication",2896920,edgecloudsim/mean,2,sojourn_mean,30,0,972.7214422636667
+"Retrieval, replication",2896920,edgecloudsim/mean,2,sojourn_q90,30,0,2224.487297135073
+"Retrieval, replication",2896920,edgecloudsim/mean,4,queue_mean,30,1,569.0892008133233
+"Retrieval, replication",2896920,edgecloudsim/mean,4,queue_q90,30,0,1228.242041543126
+"Retrieval, replication",2896920,edgecloudsim/mean,4,execution_mean,30,30,32.027649520557524
+"Retrieval, replication",2896920,edgecloudsim/mean,4,execution_q90,30,30,149.8409287917345
+"Retrieval, replication",2896920,edgecloudsim/mean,4,sojourn_mean,30,0,601.1168503338807
+"Retrieval, replication",2896920,edgecloudsim/mean,4,sojourn_q90,30,0,1250.1889037502538

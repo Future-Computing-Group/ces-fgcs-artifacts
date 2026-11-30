@@ -1,0 +1,1484 @@
+{
+  "schema": "ces-image-repeatability-study/v2",
+  "status": "PHYSICAL_REPEATABILITY_REVIEW_COMPLETE",
+  "protocolSha256": "0059545dc1eeb4341ee326adf5f70ddc2313d7a36f1ef6ae0252e7fb9bae4cde",
+  "allocations": {
+    "1": {
+      "jobId": "2814933",
+      "resultSha256": "157e217fd5f2032c71e1128894df99214d92ac1eaffc5c69432b6d1f282191b7",
+      "placement": {
+        "workers": [
+          35,
+          36,
+          37,
+          38
+        ],
+        "controller": [
+          39,
+          40
+        ],
+        "allowed": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "topology": {
+          "35": {
+            "package": 0,
+            "core": 131,
+            "siblings": [
+              35
+            ]
+          },
+          "36": {
+            "package": 0,
+            "core": 132,
+            "siblings": [
+              36
+            ]
+          },
+          "37": {
+            "package": 0,
+            "core": 133,
+            "siblings": [
+              37
+            ]
+          },
+          "38": {
+            "package": 0,
+            "core": 134,
+            "siblings": [
+              38
+            ]
+          },
+          "39": {
+            "package": 0,
+            "core": 135,
+            "siblings": [
+              39
+            ]
+          },
+          "40": {
+            "package": 0,
+            "core": 136,
+            "siblings": [
+              40
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "2": {
+      "jobId": "2814934",
+      "resultSha256": "469bc6f28bf590f959b744773fbb979dd506ec810c85876a4e64b6ff2ed531c1",
+      "placement": {
+        "workers": [
+          201,
+          202,
+          203,
+          204
+        ],
+        "controller": [
+          205,
+          206
+        ],
+        "allowed": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "topology": {
+          "201": {
+            "package": 1,
+            "core": 9,
+            "siblings": [
+              201
+            ]
+          },
+          "202": {
+            "package": 1,
+            "core": 10,
+            "siblings": [
+              202
+            ]
+          },
+          "203": {
+            "package": 1,
+            "core": 11,
+            "siblings": [
+              203
+            ]
+          },
+          "204": {
+            "package": 1,
+            "core": 12,
+            "siblings": [
+              204
+            ]
+          },
+          "205": {
+            "package": 1,
+            "core": 13,
+            "siblings": [
+              205
+            ]
+          },
+          "206": {
+            "package": 1,
+            "core": 14,
+            "siblings": [
+              206
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "3": {
+      "jobId": "2826384",
+      "resultSha256": "e673e8df07900a984c22cf9956cea7cc7770389ff46842b50349ed068e984d0a",
+      "placement": {
+        "workers": [
+          129,
+          130,
+          132,
+          133
+        ],
+        "controller": [
+          135,
+          136
+        ],
+        "allowed": [
+          129,
+          130,
+          132,
+          133,
+          135,
+          136
+        ],
+        "topology": {
+          "129": {
+            "package": 0,
+            "core": 177,
+            "siblings": [
+              129
+            ]
+          },
+          "130": {
+            "package": 0,
+            "core": 178,
+            "siblings": [
+              130
+            ]
+          },
+          "132": {
+            "package": 0,
+            "core": 180,
+            "siblings": [
+              132
+            ]
+          },
+          "133": {
+            "package": 0,
+            "core": 181,
+            "siblings": [
+              133
+            ]
+          },
+          "135": {
+            "package": 0,
+            "core": 183,
+            "siblings": [
+              135
+            ]
+          },
+          "136": {
+            "package": 0,
+            "core": 184,
+            "siblings": [
+              136
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "4": {
+      "jobId": "2826385",
+      "resultSha256": "1ffda104e3d453f9d7c2d4c944787e2e8a768febf2fa0918c4f30800030b574f",
+      "placement": {
+        "workers": [
+          129,
+          130,
+          132,
+          133
+        ],
+        "controller": [
+          135,
+          136
+        ],
+        "allowed": [
+          129,
+          130,
+          132,
+          133,
+          135,
+          136
+        ],
+        "topology": {
+          "129": {
+            "package": 0,
+            "core": 177,
+            "siblings": [
+              129
+            ]
+          },
+          "130": {
+            "package": 0,
+            "core": 178,
+            "siblings": [
+              130
+            ]
+          },
+          "132": {
+            "package": 0,
+            "core": 180,
+            "siblings": [
+              132
+            ]
+          },
+          "133": {
+            "package": 0,
+            "core": 181,
+            "siblings": [
+              133
+            ]
+          },
+          "135": {
+            "package": 0,
+            "core": 183,
+            "siblings": [
+              135
+            ]
+          },
+          "136": {
+            "package": 0,
+            "core": 184,
+            "siblings": [
+              136
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "5": {
+      "jobId": "2826386",
+      "resultSha256": "b5a374e5f31b78e4994b7b78db6b65e58a0ef023587d9aac49bff8a8d475d3f2",
+      "placement": {
+        "workers": [
+          130,
+          132,
+          133,
+          135
+        ],
+        "controller": [
+          136,
+          141
+        ],
+        "allowed": [
+          130,
+          132,
+          133,
+          135,
+          136,
+          141
+        ],
+        "topology": {
+          "130": {
+            "package": 0,
+            "core": 178,
+            "siblings": [
+              130
+            ]
+          },
+          "132": {
+            "package": 0,
+            "core": 180,
+            "siblings": [
+              132
+            ]
+          },
+          "133": {
+            "package": 0,
+            "core": 181,
+            "siblings": [
+              133
+            ]
+          },
+          "135": {
+            "package": 0,
+            "core": 183,
+            "siblings": [
+              135
+            ]
+          },
+          "136": {
+            "package": 0,
+            "core": 184,
+            "siblings": [
+              136
+            ]
+          },
+          "141": {
+            "package": 0,
+            "core": 189,
+            "siblings": [
+              141
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "6": {
+      "jobId": "2826387",
+      "resultSha256": "e5c782aa18d58dd9eae09b799d879b12facfe2da7bc99233890fb38c13e5995f",
+      "placement": {
+        "workers": [
+          129,
+          130,
+          131,
+          132
+        ],
+        "controller": [
+          133,
+          135
+        ],
+        "allowed": [
+          129,
+          130,
+          131,
+          132,
+          133,
+          135
+        ],
+        "topology": {
+          "129": {
+            "package": 0,
+            "core": 177,
+            "siblings": [
+              129
+            ]
+          },
+          "130": {
+            "package": 0,
+            "core": 178,
+            "siblings": [
+              130
+            ]
+          },
+          "131": {
+            "package": 0,
+            "core": 179,
+            "siblings": [
+              131
+            ]
+          },
+          "132": {
+            "package": 0,
+            "core": 180,
+            "siblings": [
+              132
+            ]
+          },
+          "133": {
+            "package": 0,
+            "core": 181,
+            "siblings": [
+              133
+            ]
+          },
+          "135": {
+            "package": 0,
+            "core": 183,
+            "siblings": [
+              135
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "7": {
+      "jobId": "2826388",
+      "resultSha256": "2dd4298c5aa638e9e76c939636674c3b8785b8fbc7951c0184712dc8cc798cb0",
+      "placement": {
+        "workers": [
+          129,
+          130,
+          131,
+          132
+        ],
+        "controller": [
+          133,
+          135
+        ],
+        "allowed": [
+          129,
+          130,
+          131,
+          132,
+          133,
+          135
+        ],
+        "topology": {
+          "129": {
+            "package": 0,
+            "core": 177,
+            "siblings": [
+              129
+            ]
+          },
+          "130": {
+            "package": 0,
+            "core": 178,
+            "siblings": [
+              130
+            ]
+          },
+          "131": {
+            "package": 0,
+            "core": 179,
+            "siblings": [
+              131
+            ]
+          },
+          "132": {
+            "package": 0,
+            "core": 180,
+            "siblings": [
+              132
+            ]
+          },
+          "133": {
+            "package": 0,
+            "core": 181,
+            "siblings": [
+              133
+            ]
+          },
+          "135": {
+            "package": 0,
+            "core": 183,
+            "siblings": [
+              135
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    },
+    "8": {
+      "jobId": "2826389",
+      "resultSha256": "32fba603fa278ac8a2049dd4dd946791be7177a5214a3f7b5d8c5afe7a35d4c4",
+      "placement": {
+        "workers": [
+          32,
+          38,
+          41,
+          42
+        ],
+        "controller": [
+          43,
+          44
+        ],
+        "allowed": [
+          32,
+          38,
+          41,
+          42,
+          43,
+          44
+        ],
+        "topology": {
+          "32": {
+            "package": 0,
+            "core": 128,
+            "siblings": [
+              32
+            ]
+          },
+          "38": {
+            "package": 0,
+            "core": 134,
+            "siblings": [
+              38
+            ]
+          },
+          "41": {
+            "package": 0,
+            "core": 137,
+            "siblings": [
+              41
+            ]
+          },
+          "42": {
+            "package": 0,
+            "core": 138,
+            "siblings": [
+              42
+            ]
+          },
+          "43": {
+            "package": 0,
+            "core": 139,
+            "siblings": [
+              43
+            ]
+          },
+          "44": {
+            "package": 0,
+            "core": 140,
+            "siblings": [
+              44
+            ]
+          }
+        },
+        "placement": "distinct physical cores; disjoint worker/controller masks",
+        "exclusiveHostVerified": false
+      }
+    }
+  },
+  "groups": {
+    "w1/rho0.3": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 7.970111062698099e-09,
+          "pairwiseSDSeconds": 8.9275478507248e-05,
+          "confidenceInterval": [
+            4.549769476862639e-09,
+            1.2579478261420791e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.2823488072861862e-08,
+          "pairwiseSDSeconds": 0.0001510744454660081,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 6.35266875311979e-08,
+          "pairwiseSDSeconds": 0.0002520450109230451,
+          "confidenceInterval": [
+            2.835821296987541e-08,
+            1.1666091026822744e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.4458016802220967e-07,
+          "pairwiseSDSeconds": 0.0003802369892872203,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 5.728752704172274e-09,
+          "pairwiseSDSeconds": 7.568852425680047e-05,
+          "confidenceInterval": [
+            4.70393202209611e-09,
+            6.661183949827705e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.2266648978213565e-08,
+          "pairwiseSDSeconds": 0.00011075490498489702,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.2504202731296288e-08,
+          "pairwiseSDSeconds": 0.00011182219248117203,
+          "confidenceInterval": [
+            1.0687616683960045e-08,
+            1.4320788778632534e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.0135356948664856e-08,
+          "pairwiseSDSeconds": 0.0001418991083434454,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 2.411109205501294e-08,
+          "pairwiseSDSeconds": 0.0001552774679566,
+          "confidenceInterval": [
+            1.7091507400704517e-08,
+            3.326849742785606e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 6.517474027378143e-08,
+          "pairwiseSDSeconds": 0.0002552934395431685,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 9.941879740473749e-08,
+          "pairwiseSDSeconds": 0.00031530746487315757,
+          "confidenceInterval": [
+            5.498830221947628e-08,
+            1.6007831787471475e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.3011436310158181e-07,
+          "pairwiseSDSeconds": 0.000479702369289106,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    },
+    "w1/rho1.1": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 3.42139007965646e-06,
+          "pairwiseSDSeconds": 0.0018496999972039952,
+          "confidenceInterval": [
+            2.3035814438534873e-06,
+            4.753231004734872e-06
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.056195029980098e-05,
+          "pairwiseSDSeconds": 0.0032499154296382823,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 9.723186258837961e-06,
+          "pairwiseSDSeconds": 0.0031182024082535057,
+          "confidenceInterval": [
+            6.414153793223713e-06,
+            1.4068609232341824e-05
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.8746119690749003e-05,
+          "pairwiseSDSeconds": 0.005361540794468415,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 6.007551589473766e-09,
+          "pairwiseSDSeconds": 7.750839689655416e-05,
+          "confidenceInterval": [
+            4.461997156186476e-09,
+            7.97721697484882e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.0163191901189648e-08,
+          "pairwiseSDSeconds": 0.00010081265744533097,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.1350411906322091e-08,
+          "pairwiseSDSeconds": 0.00010653831191792975,
+          "confidenceInterval": [
+            8.917093168061201e-09,
+            1.4467543352931216e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.695523027533895e-08,
+          "pairwiseSDSeconds": 0.00013021225086503555,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 3.6972969686436304e-06,
+          "pairwiseSDSeconds": 0.0019228356582515393,
+          "confidenceInterval": [
+            2.4958018302995803e-06,
+            5.129357492242191e-06
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.1187482104131008e-05,
+          "pairwiseSDSeconds": 0.0033447693648637434,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.0192722370734532e-05,
+          "pairwiseSDSeconds": 0.0031926043241740014,
+          "confidenceInterval": [
+            6.769832761412118e-06,
+            1.4710822137262433e-05
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.9760421415607657e-05,
+          "pairwiseSDSeconds": 0.005455311303272038,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    },
+    "w2/rho0.3": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.4049758717914855e-09,
+          "pairwiseSDSeconds": 3.748300777407658e-05,
+          "confidenceInterval": [
+            7.360436779702873e-10,
+            2.204623481671003e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 3.7475612386394665e-09,
+          "pairwiseSDSeconds": 6.121732792796062e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.3337086061173006e-08,
+          "pairwiseSDSeconds": 0.00011548630248290489,
+          "confidenceInterval": [
+            8.40404223818403e-09,
+            1.8632504617867333e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 3.798951975977721e-08,
+          "pairwiseSDSeconds": 0.00019490900379350671,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 4.424966579005797e-09,
+          "pairwiseSDSeconds": 6.652042227020058e-05,
+          "confidenceInterval": [
+            3.0339634228909715e-09,
+            6.4109570908975845e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 9.916105656610284e-09,
+          "pairwiseSDSeconds": 9.957964479054083e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.1225574749607726e-08,
+          "pairwiseSDSeconds": 0.00010595081287846605,
+          "confidenceInterval": [
+            7.813517923937642e-09,
+            1.6901540878152915e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.692434286050846e-08,
+          "pairwiseSDSeconds": 0.0001300935926958298,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 9.29380492954697e-09,
+          "pairwiseSDSeconds": 9.640438231505335e-05,
+          "confidenceInterval": [
+            6.022759604965265e-09,
+            1.3310215362800363e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.4034111902101105e-08,
+          "pairwiseSDSeconds": 0.000155029390446138,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 3.4344175249510865e-08,
+          "pairwiseSDSeconds": 0.00018532181536319697,
+          "confidenceInterval": [
+            2.1058483448170884e-08,
+            4.887264623192912e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 8.709211713027262e-08,
+          "pairwiseSDSeconds": 0.000295113735922733,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    },
+    "w2/rho1.1": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 5.74921338661867e-07,
+          "pairwiseSDSeconds": 0.0007582356748807504,
+          "confidenceInterval": [
+            4.1403207794065674e-07,
+            7.278921215366863e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.2346154247880195e-06,
+          "pairwiseSDSeconds": 0.0014948630120475987,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.4406304339721458e-06,
+          "pairwiseSDSeconds": 0.0012002626520775134,
+          "confidenceInterval": [
+            1.0410502333317136e-06,
+            1.8908141119491436e-06
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 5.852379782526631e-06,
+          "pairwiseSDSeconds": 0.0024191692339575236,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 3.15649452068394e-09,
+          "pairwiseSDSeconds": 5.6182688798988073e-05,
+          "confidenceInterval": [
+            2.6308264688198245e-09,
+            3.6639004831923623e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 7.119134703137229e-09,
+          "pairwiseSDSeconds": 8.437496490747258e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.1780159872443118e-08,
+          "pairwiseSDSeconds": 0.00010853644490420311,
+          "confidenceInterval": [
+            9.558914913114789e-09,
+            1.4362152599631723e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.561338668308545e-08,
+          "pairwiseSDSeconds": 0.00012495353809750828,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 6.569547657552235e-07,
+          "pairwiseSDSeconds": 0.0008105274614442274,
+          "confidenceInterval": [
+            4.800401980913445e-07,
+            8.278511598424261e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.476368575031978e-06,
+          "pairwiseSDSeconds": 0.0015736481738406391,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.5646488982592759e-06,
+          "pairwiseSDSeconds": 0.0012508592639698824,
+          "confidenceInterval": [
+            1.1364149383792406e-06,
+            2.047949009974232e-06
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 6.2491425099039925e-06,
+          "pairwiseSDSeconds": 0.002499828496098081,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    },
+    "w4/rho0.3": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 5.810659616477942e-10,
+          "pairwiseSDSeconds": 2.4105309822688325e-05,
+          "confidenceInterval": [
+            1.5117995097267524e-10,
+            1.3662801598498963e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.088024594739819e-09,
+          "pairwiseSDSeconds": 3.2985217821621536e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.275283612170634e-08,
+          "pairwiseSDSeconds": 0.0001129284557660572,
+          "confidenceInterval": [
+            3.09709325064216e-10,
+            3.72781082672131e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.545185749943504e-08,
+          "pairwiseSDSeconds": 0.00012430550068052114,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 3.855836403630916e-09,
+          "pairwiseSDSeconds": 6.209538150000301e-05,
+          "confidenceInterval": [
+            3.1916867059907075e-09,
+            4.838064051561413e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 9.36089794511911e-09,
+          "pairwiseSDSeconds": 9.675173355097628e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.2403653189917876e-08,
+          "pairwiseSDSeconds": 0.00011137168935558927,
+          "confidenceInterval": [
+            9.859227420118348e-09,
+            1.5165598641485506e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.8150269721857158e-08,
+          "pairwiseSDSeconds": 0.00013472293688105658,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 5.424984019840871e-09,
+          "pairwiseSDSeconds": 7.365449083281257e-05,
+          "confidenceInterval": [
+            3.912229113129265e-09,
+            8.079002128526577e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.4719841512466374e-08,
+          "pairwiseSDSeconds": 0.00012132535395566078,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 2.2185598825678292e-08,
+          "pairwiseSDSeconds": 0.00014894830924075067,
+          "confidenceInterval": [
+            9.401073775580753e-09,
+            4.4693433081119046e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 3.792905115460651e-08,
+          "pairwiseSDSeconds": 0.00019475382192554402,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    },
+    "w4/rho1.1": {
+      "queue_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.6605906661828688e-07,
+          "pairwiseSDSeconds": 0.00040750345595870333,
+          "confidenceInterval": [
+            9.264969522246983e-08,
+            2.8324003382665127e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 7.856273804124371e-07,
+          "pairwiseSDSeconds": 0.0008863562378707768,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "queue_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 4.1333960610545133e-07,
+          "pairwiseSDSeconds": 0.0006429149291356138,
+          "confidenceInterval": [
+            2.3644027033045693e-07,
+            6.879855444363952e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.172794846421915e-06,
+          "pairwiseSDSeconds": 0.0014740403137030937,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 2.7675009698452177e-09,
+          "pairwiseSDSeconds": 5.2607042968078124e-05,
+          "confidenceInterval": [
+            2.0223650356228726e-09,
+            3.658742394949252e-09
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 8.14695631279288e-09,
+          "pairwiseSDSeconds": 9.026049142782727e-05,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "execution_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 1.0542967945757163e-08,
+          "pairwiseSDSeconds": 0.00010267895571029715,
+          "confidenceInterval": [
+            8.47629654692348e-09,
+            1.3136941099516074e-08
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 1.697671380066508e-08,
+          "pairwiseSDSeconds": 0.0001302947190052808,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_mean": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 2.0668561773318067e-07,
+          "pairwiseSDSeconds": 0.00045462689948262046,
+          "confidenceInterval": [
+            1.192128471027608e-07,
+            3.424305687415854e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 9.456922197221405e-07,
+          "pairwiseSDSeconds": 0.0009724670789914385,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      },
+      "sojourn_q90": {
+        "withinAllocation": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 8,
+          "pairwiseVarianceSecondsSquared": 4.7609161808206533e-07,
+          "pairwiseSDSeconds": 0.0006899939261196908,
+          "confidenceInterval": [
+            2.8428780845771787e-07,
+            7.584020981269031e-07
+          ],
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "APPROXIMATE_CLUSTER_PERCENTILE_INTERVAL",
+          "confidence": 0.95,
+          "resamples": 2000
+        },
+        "betweenAllocations": {
+          "pairs": 192,
+          "independentDeclaredBlocks": 4,
+          "pairwiseVarianceSecondsSquared": 2.3961180335553863e-06,
+          "pairwiseSDSeconds": 0.0015479399321535012,
+          "confidenceInterval": null,
+          "interpretation": "half mean squared matched difference; covariance and operating-state drift affect its interpretation; not a percentile allowance",
+          "uncertaintyStatus": "INSUFFICIENT_INDEPENDENT_CLUSTERS"
+        }
+      }
+    }
+  },
+  "acceptanceChanged": false,
+  "modelScoreAvailable": false,
+  "limitations": "Source loads only, shared node, eight allocation clusters/four allocation-pair clusters; no 95th/99th percentile allowance or new validation pass"
+}

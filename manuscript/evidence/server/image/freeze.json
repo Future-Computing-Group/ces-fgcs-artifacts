@@ -1,0 +1,8 @@
+{
+  "calibrationTraces": 333,
+  "capacityTraces": 9,
+  "cesClassesSha256": "2f10c7d43281578d15ea8af98b5cdf97106fd2f662154f9efeef0c49e779e3f7",
+  "holdoutTraces": 90,
+  "protocolSha256": "6f2cc45d08afbda951cc0ece6cf061c99056383bbb820451b99de49a4e08dff2",
+  "sourceArchiveSha256": "8f188e765c946dd9c3482bbcff64dce16b5d83bcf29bbcc19846da497d99f6f0"
+}

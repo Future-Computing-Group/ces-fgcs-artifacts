@@ -1,0 +1,70 @@
+{
+  "evidence/server/image/scores.json.gz": {
+    "source": "output/rq1-sojourn-scatter-20261130/image.json",
+    "uncompressedSha256": "f7649821829e6d80c9f238ad808aad4d548551f6ea9ed43cf97f12418742ab45"
+  },
+  "evidence/server/image/protocol.json.gz": {
+    "source": "output/roihu-image-v6-saturating-confirmation-20261104-r2/image/protocol.json",
+    "uncompressedSha256": "6f2cc45d08afbda951cc0ece6cf061c99056383bbb820451b99de49a4e08dff2"
+  },
+  "evidence/server/scalar/scores.json.gz": {
+    "source": "output/rq1-sojourn-scatter-20261130/scalar.json",
+    "uncompressedSha256": "6f2065243a06c17cfc44468e5a658862ba29ed0b950a9efa569270e72c7378b0"
+  },
+  "evidence/server/scalar/protocol.json.gz": {
+    "source": "output/roihu-v6-cross-workload-20261105/scalar/scalar/protocol.json",
+    "uncompressedSha256": "eb02a4b201ca9692b76d8d847457976ad75ec8e8289808be75e977ec44dfb7e9"
+  },
+  "evidence/server/compression/scores.json.gz": {
+    "source": "output/rq1-sojourn-scatter-20261130/compression.json",
+    "uncompressedSha256": "74150fefa3f3f3b1519ae3748228b74b3c01422a89961eb7d6313cf0d529967e"
+  },
+  "evidence/server/compression/protocol.json.gz": {
+    "source": "output/roihu-v6-cross-workload-20261105/compression/compression/protocol.json",
+    "uncompressedSha256": "4297cf1720b7d7c88b4886f6758cc98be9999b5023bee3705808412ca60fd0cf"
+  },
+  "evidence/server/object-retrieval/scores.json.gz": {
+    "source": "output/rq1-sojourn-scatter-20261130/object-retrieval.json",
+    "uncompressedSha256": "70491ce3a5ffb2dea7eb7eefc49816405d31dab819093ad70c5f40de3ba07999"
+  },
+  "evidence/server/object-retrieval/protocol.json.gz": {
+    "source": "output/roihu-v6-retrieval-replication-20261105/object-retrieval/protocol.json",
+    "uncompressedSha256": "1bf759627474cf8ae854a1096a4cece336a13f0abfe02601af00106b5f3cfbbd"
+  },
+  "evidence/repeatability/protocol.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/protocol.json",
+    "uncompressedSha256": "0059545dc1eeb4341ee326adf5f70ddc2313d7a36f1ef6ae0252e7fb9bae4cde"
+  },
+  "evidence/repeatability/allocation-01.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-01/result.json",
+    "uncompressedSha256": "157e217fd5f2032c71e1128894df99214d92ac1eaffc5c69432b6d1f282191b7"
+  },
+  "evidence/repeatability/allocation-02.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-02/result.json",
+    "uncompressedSha256": "469bc6f28bf590f959b744773fbb979dd506ec810c85876a4e64b6ff2ed531c1"
+  },
+  "evidence/repeatability/allocation-03.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-03/result.json",
+    "uncompressedSha256": "e673e8df07900a984c22cf9956cea7cc7770389ff46842b50349ed068e984d0a"
+  },
+  "evidence/repeatability/allocation-04.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-04/result.json",
+    "uncompressedSha256": "1ffda104e3d453f9d7c2d4c944787e2e8a768febf2fa0918c4f30800030b574f"
+  },
+  "evidence/repeatability/allocation-05.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-05/result.json",
+    "uncompressedSha256": "b5a374e5f31b78e4994b7b78db6b65e58a0ef023587d9aac49bff8a8d475d3f2"
+  },
+  "evidence/repeatability/allocation-06.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-06/result.json",
+    "uncompressedSha256": "e5c782aa18d58dd9eae09b799d879b12facfe2da7bc99233890fb38c13e5995f"
+  },
+  "evidence/repeatability/allocation-07.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-07/result.json",
+    "uncompressedSha256": "2dd4298c5aa638e9e76c939636674c3b8785b8fbc7951c0184712dc8cc798cb0"
+  },
+  "evidence/repeatability/allocation-08.json.gz": {
+    "source": "output/roihu-image-repeatability-study-20261104-r2/allocation-08/result.json",
+    "uncompressedSha256": "32fba603fa278ac8a2049dd4dd946791be7177a5214a3f7b5d8c5afe7a35d4c4"
+  }
+}

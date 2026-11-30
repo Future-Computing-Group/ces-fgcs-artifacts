@@ -1,0 +1,220 @@
+% Clean Standard UML Sequence Diagram of the CES task lifecycle at the server.
+% Sized 1:1 for single-column Elsevier elsarticle 5p (\columnwidth = 88.5 mm).
+% Participants: FIFO Queue, Serial Collector, Assigned Worker (main.tex Section 3.1-3.2 & Table tab:rq1-notation).
+\documentclass[10pt]{article}
+\usepackage[paperwidth=88.5mm,paperheight=115mm,margin=0mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[eulergreek]{sansmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Uniform paper palette (main.tex: cesblue + neutral slates)
+\definecolor{cesBlue}{HTML}{205493}
+\definecolor{cesBlueFill}{HTML}{DCE8F4}
+\definecolor{cesSlate}{HTML}{1E293B}
+\definecolor{cesMuted}{HTML}{64748B}
+\definecolor{cesGrid}{HTML}{CBD5E1}
+\definecolor{cesBg}{HTML}{F8FAFC}
+
+\begin{document}
+\sansmath
+\begin{tikzpicture}[
+  x=1mm, y=-1mm,
+  actor/.style={draw=cesBlue, fill=cesBlueFill, line width=0.36mm, rounded corners=0.9mm,
+                minimum width=19.2mm, minimum height=7.8mm, align=center, text=cesSlate,
+                font=\sffamily\bfseries\fontsize{7.4}{8.2}\selectfont},
+  lifeline/.style={draw=cesMuted, line width=0.25mm, dashed},
+  act/.style={draw=cesBlue, fill=cesBlueFill, line width=0.30mm},
+  actwait/.style={draw=cesBlue, fill=white, line width=0.28mm},
+  msg/.style={draw=cesSlate, line width=0.30mm, -{Latex[length=1.6mm,width=1.15mm]}},
+  msgret/.style={draw=cesSlate, line width=0.28mm, dashed, -{Latex[length=1.55mm,width=1.1mm]}},
+  lbl/.style={inner sep=0.5pt, text=cesSlate, font=\sffamily\fontsize{6.8}{7.6}\selectfont},
+  ts/.style={inner sep=0pt, anchor=east, text=cesSlate, font=\sffamily\fontsize{7.0}{7.6}\selectfont},
+  note/.style={inner sep=1.1pt, align=center, text=cesMuted, font=\sffamily\itshape\fontsize{6.2}{7.0}\selectfont},
+]
+
+\path[use as bounding box] (0,0) rectangle (88.5,115);
+
+% Participant x-centers (3 exact server components from Section 3.1)
+\def\xQ{21.2}   % FIFO Queue
+\def\xC{47.8}   % Serial Collector
+\def\xW{72.8}   % Assigned Worker
+\def\bw{1.85}   % Half-width of activation bar (total bar width = 3.7 mm)
+
+% Exact timestamp y-coordinates (downward; compact 115 mm height fits single-column [t] float cleanly)
+\def\yActor{6.0}
+\def\yA{15.2}   % a_i: arrives & enters FIFO queue
+\def\yAdm{21.6} % admission pass start (Collector checks queue; duration A^adm -> ends at b_i)
+\def\yB{27.6}   % b_i: dequeue & reserve worker slot & RAM
+\def\yD{34.0}   % d_i: dispatch setup K_i ends, send begins
+\def\yRho{40.4} % rho_i: worker receives & decodes command (R_i = rho_i - d_i)
+\def\yS{46.4}   % s_i: pre-exec H_i ends, application execution starts
+\def\yZ{51.6}   % z_i: collector send returns (D_i = z_i - d_i); collector free
+\def\yF{64.8}   % f_i: application execution finishes (X_i = f_i - s_i)
+\def\yTs{72.0}  % t_i^send: worker post-processing P_i ends, sends result
+\def\yNu{78.6}  % nu_i: result ready (notification delay N_i = nu_i - t_i^send)
+\def\yTh{84.8}  % theta_i: collector selects ready result snapshot
+\def\yK{90.4}   % k_i: collector setup ends, starts receiving result
+\def\yH{96.8}   % h_i: collector finishes receiving (V_i = h_i - k_i)
+\def\yU{103.2}  % u_i: verification Phi_i ends, worker slot & RAM released
+\def\yEnd{106.0}
+
+% Left time axis arrow
+\draw[draw=cesMuted, line width=0.25mm, -{Latex[length=1.5mm,width=1.0mm]}] (2.5, 12.6) -- (2.5, \yEnd);
+\node[lbl, rotate=90, anchor=south, text=cesMuted, font=\sffamily\bfseries\fontsize{6.3}{7.0}\selectfont]
+  at (1.9, 59.3) {Time};
+
+% Participant boxes along top
+\node[actor] (Q) at (\xQ, \yActor) {FIFO\\Queue};
+\node[actor] (C) at (\xC, \yActor) {Serial\\Collector};
+\node[actor] (W) at (\xW, \yActor) {Assigned\\Worker};
+
+% Vertical dashed lifelines
+\foreach \x in {\xQ, \xC, \xW} {
+  \draw[lifeline] (\x, 10.0) -- (\x, \yEnd);
+}
+
+% Subtle horizontal timestamp guide lines & left-margin labels (exact 13 events in Table 1)
+\foreach \y/\lab in {
+  \yA/$a_i$,
+  \yB/$b_i$,
+  \yD/$d_i$,
+  \yRho/$\rho_i$,
+  \yS/$s_i$,
+  \yZ/$z_i$,
+  \yF/$f_i$,
+  \yTs/$t_i^{\mathrm{send}}$,
+  \yNu/$\nu_i$,
+  \yTh/$\theta_i$,
+  \yK/$k_i$,
+  \yH/$h_i$,
+  \yU/$u_i$
+}{
+  \draw[draw=cesGrid, line width=0.16mm, densely dotted] (10.7, \y) -- (86.5, \y);
+  \node[ts] at (10.2, \y) {\lab};
+}
+
+% ============================================================
+% ACTIVATION BARS (Uniform color; exact WorkerLifecycleExecutor.java bounds)
+% ============================================================
+% 1. FIFO Queue: waiting from a_i -> b_i
+\draw[actwait] ({\xQ-\bw}, \yA) rectangle ({\xQ+\bw}, \yB);
+
+% 2. Serial Collector:
+%    - Admission pass A^adm: yAdm -> b_i
+\draw[act]     ({\xC-\bw}, \yAdm) rectangle ({\xC+\bw}, \yB);
+%    - Dispatch setup K_i: b_i -> d_i
+\draw[act]     ({\xC-\bw}, \yB)   rectangle ({\xC+\bw}, \yD);
+%    - Collector send call D_i: d_i -> z_i
+\draw[act]     ({\xC-\bw}, \yD)   rectangle ({\xC+\bw}, \yZ);
+%    - Ready buffer wait: nu_i -> theta_i
+\draw[actwait] ({\xC+4.2}, \yNu)  rectangle ({\xC+6.4}, \yTh);
+%    - Collector setup: theta_i -> k_i
+\draw[act]     ({\xC-\bw}, \yTh)  rectangle ({\xC+\bw}, \yK);
+%    - Result receive V_i: k_i -> h_i
+\draw[act]     ({\xC-\bw}, \yK)   rectangle ({\xC+\bw}, \yH);
+%    - Verification Phi_i: h_i -> u_i
+\draw[act]     ({\xC-\bw}, \yH)   rectangle ({\xC+\bw}, \yU);
+
+% 3. Assigned Worker:
+%    - Worker pre-execution H_i: rho_i -> s_i
+\draw[act]     ({\xW-\bw}, \yRho) rectangle ({\xW+\bw}, \yS);
+%    - Application execution X_i: s_i -> f_i
+\draw[act]     ({\xW-\bw}, \yS)   rectangle ({\xW+\bw}, \yF);
+%    - Worker post-processing P_i: f_i -> t_i^send
+\draw[act]     ({\xW-\bw}, \yF)   rectangle ({\xW+\bw}, \yTs);
+
+% ============================================================
+% STANDARD UML MESSAGE ARROWS & LABELS
+% ============================================================
+% 1. Arrival at a_i (hits exact top of FIFO wait)
+\fill[cesSlate] (11.3, \yA) circle (0.52mm);
+\draw[msg] (11.3, \yA) -- ({\xQ-\bw}, \yA)
+  node[midway, above=0.6pt, lbl, font=\sffamily\fontsize{6.2}{6.8}\selectfont] {arrive};
+
+% FIFO wait label
+\node[lbl, anchor=west, xshift=2.4mm, text=cesMuted, font=\sffamily\fontsize{6.2}{6.9}\selectfont]
+  at (\xQ, {(\yA+\yAdm)/2 - 0.5}) {FIFO wait};
+
+% 2. Standard UML pull for admission:
+%    - Call at exact top of admit bar (yAdm): Collector -> FIFO Queue
+\draw[msg] ({\xC-\bw}, \yAdm) -- ({\xQ+\bw}, \yAdm)
+  node[midway, above=0.6pt, lbl, font=\sffamily\fontsize{6.4}{7.0}\selectfont] {check \& admit};
+%    - Admission pass A^adm label
+\node[lbl, anchor=west, xshift=2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yAdm+\yB)/2}) {admit $A^{\mathrm{adm}}$};
+%    - Return at exact bottom of FIFO wait (b_i): FIFO Queue -> Collector
+\draw[msgret] ({\xQ+\bw}, \yB) -- ({\xC-\bw}, \yB)
+  node[midway, above=0.6pt, lbl, font=\sffamily\fontsize{6.4}{7.0}\selectfont] {dequeue (reserve)};
+
+% 3. Dispatch setup K_i (b_i -> d_i)
+\node[lbl, anchor=east, xshift=-2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yB+\yD)/2}) {setup $K_i$};
+
+% 4. Collector send D_i (d_i -> z_i)
+\node[lbl, anchor=east, xshift=-2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yD+\yZ)/2}) {send $D_i$};
+
+% Concurrent handoff: send cmd (d_i -> rho_i, hits exact top of pre H_i)
+\draw[msg] ({\xC+\bw}, \yD) -- ({\xW-\bw}, \yRho)
+  node[midway, above=1.0pt, sloped, lbl, font=\sffamily\fontsize{6.5}{7.2}\selectfont] {send cmd ($R_i$)};
+
+% Worker pre-execution H_i (rho_i -> s_i)
+\node[lbl, anchor=west, xshift=2.3mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xW, {(\yRho+\yS)/2}) {pre $H_i$};
+
+% Collector free note while worker executes
+\node[note, fill=white] at (\xC, 58.8) {collector free\\for other tasks};
+
+% Application execution X_i (s_i -> f_i)
+\node[lbl, anchor=west, xshift=2.3mm, font=\sffamily\bfseries\fontsize{6.8}{7.5}\selectfont]
+  at (\xW, {(\yS+\yF)/2}) {Exec.\ $X_i$};
+
+% Worker post-processing P_i (f_i -> t_i^send)
+\node[lbl, anchor=west, xshift=2.3mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xW, {(\yF+\yTs)/2}) {post $P_i$};
+
+% Result notification (t_i^send -> nu_i, leaves exact bottom of post P_i -> hits exact top of ready wait)
+\draw[msg] ({\xW-\bw}, \yTs) -- ({\xC+6.4}, \yNu)
+  node[midway, above=1.0pt, sloped, lbl, font=\sffamily\fontsize{6.5}{7.2}\selectfont] {notify ($N_i$)};
+
+% Ready wait label & selection into Collector at theta_i
+\node[lbl, anchor=west, xshift=7.1mm, text=cesMuted, font=\sffamily\fontsize{6.2}{6.9}\selectfont]
+  at (\xC, {(\yNu+\yTh)/2}) {ready wait};
+\draw[msg] ({\xC+4.2}, \yTh) -- ({\xC+\bw}, \yTh);
+
+% Collector result handling phases
+\node[lbl, anchor=east, xshift=-2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yTh+\yK)/2}) {setup};
+\node[lbl, anchor=east, xshift=-2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yK+\yH)/2}) {recv $V_i$};
+\node[lbl, anchor=east, xshift=-2.4mm, font=\sffamily\fontsize{6.5}{7.2}\selectfont]
+  at (\xC, {(\yH+\yU)/2}) {verify $\Phi_i$};
+
+% Verified release at u_i: frees worker slot & RAM
+\draw[msgret] ({\xC+\bw}, \yU) -- ({\xW-0.3}, \yU)
+  node[midway, above=0.6pt, lbl, font=\sffamily\fontsize{6.3}{7.0}\selectfont] {release slot \& RAM};
+
+% ============================================================
+% COMPACT 1-ROW STANDARD UML KEY AT BOTTOM
+% ============================================================
+\draw[draw=cesGrid, fill=cesBg, rounded corners=0.7mm, line width=0.20mm] (2.0, 108.0) rectangle (86.5, 113.4);
+
+\draw[act]     (4.0, 109.5) rectangle (7.2, 111.9);
+\node[lbl, anchor=west, font=\sffamily\fontsize{6.3}{6.9}\selectfont] at (8.1, 110.7) {Active};
+
+\draw[actwait] (20.2, 109.5) rectangle (23.4, 111.9);
+\node[lbl, anchor=west, font=\sffamily\fontsize{6.3}{6.9}\selectfont] at (24.3, 110.7) {Waiting};
+
+\draw[msg]     (39.4, 110.7) -- (44.6, 110.7);
+\node[lbl, anchor=west, font=\sffamily\fontsize{6.3}{6.9}\selectfont] at (45.4, 110.7) {Message};
+
+\draw[msgret]  (60.2, 110.7) -- (65.4, 110.7);
+\node[lbl, anchor=west, font=\sffamily\fontsize{6.3}{6.9}\selectfont] at (66.2, 110.7) {Return / release};
+
+\end{tikzpicture}
+\end{document}

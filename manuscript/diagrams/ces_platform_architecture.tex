@@ -1,0 +1,222 @@
+% CES managed Docker workflow — single-column edition (88.5 mm wide for elsarticle 5p).
+% Logo paths: Devicon (MIT) and Simple Icons (CC0); see accompanying README.
+% SQLite: Devicon icons/sqlite/sqlite-original.svg (MIT); gradient flattened to solid fills.
+% CLI means API-submitting CLI; native Java CLI can bypass this workflow.
+\documentclass[10pt]{article}
+\usepackage[paperwidth=88.5mm,paperheight=123mm,margin=0mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,svg.path}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{cesBlue}{HTML}{286AA6}
+\definecolor{cesGreen}{HTML}{327857}
+\definecolor{cesAmber}{HTML}{B06B30}
+\definecolor{cesInk}{HTML}{343A40}
+\definecolor{logoColor0}{HTML}{009688}
+\definecolor{logoColor1}{HTML}{A41E11}
+\definecolor{logoColor2}{HTML}{D82C20}
+\definecolor{logoColor3}{HTML}{ffffff}
+\definecolor{logoColor4}{HTML}{7A0C00}
+\definecolor{logoColor5}{HTML}{AD2115}
+\definecolor{logoColor6}{HTML}{3A4D54}
+\definecolor{logoColor7}{HTML}{00AADA}
+\definecolor{logoColor8}{HTML}{28B8EB}
+\definecolor{logoColor9}{HTML}{028BB8}
+\definecolor{logoColor10}{HTML}{019BC6}
+\definecolor{logoColor11}{HTML}{00ACD3}
+\definecolor{logoColor12}{HTML}{23C2EE}
+\definecolor{logoColor13}{HTML}{D4EEF1}
+\definecolor{logoColor14}{HTML}{BFDBE0}
+\definecolor{logoColor15}{HTML}{0074BD}
+\definecolor{logoColor16}{HTML}{EA2D2E}
+\definecolor{logoColor17}{HTML}{0B7FCC}
+\definecolor{logoColor18}{HTML}{4FA8E0}
+\definecolor{logoColor19}{HTML}{003956}
+
+\tikzset{pics/fastapi/.style={code={\begin{scope}[x=1pt,y=1pt,scale=0.68,yscale=-1,shift={(-12.0,-12.0)}]
+\path[fill=logoColor0] svg {M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896};\end{scope}}}}
+\tikzset{pics/redis/.style={code={\begin{scope}[x=1pt,y=1pt,scale=0.128,yscale=-1,shift={(-64.0,-64.0)}]
+\path[fill=logoColor1] svg {M121.8 93.1c-6.7 3.5-41.4 17.7-48.8 21.6-7.4 3.9-11.5 3.8-17.3 1S13 98.1 6.3 94.9c-3.3-1.6-5-2.9-5-4.2V78s48-10.5 55.8-13.2c7.8-2.8 10.4-2.9 17-.5s46.1 9.5 52.6 11.9v12.5c0 1.3-1.5 2.7-4.9 4.4z};
+\path[fill=logoColor2] svg {M121.8 80.5C115.1 84 80.4 98.2 73 102.1c-7.4 3.9-11.5 3.8-17.3 1-5.8-2.8-42.7-17.7-49.4-20.9C-.3 79-.5 76.8 6 74.3c6.5-2.6 43.2-17 51-19.7 7.8-2.8 10.4-2.9 17-.5s41.1 16.1 47.6 18.5c6.7 2.4 6.9 4.4.2 7.9z};
+\path[fill=logoColor1] svg {M121.8 72.5C115.1 76 80.4 90.2 73 94.1c-7.4 3.8-11.5 3.8-17.3 1C49.9 92.3 13 77.4 6.3 74.2c-3.3-1.6-5-2.9-5-4.2V57.3s48-10.5 55.8-13.2c7.8-2.8 10.4-2.9 17-.5s46.1 9.5 52.6 11.9V68c0 1.3-1.5 2.7-4.9 4.5z};
+\path[fill=logoColor2] svg {M121.8 59.8c-6.7 3.5-41.4 17.7-48.8 21.6-7.4 3.8-11.5 3.8-17.3 1C49.9 79.6 13 64.7 6.3 61.5s-6.8-5.4-.3-7.9c6.5-2.6 43.2-17 51-19.7 7.8-2.8 10.4-2.9 17-.5s41.1 16.1 47.6 18.5c6.7 2.4 6.9 4.4.2 7.9z};
+\path[fill=logoColor1] svg {M121.8 51c-6.7 3.5-41.4 17.7-48.8 21.6-7.4 3.8-11.5 3.8-17.3 1C49.9 70.9 13 56 6.3 52.8c-3.3-1.6-5.1-2.9-5.1-4.2V35.9s48-10.5 55.8-13.2c7.8-2.8 10.4-2.9 17-.5s46.1 9.5 52.6 11.9v12.5c.1 1.3-1.4 2.6-4.8 4.4z};
+\path[fill=logoColor2] svg {M121.8 38.3C115.1 41.8 80.4 56 73 59.9c-7.4 3.8-11.5 3.8-17.3 1S13 43.3 6.3 40.1s-6.8-5.4-.3-7.9c6.5-2.6 43.2-17 51-19.7 7.8-2.8 10.4-2.9 17-.5s41.1 16.1 47.6 18.5c6.7 2.4 6.9 4.4.2 7.8z};
+\path[fill=logoColor3] svg {M80.4 26.1l-10.8 1.2-2.5 5.8-3.9-6.5-12.5-1.1 9.3-3.4-2.8-5.2 8.8 3.4 8.2-2.7L72 23zM66.5 54.5l-20.3-8.4 29.1-4.4z};
+\path[fill=logoColor3] (38.4,35.4) ellipse [x radius=15.5,y radius=6];
+\path[fill=logoColor4] svg {M93.3 27.7l17.2 6.8-17.2 6.8z};
+\path[fill=logoColor5] svg {M74.3 35.3l19-7.6v13.6l-1.9.8z};\end{scope}}}}
+\tikzset{pics/docker/.style={code={\begin{scope}[x=1pt,y=1pt,scale=0.125,yscale=-1,shift={(-64.0,-64.0)}]
+\path[fill=logoColor6,even odd rule] svg {M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z};
+\path[fill=logoColor7] svg {M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z};
+\path[fill=logoColor8] svg {M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z};
+\path[fill=logoColor9] svg {M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z};
+\path[fill=logoColor10] svg {M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z};
+\path[fill=logoColor11,even odd rule] svg {M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor12,even odd rule] svg {M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor11,even odd rule] svg {M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor12,even odd rule] svg {M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor11,even odd rule] svg {M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor12,even odd rule] svg {M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z};
+\path[fill=logoColor11,even odd rule] svg {M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z};
+\path[fill=logoColor13,even odd rule] svg {M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7};
+\path[fill=logoColor6,even odd rule] svg {M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2};
+\path[fill=logoColor14] svg {M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z};
+\path[fill=logoColor13] svg {M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z};\end{scope}}}}
+\tikzset{pics/java/.style={code={\begin{scope}[x=1pt,y=1pt,scale=0.112,yscale=-1,shift={(-64.0,-64.0)}]
+\path[fill=logoColor15] svg {M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.873 3.351-24.439 10.47-55.308-.607-36.115-5.969zm-2.988-13.665s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z};
+\path[fill=logoColor16] svg {M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.792 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z};
+\path[fill=logoColor15] svg {M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.094.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.953-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM49.912 70.294s-22.686 5.389-8.033 7.348c6.188.828 18.518.638 30.011-.326 9.39-.789 18.813-2.474 18.813-2.474s-3.308 1.419-5.704 3.053c-23.042 6.061-67.544 3.238-54.731-2.958 10.832-5.239 19.644-4.643 19.644-4.643zm40.697 22.747c23.421-12.167 12.591-23.86 5.032-22.285-1.848.385-2.677.72-2.677.72s.688-1.079 2-1.543c14.953-5.255 26.451 15.503-4.823 23.725 0-.002.359-.327.468-.617z};
+\path[fill=logoColor16] svg {M76.491 1.587S89.459 14.563 64.188 34.51c-20.266 16.006-4.621 25.13-.007 35.559-11.831-10.673-20.509-20.07-14.688-28.815C58.041 28.42 81.722 22.195 76.491 1.587z};
+\path[fill=logoColor15] svg {M52.214 126.021c22.476 1.437 57-.8 57.817-11.436 0 0-1.571 4.032-18.577 7.231-19.186 3.612-42.854 3.191-56.887.874 0 .001 2.875 2.381 17.647 3.331z};\end{scope}}}}
+\tikzset{pics/sqlite/.style={code={\begin{scope}[x=1pt,y=1pt,scale=0.105,yscale=-1,shift={(-64.0,-64.0)}]
+\path[fill=logoColor17] svg {M 69.5 99.176c -.059 -.73 -.094 -1.2 -.094 -1.2S 67.2 83.087 64.57 78.642c -.414 -.707 .043 -3.594 1.207 -7.88 .68 1.169 3.54 6.192 4.118 7.81 .648 1.824 .78 2.347 .78 2.347s -1.57 -8.082 -4.144 -12.797a 162.286 162.286 0 0 1 2.004 -6.265c .973 1.71 3.313 5.859 3.828 7.3 .102 .293 .192 .543 .27 .774 .023 -.137 .05 -.274 .074 -.414 -.59 -2.504 -1.75 -6.86 -3.336 -10.082 3.52 -18.328 15.531 -42.824 27.84 -53.754H 16.9c -5.387 0 -9.789 4.406 -9.789 9.789v 88.57c 0 5.383 4.406 9.789 9.79 9.789h 52.897a 118.657 118.657 0 0 1 -.297 -14.652};
+\path[fill=logoColor18] svg {M 65.777 70.762c .68 1.168 3.54 6.188 4.117 7.809 .649 1.824 .781 2.347 .781 2.347s -1.57 -8.082 -4.144 -12.797a 164.535 164.535 0 0 1 2.004 -6.27c .887 1.567 2.922 5.169 3.652 6.872l .082 -.961c -.648 -2.496 -1.633 -5.766 -2.898 -8.328 3.242 -16.871 13.68 -38.97 24.926 -50.898H 16.899a 6.94 6.94 0 0 0 -6.934 6.933v 82.11c 17.527 -6.731 38.664 -12.88 56.855 -12.614 -.672 -2.605 -1.441 -4.96 -2.25 -6.324 -.414 -.707 .043 -3.597 1.207 -7.879};
+\path[fill=logoColor19] svg {M 115.95 2.781c -5.5 -4.906 -12.164 -2.933 -18.734 2.899a 44.347 44.347 0 0 0 -2.914 2.859c -11.25 11.926 -21.684 34.023 -24.926 50.895 1.262 2.563 2.25 5.832 2.894 8.328 .168 .64 .32 1.242 .442 1.754 .285 1.207 .437 1.996 .437 1.996s -.101 -.383 -.515 -1.582c -.078 -.23 -.168 -.484 -.27 -.773 -.043 -.125 -.105 -.274 -.172 -.434 -.734 -1.703 -2.765 -5.305 -3.656 -6.867 -.762 2.25 -1.437 4.36 -2.004 6.265 2.578 4.715 4.149 12.797 4.149 12.797s -.137 -.523 -.782 -2.347c -.578 -1.621 -3.441 -6.64 -4.117 -7.809 -1.164 4.281 -1.625 7.172 -1.207 7.88 .809 1.362 1.574 3.722 2.25 6.323 1.524 5.867 2.586 13.012 2.586 13.012s .031 .469 .094 1.2a 118.653 118.653 0 0 0 .297 14.651c .504 6.11 1.453 11.363 2.664 14.172l .828 -.449c -1.781 -5.535 -2.504 -12.793 -2.188 -21.156 .48 -12.793 3.422 -28.215 8.856 -44.289 9.191 -24.27 21.938 -43.738 33.602 -53.035 -10.633 9.602 -25.023 40.684 -29.332 52.195 -4.82 12.891 -8.238 24.984 -10.301 36.574 3.55 -10.863 15.047 -15.53 15.047 -15.53s 5.637 -6.958 12.227 -16.888c -3.95 .903 -10.43 2.442 -12.598 3.352 -3.2 1.344 -4.067 1.8 -4.067 1.8s 10.371 -6.312 19.27 -9.171c 12.234 -19.27 25.562 -46.648 12.141 -58.621};\end{scope}}}}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,
+ font=\sffamily\fontsize{7.2}{8.4}\selectfont,
+ box/.style={draw=cesBlue!75,fill=cesBlue!3,line width=.75pt,
+  rounded corners=2.6pt,minimum width=3.55cm,minimum height=1.50cm},
+ title/.style={font=\sffamily\bfseries\fontsize{8.0}{9.4}\selectfont,text=cesInk},
+ small/.style={font=\sffamily\fontsize{6.6}{7.8}\selectfont,align=center,text=cesInk},
+ flow/.style={draw=cesInk,line width=.75pt,-{Latex[length=1.65mm,width=1.18mm]},rounded corners=2pt},
+ pics/gui/.style={code={
+  \draw[cesBlue,fill=cesBlue!12,line width=.65pt] (-.18,-.09) rectangle (.18,.14);
+  \draw[cesBlue,line width=.65pt] (0,-.09)--(0,-.18) (-.09,-.18)--(.09,-.18);
+ }},
+ pics/api/.style={code={
+  \draw[cesBlue,line width=.78pt] (-.07,.14)--(-.18,0)--(-.07,-.14)
+   (.07,.14)--(.18,0)--(.07,-.14) (.04,.16)--(-.04,-.16);
+ }},
+ pics/cli/.style={code={
+  \draw[cesBlue,fill=cesBlue!12,line width=.65pt] (-.19,-.13) rectangle (.19,.13);
+  \draw[cesBlue,line width=.65pt] (-.12,.05)--(-.06,0)--(-.12,-.05) (-.01,-.05)--(.10,-.05);
+ }},
+ pics/worker/.style={code={
+  \draw[cesBlue,fill=cesBlue!12,line width=.65pt,line join=round] (-14:.15)
+   \foreach \aa in {0,45,...,315}{ -- (\aa-14:.15) -- (\aa-9:.22) -- (\aa+9:.22) -- (\aa+14:.15)
+   arc[start angle=\aa+14,end angle=\aa+31,radius=.15]} -- cycle;
+  \draw[cesBlue,fill=white,line width=.65pt] (0,0) circle (.06);
+ }},
+ pics/files/.style={code={
+  \draw[cesAmber,fill=cesAmber!6,line width=.65pt] (-.12,-.13) rectangle (.19,.22);
+  \draw[cesAmber,fill=cesAmber!15,line width=.65pt] (-.19,-.21) rectangle (.12,.14);
+  \foreach \yy in {-.11,-.01,.08}{\draw[cesAmber,line width=.55pt] (-.13,\yy)--(.06,\yy);}
+ }}]
+
+\path[use as bounding box] (0,0) rectangle (8.85,12.30);
+
+% ============================================================
+% ROW 1: Clients -> FastAPI (+ dashed WebSocket return above)
+% ============================================================
+\node[box] (front) at (1.98,10.75) {};
+\pic at (1.33,11.18) {gui};
+\pic at (1.98,11.18) {api};
+\pic at (2.63,11.18) {cli};
+\node[title] at (1.98,10.72) {Clients};
+\node[small,text width=3.20cm,inner sep=0pt] at (1.98,10.33) {GUI / API / CLI};
+
+\node[box] (backend) at (6.87,10.75) {};
+\pic at (6.87,11.18) {fastapi};
+\node[title] at (6.87,10.72) {FastAPI};
+\node[small,text width=3.20cm,inner sep=0pt] at (6.87,10.33) {Validate / submit};
+
+% Forward submit arrow
+\draw[flow] (front.east) -- (backend.west);
+
+% Dashed WebSocket return path above Row 1
+\draw[flow,dashed,draw=cesBlue!85]
+ (backend.north) -- (6.87,11.98) -- (1.98,11.98) -- (front.north);
+\node[small,fill=white,text=cesBlue,inner sep=1.5pt] at (4.42,11.98) {WebSocket updates};
+
+% ============================================================
+% ROW 2-3 RIGHT: Redis / RQ -> Worker (+ dashed telemetry up)
+% ============================================================
+\node[box] (queue) at (6.87,8.25) {};
+\pic at (6.87,8.68) {redis};
+\node[title] at (6.87,8.22) {Redis / RQ};
+\node[small,text width=3.25cm,inner sep=0pt] at (6.87,7.82) {Job queue / live telemetry};
+
+% FastAPI <-> Redis/RQ (submit down on left, Redis Stream up on right)
+\draw[flow] (6.10,10.00) -- (6.10,9.00);
+\draw[flow,dashed,draw=cesBlue!85] (7.55,9.00) -- (7.55,10.00);
+\node[small,fill=white,text=cesBlue,inner sep=1pt] at (7.55,9.50) {Redis Stream};
+
+\node[box,minimum height=1.55cm] (worker) at (6.87,5.68) {};
+\pic at (6.87,6.14) {worker};
+\node[title] at (6.87,5.71) {Worker};
+\node[small,text width=3.25cm,inner sep=0pt] at (6.87,5.24) {Resolve / verify config\\Launch / monitor};
+
+% Redis/RQ <-> Worker (job down on left, Logs/metrics up on right)
+\draw[flow] (6.10,7.50) -- (6.10,6.455);
+\draw[flow,dashed,draw=cesBlue!85] (7.55,6.455) -- (7.55,7.50);
+\node[small,fill=white,text=cesBlue,inner sep=1pt] at (7.55,6.98) {Logs / metrics};
+
+% ============================================================
+% MIDDLE LEFT: SQLite (Register from FastAPI, Update from Worker)
+% ============================================================
+\node[box,draw=cesInk!65,fill=cesInk!2,minimum height=1.60cm] (db) at (1.98,7.25) {};
+\pic at (1.16,7.62) {sqlite};
+\node[title] at (2.22,7.62) {SQLite};
+\node[small,text width=3.20cm,inner sep=0pt] at (1.98,6.88) {Configuration / status\\Experiment metadata};
+
+% FastAPI -> SQLite ("Register experiment", zero crossings)
+\draw[flow,draw=cesInk!70] (5.38,10.00) -- (5.38,9.45) -- (1.98,9.45) -- (db.north);
+\node[small,fill=white,text=cesInk,inner sep=1.2pt] at (3.62,9.45) {Register experiment};
+
+% Worker -> SQLite ("Update status", zero crossings)
+\draw[flow,draw=cesInk!70] (worker.west) -- (1.98,5.68) -- (db.south);
+\node[small,fill=white,text=cesInk,inner sep=1.2pt] at (3.55,5.68) {Update status};
+
+% ============================================================
+% ROW 4: Docker Container (Full single-column width)
+% ============================================================
+\node[box,draw=cesGreen!75,fill=cesGreen!3,
+ minimum width=8.45cm,minimum height=2.75cm] (container) at (4.425,2.92) {};
+\pic at (0.68,3.96) {docker};
+\node[title,text=cesGreen,anchor=west] at (1.14,3.96) {Docker container};
+\node[small,anchor=east,text=cesGreen] at (8.46,3.96) {CPU / memory limits};
+
+% Worker -> Docker container ("Start container")
+\draw[flow] (worker.south) -- (6.87,4.295);
+\node[small,anchor=east,fill=white,inner sep=1pt] at (6.72,4.58) {Start container};
+
+% Inside Docker: Python entrypoint -> CES Simulator
+\node[box,draw=cesGreen!65,fill=white,
+ minimum width=2.45cm,minimum height=1.28cm] (entry) at (1.64,2.68) {};
+\node[title,font=\sffamily\bfseries\fontsize{7.2}{8.2}\selectfont,align=center] at (1.64,2.94) {Python\\[-0.5pt]entrypoint};
+\node[small,font=\sffamily\fontsize{6.2}{7.3}\selectfont,text width=2.20cm,inner sep=0pt] at (1.64,2.34)
+ {Load config\\Launch JVM};
+
+\node[box,draw=cesGreen!65,fill=white,
+ minimum width=5.00cm,minimum height=1.96cm] (sim) at (5.94,2.68) {};
+\pic at (4.42,3.34) {java};
+\node[title,anchor=west] at (4.86,3.34) {CES Simulator};
+\node[small,font=\sffamily\fontsize{6.3}{7.4}\selectfont,text width=4.65cm,inner sep=0pt] at (5.94,2.88)
+ {Entities / topology / workload};
+\draw[cesGreen!28] (3.72,2.67) -- (8.16,2.67);
+\node[small,font=\sffamily\fontsize{6.3}{7.4}\selectfont,text width=4.65cm,inner sep=0pt] at (5.94,2.18)
+ {Task placement / communication\\
+  Execution / accounting\\
+  Service-level outcomes};
+
+\draw[flow] (entry.east) -- (sim.west);
+
+% ============================================================
+% ROW 5: Artifacts (Full single-column strip at bottom)
+% ============================================================
+\node[box,draw=cesAmber!75,fill=cesAmber!3,
+ minimum width=8.45cm,minimum height=0.88cm] (artifacts) at (4.425,0.58) {};
+\pic at (0.76,0.58) {files};
+\node[title,anchor=west] at (1.18,0.58) {Artifacts};
+\node[small,anchor=east] at (8.42,0.58) {Results / logs / config / checksums};
+
+% CES Simulator -> Artifacts ("Write to mounted storage")
+\draw[flow,draw=cesAmber] (sim.south) -- (5.94,1.02);
+\node[small,anchor=east,text=cesAmber,fill=white,inner sep=1pt] at (5.78,1.26) {Write to mounted storage};
+
+\end{tikzpicture}
+\end{document}

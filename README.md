@@ -1,35 +1,74 @@
-# CES paper artifacts
+# CES manuscript artifacts
 
-This repository reproduces the CES paper prepared for *Future Generation Computer Systems*. The selected package is **0.3.0**. This repository, the software repository and the package remain private.
+This is the private reproduction package for *CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum*. Use **submission-0.4.0** for the November 2026 manuscript. The tagged checkout contains the compact evidence and figure generators. Two optional downloads provide the frozen simulation engine and the larger network measurement archive. [Versioned release](https://github.com/Future-Computing-Group/ces-fgcs-artifacts/releases/tag/submission-0.4.0)
 
-## Get the package
+## Reproduce the submitted results
 
-The verified package is attached to the private [submission-0.3.0 release](https://github.com/Future-Computing-Group/ces-fgcs-artifacts/releases/tag/submission-0.3.0). It is split into five files because the ZIP is 4.6 GB. Repository access and an authenticated GitHub CLI are required. Follow the [download and verification commands](docs/CLEAN_SUBMISSION.md). Package hashes are recorded in [submission-release.json](submission-release.json).
-
-## Reproduce results and figures
-
-Use Python 3.14 on macOS ARM64 or Python 3.12 on Linux amd64. Keep the extracted package, environment and outputs outside this checkout:
+With repository access, GitHub CLI and Python 3.11 or later, run the following in a fresh directory. The numerical analysis uses the Python standard library. It verifies the evidence hashes and writes six CSV files to a new directory.
 
 ```sh
-python3 -m venv ../ces-analysis-env
-../ces-analysis-env/bin/python -m pip install --require-hashes --only-binary=:all: -r ../ces-fgcs-submission-0.3.0/bundle/requirements-analysis.txt
-../ces-analysis-env/bin/python -B reproduce.py all --package-dir ../ces-fgcs-submission-0.3.0 --work-dir ../ces-results
+gh repo clone Future-Computing-Group/ces-fgcs-artifacts -- --branch submission-0.4.0
+cd ces-fgcs-artifacts
+python3 -B manuscript/reproduce.py --out ../ces-tables
 ```
 
-This verifies the retained evidence and regenerates eleven numerical analyses and ten scientific PDFs. Allow at least 10 GiB of additional space for extraction and outputs. The [command reference](docs/COMMANDS.md) covers individual analyses, manuscript compilation, simulation replays and source builds. The package README gives the full environment and cluster instructions.
+To also regenerate the five experimental figures, use Python 3.14 on macOS ARM64 or Python 3.12 on Linux amd64 with the pinned plotting dependencies. Fonts can affect the appearance on another system. The seven PDFs supplied with the manuscript are preserved for comparison.
 
-## What has been verified
+```sh
+python3 -m venv ../ces-figure-env
+../ces-figure-env/bin/python -m pip install --require-hashes --only-binary=:all: -r manuscript/requirements-figures.txt
+../ces-figure-env/bin/python -B manuscript/reproduce.py --figures --out ../ces-figures
+```
 
-All 9,120 RQ1 task ledgers matched. RQ2 passed six cases on each of native, Docker, Kubernetes and Slurm, with 96 exact scientific CSV matches. RQ3 passed all 60 native cases and 75 comparison cells; exact ledger checks passed for the native cases and the 25 CES comparison cells. All five historical source components built. Receipts and limits are recorded in [the verification report](validation/minimal-submission-2026-10-14.json).
+## Find a result
 
-**Exact RQ3 replay requires Linux amd64 and Temurin 17.0.15+6.** A macOS/Corretto probe matched task counts but differed in ledger bytes. New simulation runs validate scientific outputs; original timing/RSS measurements remain the paper evidence. Physical measurements were reanalysed, not reacquired.
+| Submitted item | Evidence and command | Output or check |
+| --- | --- | --- |
+| Figures 1–2 and Tables I–V | The two diagrams have editable TeX sources. The notation, systems, workload specifications and measurement designs describe the experiments. The four registered server protocols and network archive give the experimental settings. | [Diagram sources](manuscript/diagrams), [submitted PDFs](manuscript/submitted-figures), [server protocols](manuscript/evidence/server) |
+| Table VI, image repeatability | The analysis pairs the original 2,304 ordinary physical traces across eight allocations by schedule and seed and computes the within- and between-allocation standard deviations. | `repeatability.csv`, 24 estimates in microseconds |
+| Figure 3 and Table X, server timing | The analysis checks all 360 CES traces against the fixed tolerance and reconstructs the table from worker-group counts and errors. Sojourn ends at application finish. The retrieval column uses the independent replication. The first retrieval cohort and the replication decision are retained alongside it. | `server.csv`, `rq1_server_timing_scatter.pdf`. The p90 sojourn counts are 89, 88, 90 and 82 out of 90 for image, scalar, compression and replicated retrieval. |
+| Figures 4–5 and Table XI, network timing | For each sharing rule and worker count, the analysis scores the paired physical and simulated trace percentiles. The spread statistic is the median of five trace medians, each based on six four-request bursts. | `network.csv`, `spread.csv`, `rq1_network_retrieval_percentiles.pdf`, `rq1_network_retrieval_spread.pdf`. Weighted sharing passes all 300 registered retrieval comparisons. |
+| Tables VII–IX and XII, cross-environment reproducibility | The RC25 protocol specifies the three configurations. For each configuration, the analysis compares the hashes in all eight run receipts with four archived reference CSVs. The October package provides the original launchers and environments. | `rq2.csv`. The three configurations have 5,817, 5,817 and 18,282 tasks per run, with eight matching runs each. |
+| Figures 6–7 and Table XIII, scalability | The analysis uses the Java 17 per-run measurements for CES, PureEdgeSim and EISim, and the 25 eligible Java 21 CES–EdgeCloudSim pairs. It excludes the separate pilot, checks the task counts and computes each baseline’s median wall time divided by the CES median in the same study. | `rq3.csv`, `rq3_ces_vs_pureedgesim.pdf`, `rq3_ces_vs_edgecloudsim.pdf`. At 30,000 devices the ratios are 19.93 and 371.99, respectively. |
 
-## Contents and licenses
+## Rerun simulations
 
-The package contains measurements, accepted raw results, frozen research code, matching source, analysis scripts and figure generators. It downloads five hash-locked Java runtime libraries and eleven Python dependencies; source builds use fourteen Java APIs. Unused native libraries, FFmpeg, MKL, container binaries and offline wheels are excluded. Full historical bundles remain preserved privately.
+The maintained platform is pinned at `46719f40be2adf0daa2724fc685b4203cc648c86`. The study used several earlier implementations. RQ2 used RC25, the two scalability studies used different Java versions, and the network study has its own frozen runtime. [Maintained source](https://github.com/Future-Computing-Group/ces-platform/tree/46719f40be2adf0daa2724fc685b4203cc648c86) · [Study inputs and provenance](manuscript/PROVENANCE.md)
 
-Research code and tools retain GPL terms and upstream attribution. Author-created measurements and figures use CC BY 4.0. Fonts, manuscript styles and external dependencies retain their own notices; see [NOTICE.md](NOTICE.md).
+For a small simulation replay, download the **881 KiB manuscript engine** from the private release. The first Maven build downloads the pinned engine dependencies. Use JDK 21, Maven 3.8 or later and Python 3.11 or later. Run from the artifact checkout.
 
-The maintained software is in [ces-platform](https://github.com/Future-Computing-Group/ces-platform/tree/d88e52023f0fd1af7db80c2e9393774af05f008d). Use the frozen artifact implementations for paper replay. Feature and model development is frozen for submission preparation.
+```sh
+set -e
+gh release download submission-0.4.0 -R Future-Computing-Group/ces-fgcs-artifacts -p 'ces-engine-2026.11.30.tar.gz' -D ..
+(cd .. && shasum -a 256 -c ces-fgcs-artifacts/manuscript/engine.sha256)
+tar -xzf ../ces-engine-2026.11.30.tar.gz -C ..
+cd ../ces-engine-2026.11.30
+mvn -B -f ces/pom.xml -Pnative test dependency:copy-dependencies@copy-dependencies
+python3 benchmarks/manuscript/replay_retrieval.py --workers 4 --first
+```
 
-For tooling tests, install `requirements-test.txt` and run `python3 -B -m pytest -q`. Legacy commands without `--package-dir` select the original private 0.1.3 archive. Public access, DOI assignment and submission remain pending.
+The example checks one 24-request trace. In the same engine directory, run `python3 benchmarks/manuscript/replay_retrieval.py` for all 75 weighted traces and `python3 benchmarks/manuscript/replay_retrieval.py --sharing equal` for the equal-sharing comparison. The weighted replay checks three ledger hashes per trace. The engine archive also includes the local paired CES–EdgeCloudSim benchmark instructions in `benchmarks/manuscript/scalability/README.md`.
+
+For offline rescoring from **physical network observations and simulation ledgers**, use the 935 MiB archive. From the artifact checkout, run the following in a location with room for extraction. Verification uses the Python standard library. Replay uses Java. The verification command covers nine measured cohorts and 900 comparisons. The paper’s object-retrieval result uses three of those cohorts.
+
+```sh
+set -e
+gh release download submission-0.4.0 -R Future-Computing-Group/ces-fgcs-artifacts -p 'ces-network-validation-2026.11.28.tar.gz' -D ..
+(cd .. && shasum -a 256 -c ces-fgcs-artifacts/manuscript/network.sha256)
+tar -xzf ../ces-network-validation-2026.11.28.tar.gz -C ..
+cd ../ces-network-validation-2026.11.28
+python3 -B release.py verify
+python3 -B release.py replay --cohort retrieval-4 --out ../retrieval-4-replay
+```
+
+For the original **RC25 environment launchers and Java 17 scalability replays**, download and verify the five-part October release. After extraction, the following commands run from the artifact checkout. Exact historical Java 17 scalability ledger checks require Linux amd64 with Temurin 17.0.15+6. [October download instructions](docs/CLEAN_SUBMISSION.md) · [Replay and staging commands](docs/COMMANDS.md)
+
+```sh
+python3 -B reproduce.py replay-rq2 --package-dir ../ces-fgcs-submission-0.3.0 --work-dir ../ces-rc25-replay --target native --java java
+```
+
+## Reproduction limits and licenses
+
+The quick analysis reconstructs the submitted results from retained measurements and receipts. Fresh hardware measurements require equivalent Roihu or cPouta resources and a new calibration. The server package includes per-trace CES scores, original source, registered protocols and baseline summaries. The full raw per-task server campaign archives and the Java 21 cluster’s original paired task ledgers are outside this compact distribution. The Java 21 receipts record their audits. Wall times and throughput in the paper come from the original allocations.
+
+Research code, data and figures retain the licenses and attributions in the project notices and the individual archives. Run `python3 -m pip install -r requirements-test.txt` and `python3 -B -m pytest -q` for the artifact tooling tests. [License](LICENSE) · [Notices](NOTICE.md)

@@ -1,0 +1,75 @@
+{
+  "reviewedAt": "2026-11-04T20:09:25.367892+02:00",
+  "status": "COMPLETE_PHYSICAL_REPEATABILITY_NO_MODEL_SCORE",
+  "rawHashesVerified": 2424,
+  "uniqueAllocations": 8,
+  "ordinaryTraces": 2304,
+  "controlTraces": 48,
+  "capacityTraces": 72,
+  "studyResultSha256": "461956fc022ece6a9e9921ac77cf206f0edfb028e4e56382aebfb79021964cf3",
+  "pairedControlMinusOrdinaryMeanSeconds": {
+    "w1/rho0.3": {
+      "queue_mean": 6.27841253299266e-05,
+      "queue_q90": 0.00017818380729295313,
+      "execution_mean": 3.4210984595119966e-05,
+      "execution_q90": 1.4795281458646059e-05,
+      "sojourn_mean": 9.699510992504653e-05,
+      "sojourn_q90": 0.0002659416932146996,
+      "post_mean": 1.4718120801262538e-05,
+      "occupancy_mean": 4.892910539638256e-05
+    },
+    "w1/rho1.1": {
+      "queue_mean": 0.0016584238910581912,
+      "queue_q90": 0.0023586186580359936,
+      "execution_mean": 4.095028969459231e-05,
+      "execution_q90": 6.64756225887686e-05,
+      "sojourn_mean": 0.001699374180752784,
+      "sojourn_q90": 0.002348685171455145,
+      "post_mean": 8.732726564630871e-06,
+      "occupancy_mean": 4.968301625922326e-05
+    },
+    "w2/rho0.3": {
+      "queue_mean": 6.8878021556884004e-06,
+      "queue_q90": -3.3175223506987095e-05,
+      "execution_mean": -2.9950296739116294e-05,
+      "execution_q90": -4.657538374885917e-05,
+      "sojourn_mean": -2.3062494583427887e-05,
+      "sojourn_q90": -6.250175647437572e-05,
+      "post_mean": 4.128790460526934e-06,
+      "occupancy_mean": -2.58215062785894e-05
+    },
+    "w2/rho1.1": {
+      "queue_mean": 8.650505682453505e-05,
+      "queue_q90": 0.0002910234616138041,
+      "execution_mean": 4.381084581837056e-06,
+      "execution_q90": -2.922897692769766e-05,
+      "sojourn_mean": 9.088614140637195e-05,
+      "sojourn_q90": 0.0003089456004090607,
+      "post_mean": 5.21066598594189e-06,
+      "occupancy_mean": 9.591750567778973e-06
+    },
+    "w4/rho0.3": {
+      "queue_mean": 1.7005946137942367e-05,
+      "queue_q90": 2.8624635888263583e-05,
+      "execution_mean": 7.806298090144994e-05,
+      "execution_q90": 9.966164361685514e-05,
+      "sojourn_mean": 9.506892703939229e-05,
+      "sojourn_q90": 9.279188816435635e-05,
+      "post_mean": 6.234625470824583e-06,
+      "occupancy_mean": 8.429760637227444e-05
+    },
+    "w4/rho1.1": {
+      "queue_mean": -0.00017277687555179,
+      "queue_q90": -0.00016463268548250198,
+      "execution_mean": -1.6692646313458653e-05,
+      "execution_q90": -5.8858771808445454e-05,
+      "sojourn_mean": -0.00018946952186524866,
+      "sojourn_q90": -0.0001525190018583089,
+      "post_mean": -4.4691504444927205e-06,
+      "occupancy_mean": -2.1161796757951238e-05
+    }
+  },
+  "primaryAcceptanceChanged": false,
+  "noiseFloorEstimated": false,
+  "limits": "Source loads only; between-allocation estimate has four independent paired blocks; no repeated 0.8 observations; no new model fit or accuracy pass"
+}

@@ -1,0 +1,264 @@
+{
+  "reviewedAt": "2026-11-05T18:08:28.569348+02:00",
+  "jobId": "2884071",
+  "node": "rc4142",
+  "workload": "compression",
+  "verifiedPhysicalRawHashes": 432,
+  "verifiedPredictionArchives": 98,
+  "verifiedCESDraws": 2880,
+  "verifiedNativeDraws": 25920,
+  "results": {
+    "CES": {
+      "endpointPassingCounts": {
+        "queue_mean": 86,
+        "queue_q90": 83,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 90,
+        "sojourn_q90": 90
+      },
+      "workerGroupPassingCounts": {
+        "1": 175,
+        "2": 179,
+        "4": 175
+      },
+      "passed": true,
+      "maeMicroseconds": {
+        "queue_mean": 316.9338878829514,
+        "queue_q90": 581.8061979724009,
+        "execution_mean": 46.318468518601364,
+        "execution_q90": 71.74150239685862,
+        "sojourn_mean": 357.1869437213624,
+        "sojourn_q90": 625.2504660583634
+      }
+    },
+    "eisim/occupancy": {
+      "endpointPassingCounts": {
+        "queue_mean": 83,
+        "queue_q90": 81,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 88,
+        "sojourn_q90": 87
+      },
+      "workerGroupPassingCounts": {
+        "1": 166,
+        "2": 180,
+        "4": 173
+      },
+      "passed": true,
+      "maeMicroseconds": {
+        "queue_mean": 341.9877536927944,
+        "queue_q90": 646.457810782724,
+        "execution_mean": 44.124010699710595,
+        "execution_q90": 73.40677240992792,
+        "sojourn_mean": 378.0989030330806,
+        "sojourn_q90": 687.6929627550352
+      }
+    },
+    "eisim/empirical": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 1
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 79
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2094.3575296373137,
+        "queue_q90": 4113.083771436423,
+        "execution_mean": 44.124010699710595,
+        "execution_q90": 73.40677240992792,
+        "sojourn_mean": 2068.6985121509574,
+        "sojourn_q90": 4077.647384272293
+      }
+    },
+    "eisim/mean": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 0
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 78
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2097.0809784012936,
+        "queue_q90": 4118.800132479262,
+        "execution_mean": 43.75058480512504,
+        "execution_q90": 45.49892494066903,
+        "sojourn_mean": 2071.13446745983,
+        "sojourn_q90": 4091.859007626257
+      }
+    },
+    "pureedgesim/occupancy": {
+      "endpointPassingCounts": {
+        "queue_mean": 83,
+        "queue_q90": 81,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 88,
+        "sojourn_q90": 87
+      },
+      "workerGroupPassingCounts": {
+        "1": 166,
+        "2": 180,
+        "4": 173
+      },
+      "passed": true,
+      "maeMicroseconds": {
+        "queue_mean": 341.9877536927944,
+        "queue_q90": 646.457810782724,
+        "execution_mean": 44.124010699710595,
+        "execution_q90": 73.40677240992792,
+        "sojourn_mean": 378.0989030330806,
+        "sojourn_q90": 687.6929627550352
+      }
+    },
+    "pureedgesim/empirical": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 1
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 79
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2094.3575296373137,
+        "queue_q90": 4113.083771436423,
+        "execution_mean": 44.124010699710595,
+        "execution_q90": 73.40677240992792,
+        "sojourn_mean": 2068.6985121509574,
+        "sojourn_q90": 4077.647384272293
+      }
+    },
+    "pureedgesim/mean": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 0
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 78
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2097.0809784012936,
+        "queue_q90": 4118.800132479262,
+        "execution_mean": 43.75058480512504,
+        "execution_q90": 45.49892494066903,
+        "sojourn_mean": 2071.13446745983,
+        "sojourn_q90": 4091.859007626257
+      }
+    },
+    "edgecloudsim/occupancy": {
+      "endpointPassingCounts": {
+        "queue_mean": 83,
+        "queue_q90": 81,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 88,
+        "sojourn_q90": 87
+      },
+      "workerGroupPassingCounts": {
+        "1": 166,
+        "2": 180,
+        "4": 173
+      },
+      "passed": true,
+      "maeMicroseconds": {
+        "queue_mean": 341.9877516589215,
+        "queue_q90": 646.4578076219337,
+        "execution_mean": 44.12401069971062,
+        "execution_q90": 73.40677240992791,
+        "sojourn_mean": 378.0989008566887,
+        "sojourn_q90": 687.6929592312171
+      }
+    },
+    "edgecloudsim/empirical": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 1
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 79
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2094.3575305318104,
+        "queue_q90": 4113.083773600145,
+        "execution_mean": 44.12401032954592,
+        "execution_q90": 73.40677186917208,
+        "sojourn_mean": 2068.698513747595,
+        "sojourn_q90": 4077.6473872975034
+      }
+    },
+    "edgecloudsim/mean": {
+      "endpointPassingCounts": {
+        "queue_mean": 0,
+        "queue_q90": 0,
+        "execution_mean": 90,
+        "execution_q90": 90,
+        "sojourn_mean": 23,
+        "sojourn_q90": 0
+      },
+      "workerGroupPassingCounts": {
+        "1": 60,
+        "2": 65,
+        "4": 78
+      },
+      "passed": false,
+      "maeMicroseconds": {
+        "queue_mean": 2097.080979280419,
+        "queue_q90": 4118.800134555788,
+        "execution_mean": 43.75058441548217,
+        "execution_q90": 45.498925027384665,
+        "sojourn_mean": 2071.134469056411,
+        "sojourn_q90": 4091.8590105351877
+      }
+    }
+  },
+  "acceptance": {
+    "absoluteFloorSeconds": 0.0002,
+    "endpointMinimumPasses": 77,
+    "relativeFraction": 0.2,
+    "type": "fixed-relative-error",
+    "workerGroupMinimumPasses": 144
+  },
+  "limitations": "Verified physical raw hashes, capacity/calibration regeneration, fit/review/holdout order, draw seeds and scores from saved per-draw summaries. No regeneration of individual simulation ledgers or repeated physical 0.8 noise estimates.",
+  "resultSha256": {
+    "ces": "74150fefa3f3f3b1519ae3748228b74b3c01422a89961eb7d6313cf0d529967e",
+    "native": "20de28226697eb69720265b129f3bd26359593863f1ea4c09c5c8eb521efbcba"
+  }
+}

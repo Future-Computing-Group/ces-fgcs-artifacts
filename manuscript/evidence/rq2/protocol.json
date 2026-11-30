@@ -1,0 +1,49 @@
+{
+  "analyzerSha256": "a8f63eb92552abc2f5d7a82314019c71910370c6f0a90d1e261f5b180db9e238",
+  "cases": [
+    {
+      "config": "constant-baseline.json.gz",
+      "configSha256": "ab6f7fbf35af8729d9819e5fdb6f9c62d974cbd17e8e603637f6b002e3b38e4b",
+      "dimension": "constant-median network, baseline load",
+      "id": "constant-baseline",
+      "taskCount": 5817,
+      "traceSha256": "45c559f5d65442daca6c9fdc52c07c9d744d4307e92d43e22c58f950e059a806"
+    },
+    {
+      "config": "temporal-baseline.json.gz",
+      "configSha256": "ab8d2510c2ea803b362bdd47b0441246e09bff86a9fb8241bb9e26b3e6407eda",
+      "dimension": "empirical temporal network, baseline load",
+      "id": "temporal-baseline",
+      "taskCount": 5817,
+      "traceSha256": "45c559f5d65442daca6c9fdc52c07c9d744d4307e92d43e22c58f950e059a806"
+    },
+    {
+      "config": "temporal-high-load.json.gz",
+      "configSha256": "2a3ef42ffcef32fcbaf4b5a798c3cf0816738064c5c5c80ccacfa3ed048d6a7f",
+      "dimension": "empirical temporal network, high task load",
+      "id": "temporal-high-load",
+      "taskCount": 18282,
+      "traceSha256": "1370522d88922ddbddc867b87676120b7a1c47edcac5b69426dc1a1c42f08fe7"
+    }
+  ],
+  "comparison": "Exact bytes within each case for aggregate, task, provider, and queue CSV outputs; zero numerical tolerance.",
+  "expectedRuns": 24,
+  "frozenAtUtc": "2026-09-19T16:25:08.160207+00:00",
+  "release": "ces-v1.0.0-platform-paper-rc25",
+  "repetitions": 2,
+  "runnerSha256": "c190bf32604b1aa933694c7b9c60914f78cc5597e51a855027b0e1ee49bb4a62",
+  "runtimeOciDigest": "sha256:fcc694c265c9f24cf705ddd2f75dc7ffc289362ae70a636cb7cab1bc09c5d4e1",
+  "runtimeReference": "ghcr.io/future-computing-group/ces-sim@sha256:fcc694c265c9f24cf705ddd2f75dc7ffc289362ae70a636cb7cab1bc09c5d4e1",
+  "schema": "ces-rq2-configuration-breadth-rc25/v1",
+  "scope": "RC25 configuration breadth across native, Docker, Kubernetes, and Slurm/Apptainer targets.",
+  "selectionRule": "Cases were selected before breadth execution to vary network dynamics and task load while retaining deterministic non-learning execution.",
+  "sourceCommit": "14c273e031477e30f086e1a732c6a1ddfe8972fe",
+  "status": "frozen-before-cross-target-execution",
+  "targets": [
+    "native",
+    "docker",
+    "kubernetes",
+    "slurm"
+  ],
+  "timeoutSeconds": 900
+}

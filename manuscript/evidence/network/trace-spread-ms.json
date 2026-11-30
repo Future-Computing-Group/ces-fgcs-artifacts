@@ -1,0 +1,107 @@
+[
+  {
+    "workers": 1,
+    "trace": "w1-object-retrieval-1048576-n4-g0-r0",
+    "physical": 159.59932602700013,
+    "equal": 39.92499999999999,
+    "weighted": 177.0
+  },
+  {
+    "workers": 1,
+    "trace": "w1-object-retrieval-1048576-n4-g0-r3",
+    "physical": 163.54511509350021,
+    "equal": 41.49999999999998,
+    "weighted": 137.49999999950018
+  },
+  {
+    "workers": 1,
+    "trace": "w1-object-retrieval-1048576-n4-g0-r1",
+    "physical": 165.6010015285002,
+    "equal": 41.800000000000054,
+    "weighted": 165.37500000000006
+  },
+  {
+    "workers": 1,
+    "trace": "w1-object-retrieval-1048576-n4-g0-r2",
+    "physical": 160.82704946149983,
+    "equal": 40.47500000000004,
+    "weighted": 177.05000000050006
+  },
+  {
+    "workers": 1,
+    "trace": "w1-object-retrieval-1048576-n4-g0-r4",
+    "physical": 191.17915199649994,
+    "equal": 39.750000000000085,
+    "weighted": 153.80000000000015
+  },
+  {
+    "workers": 2,
+    "trace": "variable-w2-object-retrieval-1048576-n4-g0-r1",
+    "physical": 158.3107020125001,
+    "equal": 21.59999999950002,
+    "weighted": 143.62499999950006
+  },
+  {
+    "workers": 2,
+    "trace": "variable-w2-object-retrieval-1048576-n4-g0-r0",
+    "physical": 153.0102575785,
+    "equal": 21.424999999999915,
+    "weighted": 124.87499999950003
+  },
+  {
+    "workers": 2,
+    "trace": "variable-w2-object-retrieval-1048576-n4-g0-r2",
+    "physical": 162.61606256000005,
+    "equal": 23.149999999999892,
+    "weighted": 156.07499999999996
+  },
+  {
+    "workers": 2,
+    "trace": "variable-w2-object-retrieval-1048576-n4-g0-r3",
+    "physical": 124.24932501800012,
+    "equal": 21.32499999999998,
+    "weighted": 169.1999999995
+  },
+  {
+    "workers": 2,
+    "trace": "variable-w2-object-retrieval-1048576-n4-g0-r4",
+    "physical": 153.82116951550006,
+    "equal": 21.174999999999944,
+    "weighted": 168.55000000000013
+  },
+  {
+    "workers": 4,
+    "trace": "w4-object-retrieval-1048576-n4-g0-r0",
+    "physical": 170.14196154150002,
+    "weighted": 142.7499999995,
+    "equal": 20.12500000000006
+  },
+  {
+    "workers": 4,
+    "trace": "w4-object-retrieval-1048576-n4-g0-r1",
+    "physical": 164.84808898500003,
+    "weighted": 162.7999999994999,
+    "equal": 20.049999999999983
+  },
+  {
+    "workers": 4,
+    "trace": "w4-object-retrieval-1048576-n4-g0-r2",
+    "physical": 136.79252611449988,
+    "weighted": 142.52500000000012,
+    "equal": 19.67499999999994
+  },
+  {
+    "workers": 4,
+    "trace": "w4-object-retrieval-1048576-n4-g0-r3",
+    "physical": 139.4204135285002,
+    "weighted": 154.475,
+    "equal": 19.674999999999887
+  },
+  {
+    "workers": 4,
+    "trace": "w4-object-retrieval-1048576-n4-g0-r4",
+    "physical": 154.6758565820001,
+    "weighted": 145.44999999999987,
+    "equal": 19.549999999999955
+  }
+]

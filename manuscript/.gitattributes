@@ -1,0 +1,5 @@
+# The checksum manifest covers the original evidence bytes on every platform.
+evidence/** -text
+evidence/**/*.csv -text whitespace=cr-at-eol
+submitted-figures/** -text
+diagrams/** -text

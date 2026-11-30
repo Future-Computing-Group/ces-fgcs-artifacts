@@ -1,0 +1,1618 @@
+{
+  "cohort": "retrieval-4",
+  "timing": "retrospective",
+  "release": "ces-network-validation-2026.11.28",
+  "runtimeSha256": "0836e67fc1b65378aecce993358c0df8943cb9cb7b33b6524f1515ab6c86bd97",
+  "endToEnd": {
+    "q50": {
+      "passed": 25,
+      "traces": 25,
+      "medianAbsoluteErrorMs": 11.727450267000005
+    },
+    "q90": {
+      "passed": 25,
+      "traces": 25,
+      "medianAbsoluteErrorMs": 1.593695657999994
+    }
+  },
+  "networkTransport": {
+    "q50": {
+      "passed": 25,
+      "traces": 25,
+      "medianAbsoluteErrorMs": 11.217017834000004
+    },
+    "q90": {
+      "passed": 25,
+      "traces": 25,
+      "medianAbsoluteErrorMs": 1.4263243599999949
+    }
+  },
+  "acceptance": {
+    "schema": "ces-rq1-controlled-e2e-aggregate-acceptance/v1",
+    "endpointPassingFractions": {
+      "endToEndQ50": 1.0,
+      "endToEndQ90": 1.0,
+      "networkQ50": 1.0,
+      "networkQ90": 1.0
+    },
+    "stratumAggregatePassingFractions": {
+      "1/0|object-retrieval|0.0": 1.0,
+      "2/0|object-retrieval|0.0": 1.0,
+      "2/0.005|object-retrieval|0.0": 1.0,
+      "4/0|object-retrieval|0.0": 1.0,
+      "4/0.005|object-retrieval|0.0": 1.0
+    },
+    "minimumEndpointPassingFraction": 0.85,
+    "minimumStratumAggregateFraction": 0.8,
+    "gates": {
+      "exactInvariants": true,
+      "minimumEndpointPassingFraction": true,
+      "minimumStratumAggregateFraction": true
+    },
+    "passed": true,
+    "primaryEndpointGateNames": [
+      "endToEndQ50",
+      "endToEndQ90",
+      "networkQ50",
+      "networkQ90"
+    ]
+  },
+  "accuracyPassed": true,
+  "fourFlowSpreadMs": {
+    "physical": 154.6758565820001,
+    "weighted": 145.44999999999987,
+    "equal": 19.67499999999994
+  },
+  "traces": [
+    {
+      "trace": "w4-object-retrieval-1048576-n1-g0-r4",
+      "width": 1,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "8f074285e664163045ad2d5958e3d253f92b1e5a5848aa6fc4b5a99635b46367",
+      "tasksSha256": "b0b18c0632af7ca5d904275a01e8a777f05792ac04ff2f7a72c706ea6de7f672",
+      "ledgerSha256": {
+        "physical": "34eba8a8f7f92f32060b0c9b9917546ae08f6b5da460c68a4188d5a4d42f4e22",
+        "weighted": "f40bd6a330418523a0d3696f19601e94e81038d01136c8f63d7e92ba75c75f56",
+        "equal": "f40bd6a330418523a0d3696f19601e94e81038d01136c8f63d7e92ba75c75f56"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.096689941827,
+          "simulatedSeconds": 0.0988968755,
+          "signedErrorSeconds": 0.002206933672999997,
+          "absoluteErrorSeconds": 0.002206933672999997,
+          "relativeError": 0.022824852629952937,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.097687636968,
+          "simulatedSeconds": 0.0993857135,
+          "signedErrorSeconds": 0.0016980765320000063,
+          "absoluteErrorSeconds": 0.0016980765320000063,
+          "relativeError": 0.017382716838122036,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.095712673827,
+          "simulatedSeconds": 0.0977869395,
+          "signedErrorSeconds": 0.0020742656730000086,
+          "absoluteErrorSeconds": 0.0020742656730000086,
+          "relativeError": 0.02167179737083962,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.096729708968,
+          "simulatedSeconds": 0.0982363185,
+          "signedErrorSeconds": 0.0015066095320000056,
+          "absoluteErrorSeconds": 0.0015066095320000056,
+          "relativeError": 0.015575458130432505,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g0-r0",
+      "width": 2,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "c31a9e17a41dca66b2d06ea1ab0ea96a2960d5170f7e404cb2e99e44c28ec2ac",
+      "tasksSha256": "d676bd813e6b99f33a14e04ea79cee1c56e8bacec2a5bc4b4f52d47308c26b57",
+      "ledgerSha256": {
+        "physical": "bb884ca844bf702fef7f420261c450fff8031ddbb514d87cfb39d0a7343b1933",
+        "weighted": "324c541c11827f67482cca7a10bc1fced5de09f1d8f8d7c8485d1fd4a285f785",
+        "equal": "773f7123db85ccf4c78634691a09043564b3091f8933e36bd9d5130e434175d2"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.169128461042,
+          "simulatedSeconds": 0.183106179293,
+          "signedErrorSeconds": 0.013977718250999999,
+          "absoluteErrorSeconds": 0.013977718250999999,
+          "relativeError": 0.08264557109361319,
+          "toleranceSeconds": 0.0338256922084,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18529137806,
+          "simulatedSeconds": 0.1866333725,
+          "signedErrorSeconds": 0.001341994439999994,
+          "absoluteErrorSeconds": 0.001341994439999994,
+          "relativeError": 0.007242616758808048,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.168165444043,
+          "simulatedSeconds": 0.1820047085,
+          "signedErrorSeconds": 0.013839264457000011,
+          "absoluteErrorSeconds": 0.013839264457000011,
+          "relativeError": 0.0822955306647976,
+          "toleranceSeconds": 0.0336330888086,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18427517809,
+          "simulatedSeconds": 0.185524665498,
+          "signedErrorSeconds": 0.0012494874080000162,
+          "absoluteErrorSeconds": 0.0012494874080000162,
+          "relativeError": 0.006780551895002194,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g0-r2",
+      "width": 4,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "be6feae065cbe096816fe7cfdbb56c733b14da1557659e7773b70393494f8c23",
+      "tasksSha256": "0f20d6d7a5901d0d8ca004664ad1226eb94b48ff5f0563575cfe00c80e7a63c3",
+      "ledgerSha256": {
+        "physical": "a3999af0bb00ff7aa22750f481e3099cc8232e630a55a9fe86dcb8ce39162f37",
+        "weighted": "39e64afe45663ffac7cc49b1ded5b239a792b27643d332e8884c55b64fd0e0f3",
+        "equal": "02e16cb5c41e0e4e0587abdfa38d4625c22db05a68944b4175681c54faf3d8f4"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.348213571822,
+          "simulatedSeconds": 0.358783010499,
+          "signedErrorSeconds": 0.010569438676999998,
+          "absoluteErrorSeconds": 0.010569438676999998,
+          "relativeError": 0.030353322019289038,
+          "toleranceSeconds": 0.0696427143644,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.361846846063,
+          "simulatedSeconds": 0.363283010499,
+          "signedErrorSeconds": 0.0014361644360000314,
+          "absoluteErrorSeconds": 0.0014361644360000314,
+          "relativeError": 0.003968984258467145,
+          "toleranceSeconds": 0.1085540538189,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.347332764822,
+          "simulatedSeconds": 0.354861895863,
+          "signedErrorSeconds": 0.007529131041000003,
+          "absoluteErrorSeconds": 0.007529131041000003,
+          "relativeError": 0.021676996251299555,
+          "toleranceSeconds": 0.0694665529644,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.360581202042,
+          "simulatedSeconds": 0.360797294927,
+          "signedErrorSeconds": 0.00021609288500001878,
+          "absoluteErrorSeconds": 0.00021609288500001878,
+          "relativeError": 0.0005992904892885919,
+          "toleranceSeconds": 0.1081743606126,
+          "passed": true
+        }
+      },
+      "medianBurstSpreadMs": {
+        "physical": 136.79252611449988,
+        "weighted": 142.52500000000012,
+        "equal": 19.67499999999994
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g5-r3",
+      "width": 2,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "eed49dbdc98a36d6477aa59c57c81b1e56d94d9fc070af89eedde48233a3a437",
+      "tasksSha256": "3a3b25ec0a8fcebcc582643cd980bc00cb269e300a895b97544dca9b08ffe7a1",
+      "ledgerSha256": {
+        "physical": "14ba9410590685353c7617aafb61227822b936575ec2b0ea474836618aa55deb",
+        "weighted": "96bb5cca5ae99ece47b6d477ba3b2d54b6620a5b8385db9b123f4fda18fa20a8",
+        "equal": "546dc1331c42563614ef8e1040464812edd80efc6d30bd0474bcb199dd4eed67"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.167055159807,
+          "simulatedSeconds": 0.1813983485,
+          "signedErrorSeconds": 0.014343188692999997,
+          "absoluteErrorSeconds": 0.014343188692999997,
+          "relativeError": 0.08585899836659211,
+          "toleranceSeconds": 0.0334110319614,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.181603595847,
+          "simulatedSeconds": 0.183835682501,
+          "signedErrorSeconds": 0.0022320866539999873,
+          "absoluteErrorSeconds": 0.0022320866539999873,
+          "relativeError": 0.012290982695521665,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.166050080807,
+          "simulatedSeconds": 0.18049297882,
+          "signedErrorSeconds": 0.014442898013,
+          "absoluteErrorSeconds": 0.014442898013,
+          "relativeError": 0.08697916883152244,
+          "toleranceSeconds": 0.033210016161400006,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.180707160847,
+          "simulatedSeconds": 0.182294851258,
+          "signedErrorSeconds": 0.0015876904109999868,
+          "absoluteErrorSeconds": 0.0015876904109999868,
+          "relativeError": 0.008785985035447723,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g0-r1",
+      "width": 2,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "2b25ac59510385722fe818cd6909735fa89a0ad96e4e843fce08d17f50d6eb78",
+      "tasksSha256": "db92d4044d03aaab6dbd09b40106e63914c6a231652caf27108faaa555aba7a0",
+      "ledgerSha256": {
+        "physical": "750862ce6f483c60119d70729763906e28fe18eca0708a6a38139201208da72c",
+        "weighted": "1262291123dd0f037138236c714488ab7d033c0d7e4d36d725971c3399a8af44",
+        "equal": "afead0dcced378f8e317cb32a20dc67c0f8104de2f18efa953495bc712b8e41f"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.175770148868,
+          "simulatedSeconds": 0.186161091499,
+          "signedErrorSeconds": 0.010390942631000016,
+          "absoluteErrorSeconds": 0.010390942631000016,
+          "relativeError": 0.05911665147876398,
+          "toleranceSeconds": 0.0351540297736,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.184880769113,
+          "simulatedSeconds": 0.186915485379,
+          "signedErrorSeconds": 0.0020347162659999918,
+          "absoluteErrorSeconds": 0.0020347162659999918,
+          "relativeError": 0.011005559289708297,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.175024751868,
+          "simulatedSeconds": 0.184949519397,
+          "signedErrorSeconds": 0.009924767528999984,
+          "absoluteErrorSeconds": 0.009924767528999984,
+          "relativeError": 0.05670493700505306,
+          "toleranceSeconds": 0.035004950373600005,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.184024412113,
+          "simulatedSeconds": 0.185945896893,
+          "signedErrorSeconds": 0.00192148478000001,
+          "absoluteErrorSeconds": 0.00192148478000001,
+          "relativeError": 0.01044146674855358,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g5-r4",
+      "width": 2,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "fd84c6f13ef3f789bb412ee5e0652361914b579111ab5a8002539bfce45a1ec2",
+      "tasksSha256": "4089ada595f36e473f1093b8dd209fd4d7808c26aec92f76d851f57afaedb003",
+      "ledgerSha256": {
+        "physical": "21b3f8fa070f5e5000e4bc98ac91d391b54672a25ab94c973896c13393575f72",
+        "weighted": "54bfaae0c5da2de7ebf1fd90c67d62566d7dc80de4ca5380d4320b5e6a916233",
+        "equal": "82c09f075b739d1ef1bb7088f75f127ec097ae3879434a165570e59350325ff8"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.15363637777,
+          "simulatedSeconds": 0.1820859045,
+          "signedErrorSeconds": 0.028449526730000008,
+          "absoluteErrorSeconds": 0.028449526730000008,
+          "relativeError": 0.18517441730232748,
+          "toleranceSeconds": 0.030727275554,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18123235018,
+          "simulatedSeconds": 0.183712289847,
+          "signedErrorSeconds": 0.0024799396669999973,
+          "absoluteErrorSeconds": 0.0024799396669999973,
+          "relativeError": 0.013683758250317457,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.152538995771,
+          "simulatedSeconds": 0.18115656437,
+          "signedErrorSeconds": 0.028617568599,
+          "absoluteErrorSeconds": 0.028617568599,
+          "relativeError": 0.18760821424288304,
+          "toleranceSeconds": 0.030507799154200002,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18010019518,
+          "simulatedSeconds": 0.182801444212,
+          "signedErrorSeconds": 0.0027012490320000027,
+          "absoluteErrorSeconds": 0.0027012490320000027,
+          "relativeError": 0.01499859025305473,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g5-r2",
+      "width": 4,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "2e7ada802888e6ac1d5085e6718b2c8d32a0ef7ff43198a1462f6e8ff63be512",
+      "tasksSha256": "483c8eaae3bec8c03e10f3ded490b7a11cc09e555fa96657534e611d6e035f66",
+      "ledgerSha256": {
+        "physical": "8388b0eed2231a5c0a042302de762b8c61ef56a5e340d22f2feda9b53e247852",
+        "weighted": "69cf7c35269168bc05576fe3343fedf080558abd830d5962c5fec2344e77ebab",
+        "equal": "c812f6d4137cc49ee3fde76539b34a8aa2b34eb3068a50ddc032aef55170c11f"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.335121557117,
+          "simulatedSeconds": 0.348865011499,
+          "signedErrorSeconds": 0.013743454382000031,
+          "absoluteErrorSeconds": 0.013743454382000031,
+          "relativeError": 0.04101035606373069,
+          "toleranceSeconds": 0.0670243114234,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.355662262999,
+          "simulatedSeconds": 0.352265011499,
+          "signedErrorSeconds": -0.003397251499999976,
+          "absoluteErrorSeconds": 0.003397251499999976,
+          "relativeError": 0.009551903177339699,
+          "toleranceSeconds": 0.1066986788997,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.334222122912,
+          "simulatedSeconds": 0.346447728586,
+          "signedErrorSeconds": 0.012225605673999995,
+          "absoluteErrorSeconds": 0.012225605673999995,
+          "relativeError": 0.036579283164983586,
+          "toleranceSeconds": 0.0668444245824,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.354876894039,
+          "simulatedSeconds": 0.350972082785,
+          "signedErrorSeconds": -0.0039048112540000512,
+          "absoluteErrorSeconds": 0.0039048112540000512,
+          "relativeError": 0.011003284010851726,
+          "toleranceSeconds": 0.1064630682117,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g0-r4",
+      "width": 2,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "eede8ca5013b3806244a16a86241b1c3d61f96728e2192d96bd481e196831c87",
+      "tasksSha256": "9b8cd4349baa28ae25c8c4930dcf575e4e881d3e1b57f680046ee58bb64b331f",
+      "ledgerSha256": {
+        "physical": "cc9d4f3e9286f5bb14156d71ad8dd6644121dea747ca4ab6ee82c89526cdad4b",
+        "weighted": "0f165160220eb750cebc1040d53739b16f5df12766132f5e1f9a0106e10041a0",
+        "equal": "7b7a7ebea1d732654f317e1cc49bd09b3ae758d58029fd8631538653e57d8484"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.171798161697,
+          "simulatedSeconds": 0.183525611964,
+          "signedErrorSeconds": 0.011727450267000006,
+          "absoluteErrorSeconds": 0.011727450267000006,
+          "relativeError": 0.06826295550055816,
+          "toleranceSeconds": 0.0343596323394,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.185248357011,
+          "simulatedSeconds": 0.18664139616,
+          "signedErrorSeconds": 0.0013930391489999916,
+          "absoluteErrorSeconds": 0.0013930391489999916,
+          "relativeError": 0.007519846175571065,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.170531037696,
+          "simulatedSeconds": 0.181347417499,
+          "signedErrorSeconds": 0.010816379802999987,
+          "absoluteErrorSeconds": 0.010816379802999987,
+          "relativeError": 0.06342763141031245,
+          "toleranceSeconds": 0.034106207539200004,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.184502380011,
+          "simulatedSeconds": 0.185669932285,
+          "signedErrorSeconds": 0.0011675522740000055,
+          "absoluteErrorSeconds": 0.0011675522740000055,
+          "relativeError": 0.006328114975700564,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g0-r3",
+      "width": 4,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "7939b8ea7b76454452cfc49ee82f4ca877ae3967e172224824e0b8666cf24656",
+      "tasksSha256": "3d21441572e31c90340dad6e73ad719d46eef789bd3e01aab6f0c1b639247164",
+      "ledgerSha256": {
+        "physical": "741063231515e8f4767972409dd5bb8ce3700afa6d30fc9ae801bb9929ffbfa4",
+        "weighted": "27e45a5f157df8cdbec7a87af05bc4867dcc895b7b1ab260767901ecf940dd25",
+        "equal": "92f86bd2f3699b783766f416d5ee68ada2b6001860e75a24918b3e4ddf453e8c"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.34785661404,
+          "simulatedSeconds": 0.357695061418,
+          "signedErrorSeconds": 0.009838447377999993,
+          "absoluteErrorSeconds": 0.009838447377999993,
+          "relativeError": 0.02828305393919769,
+          "toleranceSeconds": 0.069571322808,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.361745220842,
+          "simulatedSeconds": 0.3633389165,
+          "signedErrorSeconds": 0.001593695657999994,
+          "absoluteErrorSeconds": 0.001593695657999994,
+          "relativeError": 0.004405574880272087,
+          "toleranceSeconds": 0.1085235662526,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.34661261582,
+          "simulatedSeconds": 0.354811298123,
+          "signedErrorSeconds": 0.008198682302999971,
+          "absoluteErrorSeconds": 0.008198682302999971,
+          "relativeError": 0.023653733097982917,
+          "toleranceSeconds": 0.069322523164,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.3603312317,
+          "simulatedSeconds": 0.36077213447,
+          "signedErrorSeconds": 0.000440902770000029,
+          "absoluteErrorSeconds": 0.000440902770000029,
+          "relativeError": 0.0012236040931559056,
+          "toleranceSeconds": 0.10809936950999999,
+          "passed": true
+        }
+      },
+      "medianBurstSpreadMs": {
+        "physical": 139.4204135285002,
+        "weighted": 154.475,
+        "equal": 19.674999999999887
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g0-r4",
+      "width": 4,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "214eed31c92537d9236507fdb48a5742384bd5673b0599e970e98de5138d9adb",
+      "tasksSha256": "00cf77d73dbb98da8c2b04a6fbab8e19d4ec72b452aaa9a84588acc3869e30bf",
+      "ledgerSha256": {
+        "physical": "c9f1f15830a208571b6168fd1bb138530fad422c88dbdfff4e7ee2ebf6b55138",
+        "weighted": "a20496d2e466b8922c24b79eff65e872416176b26b2588bd4875e02cbf983f79",
+        "equal": "93589a7d9fee1c06525ac9876080a4b3b8b1c45539e0f46f70a5153621967b05"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.34300114098,
+          "simulatedSeconds": 0.357719706945,
+          "signedErrorSeconds": 0.014718565964999986,
+          "absoluteErrorSeconds": 0.014718565964999986,
+          "relativeError": 0.04291112829230562,
+          "toleranceSeconds": 0.06860022819600001,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.362768142018,
+          "simulatedSeconds": 0.363426787294,
+          "signedErrorSeconds": 0.0006586452760000139,
+          "absoluteErrorSeconds": 0.0006586452760000139,
+          "relativeError": 0.0018156094753417815,
+          "toleranceSeconds": 0.1088304426054,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.34227662698,
+          "simulatedSeconds": 0.355947716416,
+          "signedErrorSeconds": 0.013671089435999983,
+          "absoluteErrorSeconds": 0.013671089435999983,
+          "relativeError": 0.039941638891979665,
+          "toleranceSeconds": 0.06845532539600001,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.360719138018,
+          "simulatedSeconds": 0.360888858914,
+          "signedErrorSeconds": 0.00016972089600003626,
+          "absoluteErrorSeconds": 0.00016972089600003626,
+          "relativeError": 0.00047050704582124816,
+          "toleranceSeconds": 0.1082157414054,
+          "passed": true
+        }
+      },
+      "medianBurstSpreadMs": {
+        "physical": 154.6758565820001,
+        "weighted": 145.44999999999987,
+        "equal": 19.549999999999955
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n1-g0-r1",
+      "width": 1,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "12e6c993ee71d2be93ccce11ed5aed9c3ad6271c3d5269497968aa7f2872e6bb",
+      "tasksSha256": "4490f85f7ef1a584336772dcd8d17d7656c898f2ccd3fc84283f5d4e1f58ed02",
+      "ledgerSha256": {
+        "physical": "deb796241652dddb4d595c8f4a50b37e2f0dd1c728c4149e88dfda7342fadf7d",
+        "weighted": "701f90922fbd9a2e12e7355b991bd8ae374a784863e63e5b22aa908719ec9b23",
+        "equal": "701f90922fbd9a2e12e7355b991bd8ae374a784863e63e5b22aa908719ec9b23"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.09685965511,
+          "simulatedSeconds": 0.0988531895,
+          "signedErrorSeconds": 0.0019935343899999958,
+          "absoluteErrorSeconds": 0.0019935343899999958,
+          "relativeError": 0.02058167962435971,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.099201498786,
+          "simulatedSeconds": 0.100189575499,
+          "signedErrorSeconds": 0.0009880767129999968,
+          "absoluteErrorSeconds": 0.0009880767129999968,
+          "relativeError": 0.009960300248401499,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.09588481611,
+          "simulatedSeconds": 0.0978306745,
+          "signedErrorSeconds": 0.0019458583899999993,
+          "absoluteErrorSeconds": 0.0019458583899999993,
+          "relativeError": 0.020293707272355733,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.098071287786,
+          "simulatedSeconds": 0.0990808035,
+          "signedErrorSeconds": 0.0010095157140000005,
+          "absoluteErrorSeconds": 0.0010095157140000005,
+          "relativeError": 0.01029369285129457,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g5-r4",
+      "width": 4,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "30e18759e6f17bc7619e7c340301db97a1152a639ee98cb70ec71eed5e90229f",
+      "tasksSha256": "027337053e41b6d84eaaa09d5467463e523ef272e97548b352f72f0f1afecee7",
+      "ledgerSha256": {
+        "physical": "2f1f1e6a719445d2cc61b72c9453ed5e45016e77f72b48e6833ebfa574763544",
+        "weighted": "9248a5c48e465aca1737f66addeabbb44cbb579cf35acfe1042292e3d2e6b465",
+        "equal": "fdc8d7ac90cb012a4d59ecb7ec63f24ca3710f064540c0b747b740507f417920"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.33234437299,
+          "simulatedSeconds": 0.3495931735,
+          "signedErrorSeconds": 0.017248800509999995,
+          "absoluteErrorSeconds": 0.017248800509999995,
+          "relativeError": 0.0519003837941285,
+          "toleranceSeconds": 0.06646887459800001,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.34720013896,
+          "simulatedSeconds": 0.3522869465,
+          "signedErrorSeconds": 0.00508680753999996,
+          "absoluteErrorSeconds": 0.00508680753999996,
+          "relativeError": 0.014650937511825125,
+          "toleranceSeconds": 0.104160041688,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.33155746499,
+          "simulatedSeconds": 0.346432450622,
+          "signedErrorSeconds": 0.014874985632000015,
+          "absoluteErrorSeconds": 0.014874985632000015,
+          "relativeError": 0.04486397443184895,
+          "toleranceSeconds": 0.066311492998,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.34594933996,
+          "simulatedSeconds": 0.35019162618,
+          "signedErrorSeconds": 0.004242286220000002,
+          "absoluteErrorSeconds": 0.004242286220000002,
+          "relativeError": 0.012262738297146374,
+          "toleranceSeconds": 0.103784801988,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g5-r1",
+      "width": 2,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "2f4cbf78c6d7c9c5839574ddf40e128a06f195ecd96e54d4da17f6d4ec756e5b",
+      "tasksSha256": "63c69084ff7462a7a484a5bff7c10d9e3f0b03522198052499468f3a9ffff46d",
+      "ledgerSha256": {
+        "physical": "8a01b284874455d1c89530ffdcb52052ddd7ef69ca77c5cb9c8fea18a25a0eee",
+        "weighted": "c91af6e430b6b5362aa8c43ed32cf25e2b35cdd17d5119a7528a2e1a5113a170",
+        "equal": "8ea126719da197fea72e9869ab93ec6d914b779ffb45a290e19536bb27c77167"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.158515160903,
+          "simulatedSeconds": 0.1814715555,
+          "signedErrorSeconds": 0.022956394596999996,
+          "absoluteErrorSeconds": 0.022956394596999996,
+          "relativeError": 0.1448214446253988,
+          "toleranceSeconds": 0.0317030321806,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.182216912741,
+          "simulatedSeconds": 0.1848630955,
+          "signedErrorSeconds": 0.0026461827589999987,
+          "absoluteErrorSeconds": 0.0026461827589999987,
+          "relativeError": 0.014522157790924917,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.157471997903,
+          "simulatedSeconds": 0.1805231895,
+          "signedErrorSeconds": 0.023051191596999976,
+          "absoluteErrorSeconds": 0.023051191596999976,
+          "relativeError": 0.14638279760188924,
+          "toleranceSeconds": 0.031494399580600005,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.180819203741,
+          "simulatedSeconds": 0.1823557685,
+          "signedErrorSeconds": 0.001536564758999992,
+          "absoluteErrorSeconds": 0.001536564758999992,
+          "relativeError": 0.008497796291598105,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g0-r3",
+      "width": 2,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "a22e511c75042b0e046643c9bcd7625de95088b1628ef3105c267cbf88c16a31",
+      "tasksSha256": "70d348338457ee1829a5278efb3fe063e831971555addbc2bc7e5181d9ac68bf",
+      "ledgerSha256": {
+        "physical": "32180989ad7ba57cfc820576c86031abc5f06f199155610750612e240ec6981b",
+        "weighted": "f469d9cfcb36baaff74e7712878a0698fd5449c3373f3c2e12c0dcb0ab989a9e",
+        "equal": "2f13aabfab4297bbaf137ede002ad19ec36807ecb176d90de1b0bb3ae482c804"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.17065397487,
+          "simulatedSeconds": 0.182574245578,
+          "signedErrorSeconds": 0.011920270708000003,
+          "absoluteErrorSeconds": 0.011920270708000003,
+          "relativeError": 0.0698505306839795,
+          "toleranceSeconds": 0.034130794974000005,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.188091557939,
+          "simulatedSeconds": 0.186712513499,
+          "signedErrorSeconds": -0.0013790444400000046,
+          "absoluteErrorSeconds": 0.0013790444400000046,
+          "relativeError": 0.007331772117317687,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.16946463887,
+          "simulatedSeconds": 0.181506823499,
+          "signedErrorSeconds": 0.012042184629000002,
+          "absoluteErrorSeconds": 0.012042184629000002,
+          "relativeError": 0.07106016163193682,
+          "toleranceSeconds": 0.033892927774,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.186843431693,
+          "simulatedSeconds": 0.185607602095,
+          "signedErrorSeconds": -0.0012358295980000045,
+          "absoluteErrorSeconds": 0.0012358295980000045,
+          "relativeError": 0.006614252300988455,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g5-r1",
+      "width": 4,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "5fe173dcef9185b9a8ad40c89a159e60442bb410771208a31b3dbba451e051f6",
+      "tasksSha256": "bbdffa8c52688a2ad64044211b51a00fbb0b42571659d5cf36d73821c82507b0",
+      "ledgerSha256": {
+        "physical": "b93740197708cc85d2f9e69eec3279a8781fc344209f712c414c288a878772db",
+        "weighted": "d89bad148ee1f186ba0f5ce9fcb709cadcd71c5834df339bd2fc854c31625331",
+        "equal": "98d9683706081904f9edccbb24383ad617c6288e3e071f1736a2e38458fc9b2c"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.334643322043,
+          "simulatedSeconds": 0.3485106385,
+          "signedErrorSeconds": 0.013867316457000012,
+          "absoluteErrorSeconds": 0.013867316457000012,
+          "relativeError": 0.041439095130719895,
+          "toleranceSeconds": 0.0669286644086,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.351568366867,
+          "simulatedSeconds": 0.3519106385,
+          "signedErrorSeconds": 0.00034227163299999086,
+          "absoluteErrorSeconds": 0.00034227163299999086,
+          "relativeError": 0.0009735563982907309,
+          "toleranceSeconds": 0.1054705100601,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.333022374043,
+          "simulatedSeconds": 0.346685986507,
+          "signedErrorSeconds": 0.013663612463999997,
+          "absoluteErrorSeconds": 0.013663612463999997,
+          "relativeError": 0.04102911254315827,
+          "toleranceSeconds": 0.0666044748086,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.350394339017,
+          "simulatedSeconds": 0.350587068258,
+          "signedErrorSeconds": 0.00019272924100000033,
+          "absoluteErrorSeconds": 0.00019272924100000033,
+          "relativeError": 0.0005500352589619027,
+          "toleranceSeconds": 0.1051183017051,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n1-g0-r3",
+      "width": 1,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "efcef0473f6c673f21e63f1c2834f46c7fdd4bab02aaa5d467d6f771879a1230",
+      "tasksSha256": "f1dbc37b60ed1bf8db940b807437e71b430587a5c6178629dce226e596937ab0",
+      "ledgerSha256": {
+        "physical": "634ec6f3b592f5d237065d9425ed28eb7eae12e46d3d9885ea71808bd160a632",
+        "weighted": "62724b05c9782a978889f10d25c38e6291c99ffcc780aa3c91cea2b711bc7663",
+        "equal": "62724b05c9782a978889f10d25c38e6291c99ffcc780aa3c91cea2b711bc7663"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.096922746161,
+          "simulatedSeconds": 0.098828828499,
+          "signedErrorSeconds": 0.0019060823380000064,
+          "absoluteErrorSeconds": 0.0019060823380000064,
+          "relativeError": 0.019665995996788834,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.098323010141,
+          "simulatedSeconds": 0.099726386501,
+          "signedErrorSeconds": 0.0014033763599999999,
+          "absoluteErrorSeconds": 0.0014033763599999999,
+          "relativeError": 0.014273122415470086,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.095849117066,
+          "simulatedSeconds": 0.0977711275,
+          "signedErrorSeconds": 0.0019220104340000044,
+          "absoluteErrorSeconds": 0.0019220104340000044,
+          "relativeError": 0.020052458414160895,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.097325541141,
+          "simulatedSeconds": 0.098751865501,
+          "signedErrorSeconds": 0.0014263243599999947,
+          "absoluteErrorSeconds": 0.0014263243599999947,
+          "relativeError": 0.014655190644494982,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g0-r2",
+      "width": 2,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "9c0382f43cd9ced49b7531e821ae92c9348014b6ae36f096568d6b3d083ec9d8",
+      "tasksSha256": "e520cbe23c5f7bc005c4243f0c5786d481e44bedbfd083d14ce1e1a2c2498333",
+      "ledgerSha256": {
+        "physical": "4594813dca0b22732870318d0a1c241e10906898ea91c028a963d28295fa6d8c",
+        "weighted": "5e68c206c3da713823f64f5496844a637da88997254fbf22ab12faaa8ff3e33d",
+        "equal": "e9773c199fdab4d5ddb551df2a4c7a8f00f718de3aa7406c83c2ba3c9c486c0c"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.174944595667,
+          "simulatedSeconds": 0.1860548335,
+          "signedErrorSeconds": 0.011110237832999997,
+          "absoluteErrorSeconds": 0.011110237832999997,
+          "relativeError": 0.06350717946239327,
+          "toleranceSeconds": 0.0349889191334,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18809969211,
+          "simulatedSeconds": 0.188413271499,
+          "signedErrorSeconds": 0.00031357938900000715,
+          "absoluteErrorSeconds": 0.00031357938900000715,
+          "relativeError": 0.001667091452848456,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.173805845666,
+          "simulatedSeconds": 0.1850228635,
+          "signedErrorSeconds": 0.011217017834000004,
+          "absoluteErrorSeconds": 0.011217017834000004,
+          "relativeError": 0.06453763273046394,
+          "toleranceSeconds": 0.0347611691332,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18703309504,
+          "simulatedSeconds": 0.187368155162,
+          "signedErrorSeconds": 0.0003350601219999916,
+          "absoluteErrorSeconds": 0.0003350601219999916,
+          "relativeError": 0.0017914483098744295,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g0-r0",
+      "width": 4,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "9dbdebf0c496ab5f2630244b2922b0326dd9c2f06ff9ad6561130c44c7260768",
+      "tasksSha256": "d17fa2e47d4fb8ecd3c9050c6fe4d9671ffa67ddde7cb32fab5744585ec2a1c1",
+      "ledgerSha256": {
+        "physical": "48ee4ab67fea87423ac6ed5124ec4f315c72c348d279b3e827ba89303f334aa2",
+        "weighted": "4ddaa4703ccc8fd881636a3535b29a7a4a0aae962bc26b9845196352912203c4",
+        "equal": "f4003ae80406f20011bd9cc735d284e3e97a0dc90fd1c09daa1ef2966d2e9756"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.349791283021,
+          "simulatedSeconds": 0.357128541499,
+          "signedErrorSeconds": 0.007337258477999986,
+          "absoluteErrorSeconds": 0.007337258477999986,
+          "relativeError": 0.020976104420416582,
+          "toleranceSeconds": 0.0699582566042,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.362128262874,
+          "simulatedSeconds": 0.362658312843,
+          "signedErrorSeconds": 0.0005300499689999683,
+          "absoluteErrorSeconds": 0.0005300499689999683,
+          "relativeError": 0.0014637078166538893,
+          "toleranceSeconds": 0.1086384788622,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.348463727021,
+          "simulatedSeconds": 0.35537835579,
+          "signedErrorSeconds": 0.0069146287690000086,
+          "absoluteErrorSeconds": 0.0069146287690000086,
+          "relativeError": 0.01984318089034071,
+          "toleranceSeconds": 0.0696927454042,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.360892217816,
+          "simulatedSeconds": 0.360611645645,
+          "signedErrorSeconds": -0.0002805721710000264,
+          "absoluteErrorSeconds": 0.0002805721710000264,
+          "relativeError": 0.0007774403468657654,
+          "toleranceSeconds": 0.1082676653448,
+          "passed": true
+        }
+      },
+      "medianBurstSpreadMs": {
+        "physical": 170.14196154150002,
+        "weighted": 142.7499999995,
+        "equal": 20.12500000000006
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n1-g0-r0",
+      "width": 1,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "3877ce348b7d3f8a1706bfba956b856fc32d57849d4e0dc116aac908671cef32",
+      "tasksSha256": "0d7c2617ed68c07a8aa5ea1ffa421dc91275b33a8770120a5ca2fb8829c1b631",
+      "ledgerSha256": {
+        "physical": "a48575ce8e14d6f52885f4babe7eb5398204301b4b3f006d46d90a046bb79aee",
+        "weighted": "a6d210280221574d957ac327f6ba69e826a2dd4e16b3aca897bf26ece513b456",
+        "equal": "a6d210280221574d957ac327f6ba69e826a2dd4e16b3aca897bf26ece513b456"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.096487695118,
+          "simulatedSeconds": 0.0989609325,
+          "signedErrorSeconds": 0.002473237382000004,
+          "absoluteErrorSeconds": 0.002473237382000004,
+          "relativeError": 0.025632671388567726,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.097235032124,
+          "simulatedSeconds": 0.100140018499,
+          "signedErrorSeconds": 0.0029049863750000016,
+          "absoluteErrorSeconds": 0.0029049863750000016,
+          "relativeError": 0.02987592343565421,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.09548683708,
+          "simulatedSeconds": 0.0979324375,
+          "signedErrorSeconds": 0.0024456004199999992,
+          "absoluteErrorSeconds": 0.0024456004199999992,
+          "relativeError": 0.025611911492586632,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.096145010124,
+          "simulatedSeconds": 0.099238684499,
+          "signedErrorSeconds": 0.003093674375000008,
+          "absoluteErrorSeconds": 0.003093674375000008,
+          "relativeError": 0.032177170411756564,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g5-r3",
+      "width": 4,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "c253d446b2912b2497eb39313b39b0f4c9f0b687e5cee9a5b4266547e0787608",
+      "tasksSha256": "ff5c5ee458acc959a276286560141051f01420210fa14f0a6b524015bef025e9",
+      "ledgerSha256": {
+        "physical": "c8bb92430cbe2d1da4f3c98b66de41e81bd462688642ba6837cae68fce5a009e",
+        "weighted": "ec138fc13d06bb19cdc7184339f5b3a8a1cda742283b3d5dd86e20e9ac9b9ee7",
+        "equal": "da1bee1c3e455f8a1e793aeb9b85293fcbf525e191ebc0c0fb7c810e0682ed95"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.343084997963,
+          "simulatedSeconds": 0.3488494585,
+          "signedErrorSeconds": 0.005764460536999971,
+          "absoluteErrorSeconds": 0.005764460536999971,
+          "relativeError": 0.01680184377406569,
+          "toleranceSeconds": 0.06861699959260001,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.35189331579,
+          "simulatedSeconds": 0.352110983499,
+          "signedErrorSeconds": 0.00021766770900000232,
+          "absoluteErrorSeconds": 0.00021766770900000232,
+          "relativeError": 0.0006185616470473121,
+          "toleranceSeconds": 0.105567994737,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.341961619983,
+          "simulatedSeconds": 0.346518937426,
+          "signedErrorSeconds": 0.004557317442999975,
+          "absoluteErrorSeconds": 0.004557317442999975,
+          "relativeError": 0.013326985183970451,
+          "toleranceSeconds": 0.0683923239966,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.35092071879,
+          "simulatedSeconds": 0.349279223999,
+          "signedErrorSeconds": -0.0016414947909999533,
+          "absoluteErrorSeconds": 0.0016414947909999533,
+          "relativeError": 0.00467767989493452,
+          "toleranceSeconds": 0.10527621563699999,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g5-r0",
+      "width": 2,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "8a6efdced28df7670508079f0c240539a11ce60cc50b3f2ae2b2271e9e3e06a2",
+      "tasksSha256": "5f6d6b3a6f39ef93a70962ee8b428e1886c28712ed10088afa84dc3edb33631b",
+      "ledgerSha256": {
+        "physical": "c54336957d6302485285ad176a27cb82f92003bdde1b1fe430bc66906267ed0a",
+        "weighted": "20862ed12d2fa050f903b9ee33809a5b7c3619ddf9f8eba1ffe78a3ae7874395",
+        "equal": "a79bb172c746acd3760c9d0d848da310877dfa6bacf740140e99d0087280efd8"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.179069329752,
+          "simulatedSeconds": 0.181925379044,
+          "signedErrorSeconds": 0.002856049292000007,
+          "absoluteErrorSeconds": 0.002856049292000007,
+          "relativeError": 0.015949405160311146,
+          "toleranceSeconds": 0.0358138659504,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.181088761892,
+          "simulatedSeconds": 0.1836880805,
+          "signedErrorSeconds": 0.002599318608000001,
+          "absoluteErrorSeconds": 0.002599318608000001,
+          "relativeError": 0.014353837205813,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.177940756751,
+          "simulatedSeconds": 0.180953959501,
+          "signedErrorSeconds": 0.003013202749999999,
+          "absoluteErrorSeconds": 0.003013202749999999,
+          "relativeError": 0.016933741347500846,
+          "toleranceSeconds": 0.0355881513502,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.18015995008,
+          "simulatedSeconds": 0.182693775956,
+          "signedErrorSeconds": 0.002533825876000012,
+          "absoluteErrorSeconds": 0.002533825876000012,
+          "relativeError": 0.01406431271142597,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n1-g0-r2",
+      "width": 1,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "73bc53c2842cfc5f9082cc22d2202ab2e73a17b12b3068c90e7791646a192bd2",
+      "tasksSha256": "34a85210c479f4d712ce9d3d835ae7bcfc1cdfcfdc34b49754251ff8aac8d350",
+      "ledgerSha256": {
+        "physical": "2c2479e30b99e293891d6956b32fbd28b20a4027c4d269819fdd0ecd6f03667d",
+        "weighted": "aeedb9e169d2ad0e8981d5fc994d1049de1f7becb1d51f4ef885d6fafdc01005",
+        "equal": "aeedb9e169d2ad0e8981d5fc994d1049de1f7becb1d51f4ef885d6fafdc01005"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.096794050885,
+          "simulatedSeconds": 0.098916414037,
+          "signedErrorSeconds": 0.002122363151999998,
+          "absoluteErrorSeconds": 0.002122363151999998,
+          "relativeError": 0.02192658673332678,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.098653160036,
+          "simulatedSeconds": 0.101152573501,
+          "signedErrorSeconds": 0.0024994134650000027,
+          "absoluteErrorSeconds": 0.0024994134650000027,
+          "relativeError": 0.02533536142266431,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.095722080062,
+          "simulatedSeconds": 0.0979533875,
+          "signedErrorSeconds": 0.002231307437999999,
+          "absoluteErrorSeconds": 0.002231307437999999,
+          "relativeError": 0.023310269026276514,
+          "toleranceSeconds": 0.03,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.097662746035,
+          "simulatedSeconds": 0.1001505545,
+          "signedErrorSeconds": 0.002487808465000005,
+          "absoluteErrorSeconds": 0.002487808465000005,
+          "relativeError": 0.025473464202086165,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g5-r0",
+      "width": 4,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "dce96dfec277f7a0fe7089dafdd32f31b4a4eb80fb038feff84909320495d619",
+      "tasksSha256": "9f80d589cfbf84de680da5223493dfae78c251d94c32b340a7ee0cd3ce8c66e7",
+      "ledgerSha256": {
+        "physical": "66cfa108c836d4c5960da3e1146c3937a4f715b9685d052f8691e5ccfca58b94",
+        "weighted": "7755b751e1603fd2851a8a04a32ff6fdd5ba921fc089423879561fbaecdc36e0",
+        "equal": "c7e6adcba32e21881b04e73b3e20b5767ea9d416b49fe42f779e31585a92e632"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.336551615968,
+          "simulatedSeconds": 0.349884046014,
+          "signedErrorSeconds": 0.013332430046000043,
+          "absoluteErrorSeconds": 0.013332430046000043,
+          "relativeError": 0.039614815123240166,
+          "toleranceSeconds": 0.0673103231936,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.347520715091,
+          "simulatedSeconds": 0.354272179501,
+          "signedErrorSeconds": 0.006751464409999963,
+          "absoluteErrorSeconds": 0.006751464409999963,
+          "relativeError": 0.019427516452456824,
+          "toleranceSeconds": 0.10425621452730001,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.334718886968,
+          "simulatedSeconds": 0.348594000698,
+          "signedErrorSeconds": 0.01387511373,
+          "absoluteErrorSeconds": 0.01387511373,
+          "relativeError": 0.04145303498014588,
+          "toleranceSeconds": 0.06694377739360001,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.344912029931,
+          "simulatedSeconds": 0.35247531009,
+          "signedErrorSeconds": 0.007563280158999985,
+          "absoluteErrorSeconds": 0.007563280158999985,
+          "relativeError": 0.021928142548443517,
+          "toleranceSeconds": 0.1034736089793,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n2-g5-r2",
+      "width": 2,
+      "gapSeconds": 0.005,
+      "sealedConfigSha256": "d0b76d3ad8351bd9eda940b4e57a12391598f2c93ad7ae4270d2016b5f7d786d",
+      "tasksSha256": "c9788118262300c5954b5633f638e816bfa8af2c6a66826a734c17c7055d932c",
+      "ledgerSha256": {
+        "physical": "36c8d7fbcf27f7ee326b0c8195aed8e9bd1f3598d0f9fe3e43ffe9cc7264acd2",
+        "weighted": "c79f9e751c1e592846058bdd550c6c254012eee029ace761682eaaf0380cae66",
+        "equal": "e24c6e450e326444c65eb5079294da99e192ce00f2302f0346b751321cf0bff7"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.159333446063,
+          "simulatedSeconds": 0.1814961965,
+          "signedErrorSeconds": 0.022162750437,
+          "absoluteErrorSeconds": 0.022162750437,
+          "relativeError": 0.13909666165280143,
+          "toleranceSeconds": 0.031866689212600004,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.181145810988,
+          "simulatedSeconds": 0.1828025265,
+          "signedErrorSeconds": 0.001656715512000001,
+          "absoluteErrorSeconds": 0.001656715512000001,
+          "relativeError": 0.009145756686086162,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.158475642063,
+          "simulatedSeconds": 0.180425569863,
+          "signedErrorSeconds": 0.02194992780000002,
+          "absoluteErrorSeconds": 0.02194992780000002,
+          "relativeError": 0.13850663429572416,
+          "toleranceSeconds": 0.0316951284126,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.180121865988,
+          "simulatedSeconds": 0.181124457499,
+          "signedErrorSeconds": 0.0010025915109999894,
+          "absoluteErrorSeconds": 0.0010025915109999894,
+          "relativeError": 0.005566184346917568,
+          "toleranceSeconds": 0.075,
+          "passed": true
+        }
+      }
+    },
+    {
+      "trace": "w4-object-retrieval-1048576-n4-g0-r1",
+      "width": 4,
+      "gapSeconds": 0.0,
+      "sealedConfigSha256": "7428b91a5bdd869384ff5a01c44b172bcf87477574e491d723b93a582aa88bc8",
+      "tasksSha256": "5566c56d4910f080012caf47623bee3326ae2932df42b4f1abcc3e2ae3614737",
+      "ledgerSha256": {
+        "physical": "2d5e55f02ed4e4b67230b711ceb15b54b0217d69e9b0057a9ead9a65aeffdccb",
+        "weighted": "b2e1b9ae6a6ab67ba9b0e80d2b6d82aa5b2cfa9d2f90d53ef6df96a5136f8138",
+        "equal": "6af0ecc24ad991fe712dc9ffd00a48e45bb3916335964d8ea453e045aa0a4e80"
+      },
+      "gates": {
+        "physicalConservation": true,
+        "simulatedConservation": true,
+        "endToEndQ50": true,
+        "endToEndQ90": true,
+        "networkQ50": true,
+        "networkQ90": true,
+        "openLoopArrivalDelivery": true
+      },
+      "endToEnd": {
+        "q50": {
+          "physicalSeconds": 0.344382458134,
+          "simulatedSeconds": 0.359494854295,
+          "signedErrorSeconds": 0.015112396161000019,
+          "absoluteErrorSeconds": 0.015112396161000019,
+          "relativeError": 0.043882595655089236,
+          "toleranceSeconds": 0.0688764916268,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.362211365951,
+          "simulatedSeconds": 0.363417880224,
+          "signedErrorSeconds": 0.0012065142730000034,
+          "absoluteErrorSeconds": 0.0012065142730000034,
+          "relativeError": 0.0033309674582746823,
+          "toleranceSeconds": 0.1086634097853,
+          "passed": true
+        }
+      },
+      "networkTransport": {
+        "q50": {
+          "physicalSeconds": 0.341836562134,
+          "simulatedSeconds": 0.355834694323,
+          "signedErrorSeconds": 0.013998132189000034,
+          "absoluteErrorSeconds": 0.013998132189000034,
+          "relativeError": 0.040949780508010035,
+          "toleranceSeconds": 0.0683673124268,
+          "passed": true
+        },
+        "q90": {
+          "physicalSeconds": 0.361158582722,
+          "simulatedSeconds": 0.360869677605,
+          "signedErrorSeconds": -0.00028890511700002675,
+          "absoluteErrorSeconds": 0.00028890511700002675,
+          "relativeError": 0.0007999397794248461,
+          "toleranceSeconds": 0.1083475748166,
+          "passed": true
+        }
+      },
+      "medianBurstSpreadMs": {
+        "physical": 164.84808898500003,
+        "weighted": 162.7999999994999,
+        "equal": 20.049999999999983
+      }
+    }
+  ]
+}
